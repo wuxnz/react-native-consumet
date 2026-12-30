@@ -626,6 +626,31 @@
       "lastUpdated": "2026-12-30T08:12:58Z",
       "sha256": "a368080d717e3140ad8298d3bacc4b007d65e3bd12303aad8c5cc714a6ccb6bb",
       "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/weebcentral/1.0.0.js"
+    },
+    {
+      "id": "comizy",
+      "name": "Comizy",
+      "description": "Manga and manhwa from comizy.io",
+      "version": "1.0.0",
+      "minContextVersion": 1,
+      "author": {
+        "name": "RNConsumet Team",
+        "url": "https://github.com/uwumilabs"
+      },
+      "category": "manga",
+      "factoryName": "createComizy",
+      "baseUrl": "https://comizy.io",
+      "logo": "https://comizy.io/static/sites/comizy/icons/favicon.ico",
+      "languages": [
+        "en"
+      ],
+      "nsfw": false,
+      "status": "beta",
+      "extractors": [],
+      "distFile": "dist/bundles/providers/manga/comizy.js",
+      "lastUpdated": "2026-12-30T15:34:40Z",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/comizy/1.0.0.js",
+      "sha256": "50bab57ce201eed0f7f59080539169b1f8e3c020f8b56cec3cf5ac146a1da011"
     }
   ]
 }

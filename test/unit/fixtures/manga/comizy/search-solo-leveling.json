@@ -1,0 +1,201 @@
+{
+  "request": "GET https://api.comizy.io/titles/search?q=solo%20leveling&page=1",
+  "recordedAt": "2026-12-30T15:30:00Z",
+  "note": "page 1 of 34, trimmed to the first two titles (alt_names, genres and latest_chapters cut to a few; summaries kept whole)",
+  "status": 200,
+  "body": {
+    "success": true,
+    "data": {
+      "items": [
+        {
+          "id": "4N90moOv",
+          "url": "/solo-leveling",
+          "name": "Solo Leveling",
+          "alt_names": [
+            {
+              "name": "Na Honjaman Level-Up"
+            },
+            {
+              "name": "나 혼자만 레벨업"
+            }
+          ],
+          "alt_name": "Na Honjaman Level-Up",
+          "match_field": "name",
+          "slug": "solo-leveling",
+          "cover": "https://rx.comizy.io/covers/c8ccb9d017d6.webp",
+          "status": "completed",
+          "rating": 5,
+          "summary": "10 years ago, after “the Gate” that connected the real world with the monster world opened, some of the ordinary, everyday people received the power to hunt monsters within the Gate. They are known as “Hunters”. However, not all Hunters are powerful. My name is Sung Jin-Woo, an E-rank Hunter. I’m someone who has to risk his life in the lowliest of dungeons, the “World’s Weakest”. Having no skills whatsoever to display, I barely earned the required money by fighting in low-leveled dungeons… at least until I found a hidden dungeon with the hardest difficulty within the D-rank dungeons! In the end, as I was accepting death, I suddenly received a strange power, a quest log that only I could see, a secret to leveling up that only I know about! If I trained in accordance with my quests and hunted monsters, my level would rise. Changing from the weakest Hunter to the strongest S-rank Hunter!\r\n\r\n---\r\n**Links:**\r\n\r\n- Official English Translation [<Pocket Comics>](https://www.pocketcomics.com/comic/320) | [<WebNovel>](https://www.webnovel.com/comic/only-i-level-up-(solo-leveling)_15227640605485101) | [<Tapas>](https://tapas.io/series/solo-leveling-comic/info)\r\n- Alternate Official Raw - [Kakao Webtoon](https://webtoon.kakao.com/content/나-혼자만-레벨업/2320)",
+          "stats": {
+            "views": 156457,
+            "day_views": 786,
+            "week_views": 3350,
+            "month_views": 31890,
+            "bookmarks_count": 197,
+            "comments_count": 291,
+            "chapters_count": 270,
+            "ratings_count": 2,
+            "reviews_count": 1
+          },
+          "updated_at": "2025-01-10T14:29:04.000Z",
+          "cv": 1798602321383,
+          "is_new": false,
+          "is_hot": false,
+          "is_adult": false,
+          "cover_censored": false,
+          "latest_chapters": [
+            {
+              "id": "GNz03maj",
+              "url": "/solo-leveling/chapter-202",
+              "name": "Chapter 202",
+              "slug": "chapter-202",
+              "created_at": "2025-01-10T14:29:04.000Z",
+              "updated_at": "2025-01-10T14:29:04.000Z",
+              "number": 270,
+              "cv": 1798602321383
+            },
+            {
+              "id": "A5LPRkp5",
+              "url": "/solo-leveling/chapter-201",
+              "name": "Chapter 201",
+              "slug": "chapter-201",
+              "created_at": "2025-01-10T14:29:04.000Z",
+              "updated_at": "2025-01-10T14:29:04.000Z",
+              "number": 269,
+              "cv": 1798602321383
+            }
+          ],
+          "genres": [
+            {
+              "name": "Action",
+              "slug": "action"
+            },
+            {
+              "name": "Adventure",
+              "slug": "adventure"
+            },
+            {
+              "name": "Fantasy",
+              "slug": "fantasy"
+            },
+            {
+              "name": "Drama",
+              "slug": "drama"
+            }
+          ],
+          "type": {
+            "name": "manhwa",
+            "slug": "manhwa"
+          },
+          "is_uncensored": false,
+          "is_raw": false,
+          "is_mtl": false,
+          "has_sub": false,
+          "has_dub": false,
+          "anime_season": null,
+          "episode_duration": null
+        },
+        {
+          "id": "kNxmqv5E",
+          "url": "/solo-leveling-ragnarok",
+          "name": "Solo Leveling: Ragnarok",
+          "alt_names": [
+            {
+              "name": "나 혼자만 레벨업 : 라그나로크"
+            },
+            {
+              "name": "Upando Sozinho: Ragnarok"
+            }
+          ],
+          "alt_name": "나 혼자만 레벨업 : 라그나로크",
+          "match_field": "name",
+          "slug": "solo-leveling-ragnarok",
+          "cover": "https://rx.comizy.io/covers/391dc7f9fa27.webp",
+          "status": "ongoing",
+          "rating": 5,
+          "summary": "Following the tragic demise of one of their members, the Absolute Ones — the architects of the numerous universes beyond our own — desperately attempt to replace the power vacuum created by their deceased sibling. With the fate of earth once again at risk as gates unleash monsters into our realm, Sung Suho is compelled to rise to the challenge and conquer the shadow dungeon while uncovering the legendary legacy of his father.",
+          "stats": {
+            "views": 33929,
+            "day_views": 394,
+            "week_views": 1188,
+            "month_views": 11080,
+            "bookmarks_count": 102,
+            "comments_count": 42,
+            "chapters_count": 85,
+            "ratings_count": 1,
+            "reviews_count": 1,
+            "manga_only_comments_count": 1
+          },
+          "updated_at": "2026-12-30T15:05:06.000Z",
+          "cv": 1798643107240,
+          "is_new": false,
+          "is_hot": false,
+          "is_adult": false,
+          "cover_censored": false,
+          "latest_chapters": [
+            {
+              "id": "NALpY8zO",
+              "url": "/solo-leveling-ragnarok/chapter-79",
+              "name": "Chapter 79",
+              "slug": "chapter-79",
+              "created_at": "2026-12-30T15:05:06.000Z",
+              "updated_at": "2026-12-30T15:05:06.000Z",
+              "number": 85,
+              "cv": 1798643107240
+            },
+            {
+              "id": "OaRM7qMN",
+              "url": "/solo-leveling-ragnarok/chapter-78",
+              "name": "Chapter 78",
+              "slug": "chapter-78",
+              "created_at": "2026-12-23T14:40:02.000Z",
+              "updated_at": "2026-12-25T19:11:49.000Z",
+              "number": 84,
+              "cv": 1798643107240
+            }
+          ],
+          "genres": [
+            {
+              "name": "Action",
+              "slug": "action"
+            },
+            {
+              "name": "Adventure",
+              "slug": "adventure"
+            },
+            {
+              "name": "Comedy",
+              "slug": "comedy"
+            },
+            {
+              "name": "Drama",
+              "slug": "drama"
+            }
+          ],
+          "type": {
+            "name": "manhwa",
+            "slug": "manhwa"
+          },
+          "is_uncensored": false,
+          "is_raw": false,
+          "is_mtl": false,
+          "has_sub": false,
+          "has_dub": false,
+          "anime_season": null,
+          "episode_duration": null
+        }
+      ],
+      "pagination": {
+        "total": 677,
+        "page": 1,
+        "limit": 20,
+        "total_pages": 34,
+        "has_next": true,
+        "has_previous": false,
+        "next_cursor": "Wzc3Ljk4NTg5LDE3OTg2MDAwNzAwMDAsMTM1ODA2XQ",
+        "total_relation": "eq"
+      }
+    },
+    "message": "Search completed successfully"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "request": "GET https://api.comizy.io/titles/by-slug/does-not-exist-xyz?include=details",
+  "recordedAt": "2026-12-30T15:30:00Z",
+  "note": "unknown slug",
+  "status": 404,
+  "body": {
+    "success": false,
+    "message": "Title not found",
+    "code": "NOT_FOUND",
+    "context": {
+      "slug": "does-not-exist-xyz"
+    },
+    "errors": [
+      "Title not found"
+    ],
+    "timestamp": "2026-12-30T15:29:22.390Z"
+  }
+}

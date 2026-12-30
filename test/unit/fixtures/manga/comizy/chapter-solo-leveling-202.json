@@ -1,0 +1,46 @@
+{
+  "request": "GET https://api.comizy.io/titles/by-slug/solo-leveling/chapters/chapter-202?include=details",
+  "recordedAt": "2026-12-30T15:30:00Z",
+  "note": "Chapter 202 of Solo Leveling, trimmed to its first three page images",
+  "status": 200,
+  "body": {
+    "success": true,
+    "data": {
+      "content_type": "manga",
+      "chapter": {
+        "id": "GNz03maj",
+        "url": "/solo-leveling/chapter-202",
+        "name": "Chapter 202",
+        "slug": "chapter-202",
+        "views": 381,
+        "comments_count": 1,
+        "updated_at": "2025-01-10T14:29:04.000Z",
+        "number": 270,
+        "cv": 1798631413359,
+        "images": [
+          "https://bx.cmzcdnb.site/e/E0BcDwYeBVVSUk0BAQAFBlNWXhlRUlUKAAQGAVEFBVI.webp",
+          "https://cx.cmzcdnb.site/e/E0BcDwYeBVVSUk0BAQAFBlNWXhkHVVILAlJcUVBXU1M.webp",
+          "https://dx.cmzcdnb.site/e/E0BcDwYeBVVSUk0BAQAFBlNWXhlUAVYAUlZdDFwGBAE.webp"
+        ],
+        "pages": [
+          {
+            "url": "https://bx.cmzcdnb.site/e/E0BcDwYeBVVSUk0BAQAFBlNWXhlRUlUKAAQGAVEFBVI.webp",
+            "width": 760,
+            "height": 13820
+          },
+          {
+            "url": "https://cx.cmzcdnb.site/e/E0BcDwYeBVVSUk0BAQAFBlNWXhkHVVILAlJcUVBXU1M.webp",
+            "width": 760,
+            "height": 13770
+          },
+          {
+            "url": "https://dx.cmzcdnb.site/e/E0BcDwYeBVVSUk0BAQAFBlNWXhlUAVYAUlZdDFwGBAE.webp",
+            "width": 760,
+            "height": 14601
+          }
+        ]
+      },
+      "new_url": "/solo-leveling/chapter-202"
+    }
+  }
+}

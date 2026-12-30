@@ -1,0 +1,242 @@
+{
+  "request": "GET https://api.comizy.io/titles/by-slug/solo-leveling?include=details",
+  "recordedAt": "2026-12-30T15:30:00Z",
+  "note": "detail for Solo Leveling; alt_names, genres, tags, themes, demographics, formats, latest_chapters and chapters cut to a few",
+  "status": 200,
+  "body": {
+    "success": true,
+    "data": {
+      "title": {
+        "id": "4N90moOv",
+        "url": "/solo-leveling",
+        "name": "Solo Leveling",
+        "alt_names": [
+          {
+            "name": "Na Honjaman Level-Up"
+          },
+          {
+            "name": "나 혼자만 레벨업"
+          }
+        ],
+        "alt_name": "Na Honjaman Level-Up",
+        "slug": "solo-leveling",
+        "cover": "https://rx.comizy.io/covers/c8ccb9d017d6.webp",
+        "summary": "10 years ago, after “the Gate” that connected the real world with the monster world opened, some of the ordinary, everyday people received the power to hunt monsters within the Gate. They are known as “Hunters”. However, not all Hunters are powerful. My name is Sung Jin-Woo, an E-rank Hunter. I’m someone who has to risk his life in the lowliest of dungeons, the “World’s Weakest”. Having no skills whatsoever to display, I barely earned the required money by fighting in low-leveled dungeons… at least until I found a hidden dungeon with the hardest difficulty within the D-rank dungeons! In the end, as I was accepting death, I suddenly received a strange power, a quest log that only I could see, a secret to leveling up that only I know about! If I trained in accordance with my quests and hunted monsters, my level would rise. Changing from the weakest Hunter to the strongest S-rank Hunter!\r\n\r\n---\r\n**Links:**\r\n\r\n- Official English Translation [<Pocket Comics>](https://www.pocketcomics.com/comic/320) | [<WebNovel>](https://www.webnovel.com/comic/only-i-level-up-(solo-leveling)_15227640605485101) | [<Tapas>](https://tapas.io/series/solo-leveling-comic/info)\r\n- Alternate Official Raw - [Kakao Webtoon](https://webtoon.kakao.com/content/나-혼자만-레벨업/2320)",
+        "status": "Completed",
+        "content_rating": "safe",
+        "rating": 5,
+        "stats": {
+          "views": 156423,
+          "day_views": 0,
+          "week_views": 0,
+          "month_views": 0,
+          "bookmarks_count": 197,
+          "comments_count": 291,
+          "manga_only_comments_count": 0,
+          "chapters_count": 270,
+          "ratings_count": 2,
+          "reviews_count": 1
+        },
+        "updated_at": "2025-01-10T14:29:04.000Z",
+        "release_date": "2018",
+        "cv": 1798631413359,
+        "genres": [
+          {
+            "name": "Action",
+            "slug": "action",
+            "titles_count": 19540
+          },
+          {
+            "name": "Adventure",
+            "slug": "adventure",
+            "titles_count": 13116
+          },
+          {
+            "name": "Fantasy",
+            "slug": "fantasy",
+            "titles_count": 28959
+          },
+          {
+            "name": "Drama",
+            "slug": "drama",
+            "titles_count": 36148
+          }
+        ],
+        "authors": [
+          {
+            "name": "h-goon (현군)",
+            "slug": "h-goon"
+          },
+          {
+            "name": "추공 (Chugong)",
+            "slug": "chugong"
+          },
+          {
+            "name": "Gi So-Ryeong (기소령)",
+            "slug": "gi-so-ryeong"
+          },
+          {
+            "name": "Jang Sung-Lak",
+            "slug": "jang-sung-lak"
+          },
+          {
+            "name": "Gee So-Lyung",
+            "slug": "gee-so-lyung"
+          }
+        ],
+        "artists": [
+          {
+            "name": "Jang Sung-Rak (장성락)",
+            "slug": "jang-sung-rak"
+          },
+          {
+            "name": "REDICE Studio (레드아이스 스튜디오)",
+            "slug": "redice-studio"
+          }
+        ],
+        "themes": [],
+        "demographics": [
+          {
+            "name": "Shounen",
+            "slug": "shounen",
+            "titles_count": 9297
+          }
+        ],
+        "formats": [
+          {
+            "name": "Adaptation",
+            "slug": "adaptation",
+            "titles_count": 4321
+          },
+          {
+            "name": "Web Comic",
+            "slug": "web-comic",
+            "titles_count": 6961
+          }
+        ],
+        "type": {
+          "name": "manhwa",
+          "slug": "manhwa"
+        },
+        "latest_chapters": [
+          {
+            "id": "GNz03maj",
+            "url": "/solo-leveling/chapter-202",
+            "name": "Chapter 202",
+            "slug": "chapter-202",
+            "updated_at": "2025-01-10T14:29:04.000Z",
+            "number": null,
+            "cv": 1798631413359
+          },
+          {
+            "id": "A5LPRkp5",
+            "url": "/solo-leveling/chapter-201",
+            "name": "Chapter 201",
+            "slug": "chapter-201",
+            "updated_at": "2025-01-10T14:29:04.000Z",
+            "number": null,
+            "cv": 1798631413359
+          }
+        ],
+        "tags": [
+          {
+            "name": "21st Century",
+            "slug": "21st-century"
+          },
+          {
+            "name": "Absent Husband",
+            "slug": "absent-husband"
+          }
+        ],
+        "first_chapter": {
+          "id": "eOarYAWN",
+          "url": "/solo-leveling/chapter-0-1",
+          "name": "Chapter 0.1",
+          "slug": "chapter-0-1",
+          "updated_at": "2026-06-25T12:27:51.000Z",
+          "number": null,
+          "cv": 1798631413359
+        },
+        "is_new": false,
+        "is_hot": false,
+        "is_adult": false,
+        "cover_censored": false,
+        "trackers": [
+          {
+            "name": "anilist",
+            "slug": "anilist",
+            "url": "https://anilist.co/manga/105398"
+          },
+          {
+            "name": "mangaupdates",
+            "slug": "mangaupdates",
+            "url": "https://www.mangaupdates.com/series/6z1uqw7"
+          },
+          {
+            "name": "mangabaka",
+            "slug": "mangabaka",
+            "url": "https://mangabaka.org/3397"
+          },
+          {
+            "name": "mal",
+            "slug": "mal",
+            "url": "https://myanimelist.net/manga/121496"
+          },
+          {
+            "name": "mangadex",
+            "slug": "mangadex",
+            "url": "https://mangadex.org/title/32d76d19-8a05-4db0-9fc2-e0b0648fe9d0"
+          }
+        ],
+        "volumes": [],
+        "rating_stats": {
+          "average": 5,
+          "total": 2,
+          "distribution": [
+            {
+              "rating": 5,
+              "count": 2,
+              "percentage": 100
+            },
+            {
+              "rating": 4,
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "rating": 3,
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "rating": 2,
+              "count": 0,
+              "percentage": 0
+            },
+            {
+              "rating": 1,
+              "count": 0,
+              "percentage": 0
+            }
+          ]
+        },
+        "chapters": [
+          {
+            "id": "GNz03maj",
+            "url": "/solo-leveling/chapter-202",
+            "name": "Chapter 202",
+            "slug": "chapter-202",
+            "views": 380,
+            "comments_count": 1,
+            "updated_at": "2025-01-10T14:29:04.000Z",
+            "number": 270,
+            "cv": 1798631413359
+          }
+        ]
+      },
+      "new_url": "/solo-leveling",
+      "title_sqid": "4N90moOv",
+      "latest_comments": []
+    }
+  }
+}

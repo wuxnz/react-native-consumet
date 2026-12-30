@@ -3,6 +3,7 @@ import { MangaHere } from './mangahere';
 import { MangaKakalot } from './mangakakalot';
 import { MangaPill } from './mangapill';
 import { AsuraScans } from './asurascans';
+import { Comizy } from './comizy';
 import { FlameScans } from './flamescans';
 import { WeebCentral } from './weebcentral';
 
@@ -12,6 +13,7 @@ export const MANGA = {
   MangaKakalot,
   MangaPill,
   AsuraScans,
+  Comizy,
   FlameScans,
   WeebCentral,
 };

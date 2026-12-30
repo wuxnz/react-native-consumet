@@ -1,0 +1,168 @@
+{
+  "request": "GET https://api.comizy.io/titles/search?q=solo%20leveling&page=2",
+  "recordedAt": "2026-12-30T15:30:00Z",
+  "note": "page 2 of 34, trimmed to the first two titles",
+  "status": 200,
+  "body": {
+    "success": true,
+    "data": {
+      "items": [
+        {
+          "id": "njZ8D2nN",
+          "url": "/solo-dps",
+          "name": "¡Solo DPS!",
+          "match_field": "name",
+          "slug": "solo-dps",
+          "cover": "https://rx.comizy.io/covers/b0aa3c4ea5d0.webp",
+          "status": "completed",
+          "rating": 0,
+          "summary": "Vicky Tan es una chica dócil y con ansiedad social que vive en la sombra de su confiado y talentoso hermano, Virgilio, un jugador estrella del videojuego Xenith Orion. A pesar de tener sus propias aspiraciones de jugar en el mundo competitivo, Vic teme exponerse a la discriminación y al acoso que algunas mujeres sufren en el mundo de los videojuegos. Sin embargo, cuando surge la oportunidad, Vicky sabe que no puede dejarla escapar. Oculta tras un distintivo disfraz, nuestra protagonista se lanza al mundo de los esports con el apodo de “Aegis”.",
+          "stats": {
+            "views": 4,
+            "day_views": 0,
+            "week_views": 0,
+            "month_views": 4,
+            "bookmarks_count": 0,
+            "comments_count": 0,
+            "chapters_count": 30,
+            "ratings_count": 0,
+            "reviews_count": 0
+          },
+          "updated_at": "2026-12-13T19:12:03.000Z",
+          "cv": 1797041100788,
+          "is_new": false,
+          "is_hot": false,
+          "is_adult": false,
+          "cover_censored": false,
+          "latest_chapters": [
+            {
+              "id": "jZ828ydN",
+              "url": "/solo-dps/chapter-30",
+              "name": "Chapter 30",
+              "slug": "chapter-30",
+              "created_at": "2026-12-12T00:35:01.000Z",
+              "updated_at": "2026-12-13T19:12:03.000Z",
+              "number": 30,
+              "cv": 1797041100788
+            },
+            {
+              "id": "j7vQv2A5",
+              "url": "/solo-dps/chapter-29",
+              "name": "Chapter 29",
+              "slug": "chapter-29",
+              "created_at": "2026-12-12T00:35:01.000Z",
+              "updated_at": "2026-12-12T00:35:01.000Z",
+              "number": 29,
+              "cv": 1797041100788
+            }
+          ],
+          "type": {
+            "name": "other",
+            "slug": "other"
+          },
+          "is_uncensored": false,
+          "is_raw": false,
+          "is_mtl": false,
+          "has_sub": false,
+          "has_dub": false,
+          "anime_season": null,
+          "episode_duration": null,
+          "alt_names": [],
+          "genres": []
+        },
+        {
+          "id": "qObykGzj",
+          "url": "/motae-solo",
+          "name": "Motae Solo",
+          "alt_names": [
+            {
+              "name": "모태솔로수용소"
+            }
+          ],
+          "alt_name": "모태솔로수용소",
+          "match_field": "name",
+          "slug": "motae-solo",
+          "cover": "https://rx.comizy.io/covers/b005c7b69175.webp",
+          "status": "completed",
+          "rating": 0,
+          "summary": "A future Korea in which being single is a serious crime. The riveting tale of escape of an unexpectedly arrested single man and his fellow inmates.\n\n---\n\n- [Original Webtoon S2-3](https://comic.naver.com/webtoon/list?titleId=666670)",
+          "stats": {
+            "views": 46,
+            "day_views": 0,
+            "week_views": 0,
+            "month_views": 46,
+            "bookmarks_count": 1,
+            "comments_count": 0,
+            "chapters_count": 3,
+            "ratings_count": 0,
+            "reviews_count": 0
+          },
+          "updated_at": "2026-12-09T02:25:55.000Z",
+          "cv": 1798402203627,
+          "is_new": false,
+          "is_hot": false,
+          "is_adult": false,
+          "cover_censored": false,
+          "latest_chapters": [
+            {
+              "id": "O67rG7yN",
+              "url": "/motae-solo/chapter-2",
+              "name": "Chapter 2",
+              "slug": "chapter-2",
+              "created_at": "2026-12-07T22:15:13.000Z",
+              "updated_at": "2026-12-09T02:25:55.000Z",
+              "number": 3,
+              "cv": 1798402203627
+            },
+            {
+              "id": "OGXxaXzN",
+              "url": "/motae-solo/chapter-1",
+              "name": "Chapter 1",
+              "slug": "chapter-1",
+              "created_at": "2026-12-07T22:15:13.000Z",
+              "updated_at": "2026-12-09T02:25:55.000Z",
+              "number": 2,
+              "cv": 1798402203627
+            }
+          ],
+          "genres": [
+            {
+              "name": "Action",
+              "slug": "action"
+            },
+            {
+              "name": "Comedy",
+              "slug": "comedy"
+            },
+            {
+              "name": "Drama",
+              "slug": "drama"
+            }
+          ],
+          "type": {
+            "name": "manhwa",
+            "slug": "manhwa"
+          },
+          "is_uncensored": false,
+          "is_raw": false,
+          "is_mtl": false,
+          "has_sub": false,
+          "has_dub": false,
+          "anime_season": null,
+          "episode_duration": null
+        }
+      ],
+      "pagination": {
+        "total": 677,
+        "page": 2,
+        "limit": 20,
+        "total_pages": 34,
+        "has_next": true,
+        "has_previous": true,
+        "next_cursor": "WzcwLjg1MjA4LDE3NzE4NDk0OTQwMDAsMTM0MzZd",
+        "total_relation": "eq"
+      }
+    },
+    "message": "Search completed successfully"
+  }
+}

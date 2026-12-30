@@ -1,0 +1,23 @@
+{
+  "request": "GET https://api.comizy.io/titles/search?q=zzzzqqqxxnf&page=1",
+  "recordedAt": "2026-12-30T15:30:00Z",
+  "note": "no matches",
+  "status": 200,
+  "body": {
+    "success": true,
+    "data": {
+      "items": [],
+      "pagination": {
+        "total": 0,
+        "page": 1,
+        "limit": 20,
+        "total_pages": 0,
+        "has_next": false,
+        "has_previous": false,
+        "next_cursor": null,
+        "total_relation": "eq"
+      }
+    },
+    "message": "Search completed successfully"
+  }
+}
