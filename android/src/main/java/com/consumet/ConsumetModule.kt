@@ -28,6 +28,11 @@ class ConsumetModule(private val reactContext: ReactApplicationContext) :
     }
 
     @ReactMethod
+    override fun getStreamWithWebView(url: String, headers: ReadableMap, match: String, clickSelector: String, promise: Promise) {
+        httpRequestModule.getStreamWithWebView(url, headers, match, clickSelector, promise)
+    }
+
+    @ReactMethod
     override fun makePostRequest(url: String, headers: ReadableMap, body: String, promise: Promise) {
         httpRequestModule.makePostRequest(url, headers, body, promise)
     }

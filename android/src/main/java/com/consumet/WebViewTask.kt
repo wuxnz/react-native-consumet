@@ -10,6 +10,7 @@ import android.webkit.CookieManager
 import android.webkit.RenderProcessGoneDetail
 import android.webkit.WebResourceError
 import android.webkit.WebResourceRequest
+import android.webkit.WebResourceResponse
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import com.facebook.react.bridge.Promise
@@ -52,6 +53,13 @@ internal class WebViewTask(
     var onPageFinished: ((view: WebView) -> Unit)? = null
 
     /**
+     * Called for every resource the page requests, main document and sub-resources alike (including
+     * the XHR/fetch the player makes), with the request URL. Runs off the main thread, so a listener
+     * that settles the task marshals to the main thread itself. Used to capture a stream URL.
+     */
+    var onResourceRequest: ((url: String) -> Unit)? = null
+
+    /**
      * The URL of the page that finished loading last: after a challenge page, the page it turned
      * into, which [onPageFinished] (called for the first page only) doesn't see.
      */
@@ -87,6 +95,12 @@ internal class WebViewTask(
                 if (pageFinished) return
                 pageFinished = true
                 onPageFinished?.invoke(view)
+            }
+
+            override fun shouldInterceptRequest(view: WebView, request: WebResourceRequest): WebResourceResponse? {
+                // Observe every request (the player's XHR/fetch included) without changing it.
+                if (!isSettled) onResourceRequest?.invoke(request.url.toString())
+                return null
             }
 
             override fun onReceivedError(view: WebView, request: WebResourceRequest, error: WebResourceError) {

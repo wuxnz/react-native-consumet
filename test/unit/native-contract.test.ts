@@ -20,6 +20,8 @@ const SPEC: Record<string, string> = {
     '(url: string, headers: { [key: string]: string }) => Promise<{ url: string; html: string; cookies: string; status: string; }>',
   makePostRequestWithWebView:
     '(url: string, headers: { [key: string]: string }, body: string) => Promise<{ url: string; response: string; cookies: string; status: string; contentType: string; }>',
+  getStreamWithWebView:
+    '(url: string, headers: { [key: string]: string }, match: string, clickSelector: string) => Promise<{ url: string; stream: string; cookies: string; status: string; }>',
   makePostRequest:
     '(url: string, headers: { [key: string]: string }, body: string) => Promise<{ statusCode: number; body: string; headers: { [key: string]: string }; }>',
   deobfuscateScript: '(source: string) => Promise<string>',

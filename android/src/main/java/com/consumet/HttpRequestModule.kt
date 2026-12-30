@@ -179,6 +179,64 @@ internal class HttpRequestModule(private val context: Context) {
     }
 
     /**
+     * Loads [url] in a hidden WebView, lets its scripts and player run, and resolves with the first
+     * request whose URL matches [match] (a RegExp source, case-insensitive; a literal substring when
+     * it isn't a valid regex). This captures a stream the page's own JavaScript builds and fetches,
+     * past any in-page encryption. [clickSelector], when not empty, is a CSS selector clicked once
+     * the page has loaded, to start playback. Settles like the other WebView requests: TIMEOUT when
+     * no request matches within 30 s, WEBVIEW_ERROR when the page fails to load or the renderer dies.
+     */
+    fun getStreamWithWebView(url: String, headers: ReadableMap?, match: String, clickSelector: String, promise: Promise) {
+        Log.d(TAG, "getStreamWithWebView called with url: $url")
+        val requestHeaders = RequestHeaders.from(headers)
+        val matches: (String) -> Boolean =
+            try {
+                val regex = Regex(match, RegexOption.IGNORE_CASE)
+                ({ u: String -> regex.containsMatchIn(u) })
+            } catch (e: Exception) {
+                ({ u: String -> u.contains(match, ignoreCase = true) })
+            }
+        handler.post {
+            val task = WebViewTask(context, promise, requestHeaders.userAgent)
+            logConsoleMessages(task)
+            // shouldInterceptRequest runs off the main thread; resolve on it.
+            task.onResourceRequest = { requestUrl ->
+                if (!task.isSettled && matches(requestUrl)) {
+                    handler.post {
+                        if (task.isSettled) return@post
+                        val finalUrl = task.finishedUrl ?: url
+                        val result = WritableNativeMap()
+                        result.putString("url", finalUrl)
+                        result.putString("stream", requestUrl)
+                        result.putString("cookies", CookieManager.getInstance().getCookie(finalUrl) ?: "")
+                        result.putString("status", "success")
+                        task.resolve(result)
+                    }
+                }
+            }
+            if (clickSelector.isNotEmpty()) {
+                task.onPageFinished = { view -> clickWhenReady(task, view, clickSelector, 0) }
+            }
+            seedCookies(url, requestHeaders.cookie)
+            val extra = requestHeaders.webViewExtra
+            task.start { webView ->
+                if (extra.isNotEmpty()) webView.loadUrl(url, extra) else webView.loadUrl(url)
+            }
+        }
+    }
+
+    /** Clicks [selector] once it is on the page, retrying every [POLL_MS] until it is or the task settles. */
+    private fun clickWhenReady(task: WebViewTask, view: WebView, selector: String, attempt: Int) {
+        if (task.isSettled || attempt >= 40) return
+        val js = "(function(){try{var e=document.querySelector(${JSONObject.quote(selector)});" +
+            "if(e){e.click();return 'clicked';}}catch(x){}return 'none';})();"
+        view.evaluateJavascript(js) { result: String? ->
+            if (task.isSettled || decodeJsString(result) == "clicked") return@evaluateJavascript
+            handler.postDelayed({ clickWhenReady(task, view, selector, attempt + 1) }, POLL_MS)
+        }
+    }
+
+    /**
      * Runs [script] on the page and passes on the string it returns. A script that throws or gives
      * no string (the page has no document, say) rejects the task with WEBVIEW_ERROR.
      */

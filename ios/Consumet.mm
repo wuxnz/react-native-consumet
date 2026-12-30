@@ -607,6 +607,21 @@ RCT_EXPORT_MODULE()
   });
 }
 
+#pragma mark - getStreamWithWebView
+
+// Not implemented on iOS yet. WKWebView has no per-request hook like Android's
+// shouldInterceptRequest, so capturing a player-fetched stream needs injected fetch/XHR/media hooks
+// posting to a WKScriptMessageHandler (see src/NativeConsumet.ts). Until that lands this rejects with
+// WEBVIEW_ERROR, so a provider falls back to another server or extension rather than hanging.
+- (void)getStreamWithWebView:(NSString *)urlStr
+                     headers:(NSDictionary *)headers
+                       match:(NSString *)match
+               clickSelector:(NSString *)clickSelector
+                     resolve:(RCTPromiseResolveBlock)resolve
+                      reject:(RCTPromiseRejectBlock)reject {
+  reject(kWebViewErrorCode, @"getStreamWithWebView is not implemented on iOS yet", nil);
+}
+
 #pragma mark - makePostRequest
 
 - (void)makePostRequest:(NSString *)urlStr

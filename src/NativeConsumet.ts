@@ -17,8 +17,8 @@ import { TurboModuleRegistry } from 'react-native';
  * | `ParseError`      | deobfuscateScript        | The Synchrony script did not have the expected format.                     |
  * | `EvaluationError` | deobfuscateScript        | Synchrony threw (e.g. on invalid JavaScript) or gave no string.            |
  *
- * WebView requests (makeGetRequestWithWebView, makePostRequestWithWebView) load the URL in a hidden
- * WebView:
+ * WebView requests (makeGetRequestWithWebView, makePostRequestWithWebView, getStreamWithWebView) load
+ * the URL in a hidden WebView:
  * - Only the main document decides the outcome. Failed sub-resources (images, scripts, iframes)
  *   are ignored, and HTTP error statuses (403, 503, ...) still resolve with the page.
  * - The first page that finishes loading settles the request; later navigations and load errors
@@ -77,6 +77,30 @@ export interface Spec extends TurboModule {
     contentType: string;
   }>;
   /**
+   * Loads `url` in a hidden WebView, lets its scripts and player run, and resolves with the first
+   * network request whose URL matches `match` (a JavaScript RegExp source, tested case-insensitively
+   * — e.g. `\\.m3u8`). This captures a stream that the page's own JavaScript builds and fetches —
+   * past any in-page encryption or handshake — which `makeGetRequestWithWebView` (page HTML only)
+   * can't reach. `clickSelector` is an optional CSS selector clicked once the page has loaded, to
+   * start playback (empty for none); `stream` is the matched URL, `url` the page's final URL, and
+   * `cookies` its cookies. Rejects `WEBVIEW_ERROR` (the page failed to load or the renderer died)
+   * or `TIMEOUT` (no match within 30 s).
+   *
+   * Android captures through `WebViewClient.shouldInterceptRequest`. iOS is not implemented yet and
+   * rejects `WEBVIEW_ERROR`.
+   */
+  getStreamWithWebView(
+    url: string,
+    headers: { [key: string]: string },
+    match: string,
+    clickSelector: string
+  ): Promise<{
+    url: string;
+    stream: string;
+    cookies: string;
+    status: string;
+  }>;
+  /**
    * Plain HTTP POST (OkHttp / URLSession, no WebView). Resolves for every HTTP status;
    * `Content-Type` (matched in any case) defaults to `application/json; charset=utf-8`. Rejects
    * with `HTTP_ERROR`. `headers` has one entry per response header name; a header the response
@@ -113,6 +137,7 @@ export type NativeMethods = Omit<Spec, keyof TurboModule>;
 export const nativeMethods: NativeMethods = {
   makeGetRequestWithWebView: NativeConsumet.makeGetRequestWithWebView,
   makePostRequestWithWebView: NativeConsumet.makePostRequestWithWebView,
+  getStreamWithWebView: NativeConsumet.getStreamWithWebView,
   makePostRequest: NativeConsumet.makePostRequest,
   deobfuscateScript: NativeConsumet.deobfuscateScript,
 };
