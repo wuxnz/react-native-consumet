@@ -422,6 +422,33 @@
       "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/disneymirror/1.0.11.js"
     },
     {
+      "id": "flixhq",
+      "name": "FlixHQ",
+      "description": "Movies and TV series from FlixHQ, streamed through its Vidmoly and file-host players, with subtitles",
+      "version": "1.0.0",
+      "minContextVersion": 1,
+      "author": {
+        "name": "RNConsumet Team",
+        "url": "https://github.com/uwumilabs"
+      },
+      "category": "movies",
+      "factoryName": "createFlixHQ",
+      "baseUrl": "https://flixhqz.net",
+      "logo": "https://flixhqz.net/images/group_1/logo.png",
+      "languages": [
+        "en"
+      ],
+      "nsfw": false,
+      "status": "beta",
+      "extractors": [],
+      "isSourceEmbed": true,
+      "haveMultiServers": true,
+      "distFile": "dist/bundles/providers/movies/flixhq/create-flixhq.js",
+      "lastUpdated": "2026-12-30T20:19:36Z",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/flixhq/1.0.0.js",
+      "sha256": "63aa62011d68811b1565f3b428b400afe07a84c087eaebee4363d074b3e63f0c"
+    },
+    {
       "id": "multimovies",
       "name": "MultiMovies",
       "description": "Movies, TV series and anime from MultiMovies, multi-audio, through its GD mirror and Cineverse players",

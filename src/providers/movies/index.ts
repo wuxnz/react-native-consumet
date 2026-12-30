@@ -1,3 +1,5 @@
+import { FlixHQ } from './flixhq/flixhq';
+import { createFlixHQ } from './flixhq/create-flixhq';
 import { MultiMovies } from './multimovies/multimovies';
 import { createMultiMovies } from './multimovies/create-multimovies';
 import { NetflixMirror, PrimeMirror, DisneyMirror } from './netflixmirror/netflixmirror';
@@ -8,6 +10,8 @@ import { VegaMovies } from './vegamovies/vegamovies';
 import { createVegaMovies } from './vegamovies/create-vegamovies';
 
 export const MOVIES = {
+  FlixHQ,
+  createFlixHQ,
   MultiMovies,
   NetflixMirror,
   PrimeMirror,

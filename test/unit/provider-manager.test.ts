@@ -55,6 +55,7 @@ describe('registry ids and prototypes (EXT-2)', () => {
       primemirror: true,
       disneymirror: true,
       multimovies: true,
+      flixhq: true,
     };
     const idsOf = (category: string) =>
       registry.extensions.filter((e) => e.category === category).map((e) => e.id).sort();

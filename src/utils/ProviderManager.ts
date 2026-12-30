@@ -82,7 +82,13 @@ export type KnownAnimeProviderId =
   | 'justanime'
   | 'kaa'
   | 'yenime';
-export type KnownMovieProviderId = 'vegamovies' | 'netflixmirror' | 'primemirror' | 'disneymirror' | 'multimovies';
+export type KnownMovieProviderId =
+  | 'vegamovies'
+  | 'netflixmirror'
+  | 'primemirror'
+  | 'disneymirror'
+  | 'multimovies'
+  | 'flixhq';
 
 /** Any registry id; known ids autocomplete, and providers added to a registry later still type-check. */
 export type AnimeProviderId = KnownAnimeProviderId | (string & {});

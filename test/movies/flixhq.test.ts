@@ -1,0 +1,54 @@
+import { FlixHQ } from '../../src/providers/movies/flixhq/flixhq';
+import { TvType } from '../../src/models';
+import { expectMediaInfo, expectMediaSearch, expectServers, expectSources } from '../unit/helpers/media-contract';
+
+jest.setTimeout(180000);
+
+const flixhq = new FlixHQ();
+
+test('search finds a movie and a series', async () => {
+  const movies = await flixhq.search('The Hunger Games');
+  expectMediaSearch(movies);
+  const hg = movies.results.find((r) => r.id === 'movie/the-hunger-games-2012-watch-online');
+  expect(hg).toBeDefined();
+  expect(hg!.title).toBe('The Hunger Games');
+  expect(hg!.type).toBe(TvType.MOVIE);
+  expect(hg!.releaseDate).toBe('2012');
+
+  const series = await flixhq.search('Breaking Bad');
+  const bb = series.results.find((r) => r.id === 'series/breaking-bad-2008-watch-online');
+  expect(bb).toBeDefined();
+  expect(bb!.type).toBe(TvType.TVSERIES);
+});
+
+test('a movie plays end to end', async () => {
+  const info = await flixhq.fetchMediaInfo('movie/the-hunger-games-2012-watch-online');
+  expectMediaInfo(info);
+  expect(info.type).toBe(TvType.MOVIE);
+  expect(info.episodes).toHaveLength(1);
+
+  const servers = await flixhq.fetchEpisodeServers('movie/the-hunger-games-2012-watch-online');
+  expectServers(servers);
+  expect(servers.length).toBeGreaterThan(0);
+
+  const sources = await flixhq.fetchEpisodeSources('movie/the-hunger-games-2012-watch-online');
+  expectSources(sources);
+  expect(sources.sources.length).toBeGreaterThan(0);
+  expect(sources.sources.some((s) => s.isM3U8)).toBe(true);
+  expect(sources.sources[0]!.url).toMatch(/^https?:\/\/.+\.m3u8/);
+});
+
+test('a series lists its seasons and episodes', async () => {
+  const info = await flixhq.fetchMediaInfo('series/breaking-bad-2008-watch-online');
+  expectMediaInfo(info);
+  expect(info.type).toBe(TvType.TVSERIES);
+  expect(info.episodes!.length).toBeGreaterThan(50);
+  const ep1 = info.episodes!.find((e) => e.season === 1 && e.number === 1)!;
+  expect(ep1).toBeDefined();
+  expect(ep1.id).toBe('series/breaking-bad-2008-watch-online$s01-e01');
+  expect(ep1.url).toMatch(/\/episode\/breaking-bad-2008-watch-online\/s01-e01\/$/);
+  expect(info.episodes!.some((e) => (e.season ?? 0) > 1)).toBe(true);
+  // Episode sources use the same resolver the movie test verifies; the site currently serves no
+  // series streams (every episode's /ajax/ajax.php answers "No playable sources"), so a source
+  // fetch here reports not-found rather than a stream until the site populates its series.
+});

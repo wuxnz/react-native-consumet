@@ -51,6 +51,7 @@ On bundled classes, `languages`, `baseUrl`, `logo` and `classPath` may be protec
 | NetflixMirror | `MOVIES.NetflixMirror` | `netflixmirror` (beta)     | [NetflixMirror](../providers/movies/netflixmirror.md) |
 | PrimeMirror   | `MOVIES.PrimeMirror`   | `primemirror` (beta)       | same API as NetflixMirror                             |
 | DisneyMirror  | `MOVIES.DisneyMirror`  | `disneymirror` (beta)      | same API as NetflixMirror                             |
+| FlixHQ        | `MOVIES.FlixHQ`        | `flixhq` (beta)            | [FlixHQ](../providers/movies/flixhq.md)               |
 | VegaMovies    | `MOVIES.VegaMovies`    | `vegamovies` (alpha)       |                                                       |
 | MultiMovies   | `MOVIES.MultiMovies`   | `multimovies` (beta)       | [MultiMovies](../providers/movies/multimovies.md)     |
 | MultiStream   | `MOVIES.MultiStream`   | not in the registry        |                                                       |
