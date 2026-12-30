@@ -249,7 +249,7 @@
       "id": "anizone",
       "name": "AniZone",
       "description": "Anime from anizone.to, subbed, with soft subtitles, seek-bar previews and intro and outro times",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "minContextVersion": 1,
       "author": {
         "name": "RNConsumet Team",
@@ -271,9 +271,9 @@
       "isSourceDirect": true,
       "haveMultiServers": false,
       "distFile": "dist/bundles/providers/anime/anizone/create-anizone.js",
-      "lastUpdated": "2026-12-30T09:13:56Z",
-      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/anizone/1.0.0.js",
-      "sha256": "0d2bded97d1759f5de44dbdcd49ca9604b91e8db8557ad5aa35068e636e2cbcd"
+      "lastUpdated": "2026-12-30T09:20:57Z",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/anizone/1.0.1.js",
+      "sha256": "bc1a00e81c2d7ced53cd6072f43adcb92b95597564767c6907bf742765e05560"
     },
     {
       "id": "vegamovies",
