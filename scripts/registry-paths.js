@@ -99,6 +99,7 @@ module.exports = {
   SIGNING_KEYS_FILE,
   BUNDLE_DIR,
   librarySource,
+  rawRepoUrl,
   readRegistry,
   registryLayout,
   isBundleFile,

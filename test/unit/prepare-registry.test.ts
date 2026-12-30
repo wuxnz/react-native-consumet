@@ -5,7 +5,9 @@ import path from 'path';
 
 // Runs scripts/prepare-registry.js against a throwaway repo, so exit codes and writes are real.
 const REPO = path.join(__dirname, '../..');
-const RAW_BASE = 'https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main';
+// The repository package.json names, which the published URLs point at: a fork publishes its own.
+const { rawRepoUrl } = require('../../scripts/registry-paths');
+const RAW_BASE = `${rawRepoUrl(REPO)}/refs/heads/main`;
 const DIST_FILE = 'dist/bundles/extractors/foo.js';
 const PUBLISHED = 'registry/extractors/foo/1.0.0.js';
 const LOCAL_DIST_MAP = 'apps/src/registry/local-dist-map.ts';
