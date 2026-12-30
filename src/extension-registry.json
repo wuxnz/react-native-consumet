@@ -8,7 +8,8 @@
     },
     "website": "https://github.com/uwumilabs/react-native-consumet",
     "publicKeys": [
-      "b9ad0544013146b7ddeeb31730de28e6012a23ad53dad0f8d82a56848b9ba7f6"
+      "b9ad0544013146b7ddeeb31730de28e6012a23ad53dad0f8d82a56848b9ba7f6",
+      "5b896e964cdf10460cf55bb83039c2370d6f02ecc7940c8c50bc7806e42535c5"
     ]
   },
   "extractors": [
@@ -16,73 +17,73 @@
       "name": "Kwik",
       "version": "1.3.2",
       "minContextVersion": 1,
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extractors/kwik/1.3.2.js",
       "sha256": "63ccaa2c9cded939c826a09714070bd3820e0585de2b1997f7617b5872a2ba97",
-      "distFile": "dist/bundles/extractors/kwik.js"
+      "distFile": "dist/bundles/extractors/kwik.js",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extractors/kwik/1.3.2.js"
     },
     {
       "name": "Krussdomi",
       "version": "1.0.0",
       "minContextVersion": 1,
       "distFile": "dist/bundles/extractors/krussdomi.js",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extractors/krussdomi/1.0.0.js",
-      "sha256": "c163673ce066f335bbd44a747c2f848a910ce867d375e07270a4e59a1f2c8143"
+      "sha256": "c163673ce066f335bbd44a747c2f848a910ce867d375e07270a4e59a1f2c8143",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extractors/krussdomi/1.0.0.js"
     },
     {
       "name": "MegaPlay",
       "version": "1.1.1",
       "minContextVersion": 1,
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extractors/megaplay/1.1.1.js",
       "sha256": "f2acbf3a117dceef45ccba866219dbb1737d28979279681102295bc779cd74da",
-      "distFile": "dist/bundles/extractors/megaplay.js"
+      "distFile": "dist/bundles/extractors/megaplay.js",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extractors/megaplay/1.1.1.js"
     },
     {
       "name": "Settlar",
       "version": "1.0.0",
       "minContextVersion": 1,
       "distFile": "dist/bundles/extractors/settlar.js",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extractors/settlar/1.0.0.js",
-      "sha256": "1b0c8dc267272d3ab48879075312a551f7884f28149038dee49b6728262305ff"
+      "sha256": "1b0c8dc267272d3ab48879075312a551f7884f28149038dee49b6728262305ff",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extractors/settlar/1.0.0.js"
     },
     {
       "name": "Gofile",
       "version": "1.1.2",
       "minContextVersion": 1,
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extractors/gofile/1.1.2.js",
       "sha256": "0b4badcfb43c4566088ee8c6beb3af3793a8da6cab820297057e1b9df0ae9769",
-      "distFile": "dist/bundles/extractors/gofile.js"
+      "distFile": "dist/bundles/extractors/gofile.js",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extractors/gofile/1.1.2.js"
     },
     {
       "name": "HubCloud",
       "version": "1.2.3",
       "minContextVersion": 1,
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extractors/hubcloud/1.2.3.js",
       "sha256": "6ba813daa2a35bd0e777378658dc95d945d12338afc1e01ece420f16cd68a7f3",
-      "distFile": "dist/bundles/extractors/hubcloud.js"
+      "distFile": "dist/bundles/extractors/hubcloud.js",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extractors/hubcloud/1.2.3.js"
     },
     {
       "name": "VidHide",
       "version": "1.2.0",
       "minContextVersion": 1,
       "distFile": "dist/bundles/extractors/vidhide.js",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extractors/vidhide/1.2.0.js",
-      "sha256": "e11fb666fc276b949c8297e2989d673d33ba3024c1bdea584495823c3c1a7116"
+      "sha256": "e11fb666fc276b949c8297e2989d673d33ba3024c1bdea584495823c3c1a7116",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extractors/vidhide/1.2.0.js"
     },
     {
       "name": "GdMirror",
       "version": "1.0.0",
       "minContextVersion": 1,
       "distFile": "dist/bundles/extractors/gdmirror.js",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extractors/gdmirror/1.0.0.js",
-      "sha256": "08cb78ce1351586d40982be124d92c1e4f7e29ed698f32c1c32a634da432be3d"
+      "sha256": "08cb78ce1351586d40982be124d92c1e4f7e29ed698f32c1c32a634da432be3d",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extractors/gdmirror/1.0.0.js"
     },
     {
       "name": "Cineverse",
       "version": "1.0.0",
       "minContextVersion": 1,
       "distFile": "dist/bundles/extractors/cineverse.js",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extractors/cineverse/1.0.0.js",
-      "sha256": "9b3b23b47bf7fc773ea900212791e938fdc818e48cb58fae3c03e5757b4e9b40"
+      "sha256": "9b3b23b47bf7fc773ea900212791e938fdc818e48cb58fae3c03e5757b4e9b40",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extractors/cineverse/1.0.0.js"
     }
   ],
   "extensions": [
@@ -97,7 +98,6 @@
         "url": "https://github.com/uwumilabs"
       },
       "category": "anime",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extensions/animepahe/1.3.4.js",
       "factoryName": "createAnimePahe",
       "baseUrl": "https://animepahe.pw",
       "logo": "https://animepahe.pw/web-app-manifest-512x512.png",
@@ -117,7 +117,8 @@
       "isSourceEmbed": true,
       "haveMultiServers": false,
       "sha256": "dde8734faaffa49a23e6eedf86194019afb59c81261198388e7cafee08172f9b",
-      "distFile": "dist/bundles/providers/anime/animepahe/create-animepahe.js"
+      "distFile": "dist/bundles/providers/anime/animepahe/create-animepahe.js",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/animepahe/1.3.4.js"
     },
     {
       "id": "anikoto",
@@ -148,8 +149,8 @@
       "haveMultiServers": true,
       "distFile": "dist/bundles/providers/anime/anikoto/create-anikoto.js",
       "lastUpdated": "2026-12-30T08:22:55Z",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extensions/anikoto/1.2.7.js",
-      "sha256": "92f3cf6ce5dbf6476d54e5aa9c6893d6fdf794a1a9842e7f23a9dde071b50ab8"
+      "sha256": "92f3cf6ce5dbf6476d54e5aa9c6893d6fdf794a1a9842e7f23a9dde071b50ab8",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/anikoto/1.2.7.js"
     },
     {
       "id": "anipm",
@@ -180,8 +181,8 @@
       "haveMultiServers": true,
       "distFile": "dist/bundles/providers/anime/anipm/create-anipm.js",
       "lastUpdated": "2026-12-12T13:16:17Z",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extensions/anipm/1.0.1.js",
-      "sha256": "3f01c41136d9796a470e56a2c00dda16bfe84dbb79b33e936463a79df916a665"
+      "sha256": "3f01c41136d9796a470e56a2c00dda16bfe84dbb79b33e936463a79df916a665",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/anipm/1.0.1.js"
     },
     {
       "id": "anisuge",
@@ -211,8 +212,8 @@
       "haveMultiServers": true,
       "distFile": "dist/bundles/providers/anime/anisuge/create-anisuge.js",
       "lastUpdated": "2026-12-30T08:03:35Z",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extensions/anisuge/1.0.0.js",
-      "sha256": "bcb8cd2e353b4e7145f9a770b10592d7e2052a33f83f1cf5e1b8daa34e598c55"
+      "sha256": "bcb8cd2e353b4e7145f9a770b10592d7e2052a33f83f1cf5e1b8daa34e598c55",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/anisuge/1.0.0.js"
     },
     {
       "id": "kaa",
@@ -242,8 +243,8 @@
       "haveMultiServers": true,
       "distFile": "dist/bundles/providers/anime/kaa/create-kaa.js",
       "lastUpdated": "2026-12-30T08:03:35Z",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extensions/kaa/1.0.0.js",
-      "sha256": "295d8ddfca8e3245fca70e896f2e84ac25e08e7fcab06e849254de03f47d067d"
+      "sha256": "295d8ddfca8e3245fca70e896f2e84ac25e08e7fcab06e849254de03f47d067d",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/kaa/1.0.0.js"
     },
     {
       "id": "vegamovies",
@@ -256,7 +257,6 @@
         "url": "https://github.com/uwumilabs"
       },
       "category": "movies",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extensions/vegamovies/1.4.4.js",
       "factoryName": "createVegaMovies",
       "baseUrl": "https://vegamoviez.im",
       "logo": "https://vegamoviez.im/images/favicon-32x32.png",
@@ -275,7 +275,8 @@
       "isSourceDirect": true,
       "haveMultiServers": true,
       "sha256": "ea745d07c4736a11eac081e7da904a6a7a8d5a1b416c585b4588da3a547b6563",
-      "distFile": "dist/bundles/providers/movies/vegamovies/create-vegamovies.js"
+      "distFile": "dist/bundles/providers/movies/vegamovies/create-vegamovies.js",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/vegamovies/1.4.4.js"
     },
     {
       "id": "netflixmirror",
@@ -288,7 +289,6 @@
         "url": "https://github.com/uwumilabs"
       },
       "category": "movies",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extensions/netflixmirror/1.0.11.js",
       "factoryName": "createNetflixMirror",
       "baseUrl": "https://net90.cc",
       "logo": "https://net90.cc/img/nf2/icon_x192.png",
@@ -303,7 +303,8 @@
       "isSourceDirect": true,
       "haveMultiServers": false,
       "sha256": "bbd1a41096b4a81650fd19722350cb739f748299fc8beb21b1f0ee897054f1b0",
-      "distFile": "dist/bundles/providers/movies/netflixmirror/create-netflixmirror.js"
+      "distFile": "dist/bundles/providers/movies/netflixmirror/create-netflixmirror.js",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/netflixmirror/1.0.11.js"
     },
     {
       "id": "primemirror",
@@ -316,7 +317,6 @@
         "url": "https://github.com/uwumilabs"
       },
       "category": "movies",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extensions/primemirror/1.0.11.js",
       "factoryName": "createPrimeMirror",
       "baseUrl": "https://net90.cc",
       "logo": "https://net90.cc/img/nf2/icon_x192.png",
@@ -331,7 +331,8 @@
       "isSourceDirect": true,
       "haveMultiServers": false,
       "sha256": "bbd1a41096b4a81650fd19722350cb739f748299fc8beb21b1f0ee897054f1b0",
-      "distFile": "dist/bundles/providers/movies/netflixmirror/create-netflixmirror.js"
+      "distFile": "dist/bundles/providers/movies/netflixmirror/create-netflixmirror.js",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/primemirror/1.0.11.js"
     },
     {
       "id": "disneymirror",
@@ -344,7 +345,6 @@
         "url": "https://github.com/uwumilabs"
       },
       "category": "movies",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extensions/disneymirror/1.0.11.js",
       "factoryName": "createDisneyMirror",
       "baseUrl": "https://net90.cc",
       "logo": "https://net90.cc/img/nf2/icon_x192.png",
@@ -359,7 +359,8 @@
       "isSourceDirect": true,
       "haveMultiServers": false,
       "sha256": "bbd1a41096b4a81650fd19722350cb739f748299fc8beb21b1f0ee897054f1b0",
-      "distFile": "dist/bundles/providers/movies/netflixmirror/create-netflixmirror.js"
+      "distFile": "dist/bundles/providers/movies/netflixmirror/create-netflixmirror.js",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/disneymirror/1.0.11.js"
     },
     {
       "id": "multimovies",
@@ -388,8 +389,8 @@
       "haveMultiServers": true,
       "distFile": "dist/bundles/providers/movies/multimovies/create-multimovies.js",
       "lastUpdated": "2026-12-29T15:32:08Z",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extensions/multimovies/2.0.1.js",
-      "sha256": "c3eb16ea96cb572b8703c8998a08459086c61bf77e35f78dd7e7a0f8a231498a"
+      "sha256": "c3eb16ea96cb572b8703c8998a08459086c61bf77e35f78dd7e7a0f8a231498a",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/multimovies/2.0.1.js"
     },
     {
       "id": "mangadex",
@@ -413,8 +414,8 @@
       "lastUpdated": "2026-12-07T08:28:22Z",
       "extractors": [],
       "distFile": "dist/bundles/providers/manga/mangadex.js",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extensions/mangadex/1.0.0.js",
-      "sha256": "85ae9470241b1678d2a241ede521637042e08fb1d8930b67484cc28f26f6b46b"
+      "sha256": "85ae9470241b1678d2a241ede521637042e08fb1d8930b67484cc28f26f6b46b",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/mangadex/1.0.0.js"
     },
     {
       "id": "mangahere",
@@ -438,8 +439,8 @@
       "lastUpdated": "2026-12-07T08:28:22Z",
       "extractors": [],
       "distFile": "dist/bundles/providers/manga/mangahere.js",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extensions/mangahere/1.0.0.js",
-      "sha256": "170f5776cb444dffd66a4d6c898f101211503b574c178583253b9d52f34b2f1d"
+      "sha256": "170f5776cb444dffd66a4d6c898f101211503b574c178583253b9d52f34b2f1d",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/mangahere/1.0.0.js"
     },
     {
       "id": "mangakakalot",
@@ -463,8 +464,8 @@
       "lastUpdated": "2026-12-07T08:28:22Z",
       "extractors": [],
       "distFile": "dist/bundles/providers/manga/mangakakalot.js",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extensions/mangakakalot/1.0.0.js",
-      "sha256": "0228a478c657815ae114e218de576e32b0e8749dc307e7340484fa51b845218e"
+      "sha256": "0228a478c657815ae114e218de576e32b0e8749dc307e7340484fa51b845218e",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/mangakakalot/1.0.0.js"
     },
     {
       "id": "mangapill",
@@ -489,8 +490,8 @@
       "lastUpdated": "2026-12-07T08:28:22Z",
       "extractors": [],
       "distFile": "dist/bundles/providers/manga/mangapill.js",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extensions/mangapill/1.0.0.js",
-      "sha256": "5a46b296176fc749c5416087bd0434503e4f8d3d6c8c1deb60703bbb3414c80b"
+      "sha256": "5a46b296176fc749c5416087bd0434503e4f8d3d6c8c1deb60703bbb3414c80b",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/mangapill/1.0.0.js"
     },
     {
       "id": "asurascans",
@@ -514,8 +515,8 @@
       "lastUpdated": "2026-12-07T08:28:22Z",
       "extractors": [],
       "distFile": "dist/bundles/providers/manga/asurascans.js",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extensions/asurascans/1.0.0.js",
-      "sha256": "59dd4796a2fad5933097156167f2dd8b51c9dac0d4d78f1739a97864f21dc031"
+      "sha256": "59dd4796a2fad5933097156167f2dd8b51c9dac0d4d78f1739a97864f21dc031",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/asurascans/1.0.0.js"
     },
     {
       "id": "flamescans",
@@ -539,8 +540,8 @@
       "lastUpdated": "2026-12-07T08:29:37Z",
       "extractors": [],
       "distFile": "dist/bundles/providers/manga/flamescans.js",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extensions/flamescans/1.0.0.js",
-      "sha256": "cfb0e5cd3775d33c90a28b907fb14dd9f4b935a9a1585fd90a8a4fa2f74af54c"
+      "sha256": "cfb0e5cd3775d33c90a28b907fb14dd9f4b935a9a1585fd90a8a4fa2f74af54c",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/flamescans/1.0.0.js"
     },
     {
       "id": "weebcentral",
@@ -564,8 +565,8 @@
       "extractors": [],
       "distFile": "dist/bundles/providers/manga/weebcentral.js",
       "lastUpdated": "2026-12-30T08:12:58Z",
-      "main": "https://raw.githubusercontent.com/uwumilabs/react-native-consumet/refs/heads/main/registry/extensions/weebcentral/1.0.0.js",
-      "sha256": "a368080d717e3140ad8298d3bacc4b007d65e3bd12303aad8c5cc714a6ccb6bb"
+      "sha256": "a368080d717e3140ad8298d3bacc4b007d65e3bd12303aad8c5cc714a6ccb6bb",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/weebcentral/1.0.0.js"
     }
   ]
 }
