@@ -254,8 +254,10 @@ export function createFlixHQ(ctx: ProviderContext, customBaseURL?: string) {
         provider: config.name,
       });
     }
-    return serverLists.get(`${baseUrl} ${token}`, async () => {
-      const { data } = await axios.post(`${baseUrl}/ajax/ajax.php`, `players=${encodeURIComponent(token)}`, {
+    // /ajax/ajax.php keys the token by kind: a movie posts `players`, a series episode `players_show`.
+    const key = MOVIE_ID.test(episodeId) ? 'players' : 'players_show';
+    return serverLists.get(`${baseUrl} ${key} ${token}`, async () => {
+      const { data } = await axios.post(`${baseUrl}/ajax/ajax.php`, `${key}=${encodeURIComponent(token)}`, {
         headers: ajaxHeaders,
       });
       const list: SiteServer[] = Array.isArray(data) ? data : data ? [data] : [];

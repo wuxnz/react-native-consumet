@@ -10,12 +10,10 @@ FlixHQ (flixhqz.net and its rotating mirrors) is a server-rendered movie and TV 
 
 - **search** — `/livesearch?q=<query>`, the autocomplete, which answers the query (the path-based `/search/<query>` ignores it and returns a generic grid).
 - **info** — `/watch-movie/<slug>/` (a movie is its own single episode) or `/watch-series/<slug>/` (its episodes link to `/episode/<slug>/sNN-eNN/`).
-- **servers** — every watch and episode page carries a `data-token`; `POST`-ing it to `/ajax/ajax.php` as `players=<token>` returns a JSON server list. The provider keeps the **Vidmoly** (`kaembed`) embeds, whose JWPlayer page names its HLS in a plain `sources:[{file:"…m3u8"}]`; the site's own `/e/` player (listed as `FlixHQ`) only redirects through client-side JavaScript, and videasy resolves in a browser, so both are left out rather than listed as servers that can't play.
+- **servers** — every watch and episode page carries a `data-token`; `POST`-ing it to `/ajax/ajax.php` returns a JSON server list. The key differs by kind: a **movie** posts `players=<token>`, a **series episode** posts `players_show=<token>`. The provider keeps the **Vidmoly** (`kaembed`) embeds, whose JWPlayer page names its HLS in a plain `sources:[{file:"…m3u8"}]`; the site's own `/e/` player (listed as `FlixHQ`) only redirects through client-side JavaScript, and videasy resolves in a browser, so both are left out rather than listed as servers that can't play.
 - **sources** — the Vidmoly embed is read to its HLS master and subtitles. The origin CDN gates the stream on the embed's referer, returned in `headers`.
 
 Ids are the site's own paths: `movie/<slug>` and `series/<slug>` for a title, and `series/<slug>$sNN-eNN` for an episode (a movie's episode id is its media id).
-
-> **Series note.** The site currently serves streams for **movies** only; every series episode's `/ajax/ajax.php` answers `No playable sources`, so `fetchEpisodeSources` reports not-found for a series until the site populates it. Series still list their seasons and episodes, and play through the same resolver once sources appear.
 
 <h2>Methods</h2>
 

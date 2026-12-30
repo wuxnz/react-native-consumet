@@ -425,7 +425,7 @@
       "id": "flixhq",
       "name": "FlixHQ",
       "description": "Movies and TV series from FlixHQ, streamed through its Vidmoly and file-host players, with subtitles",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "minContextVersion": 1,
       "author": {
         "name": "RNConsumet Team",
@@ -444,9 +444,9 @@
       "isSourceEmbed": true,
       "haveMultiServers": true,
       "distFile": "dist/bundles/providers/movies/flixhq/create-flixhq.js",
-      "lastUpdated": "2026-12-30T20:46:02Z",
-      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/flixhq/1.0.1.js",
-      "sha256": "e076eaf044a1845b6d17737b8aa41473f7325b0b4ae1779786407bf4f6d78fd5"
+      "lastUpdated": "2026-12-30T20:57:16Z",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/flixhq/1.0.2.js",
+      "sha256": "792b2610c25f183d9da3aeb604dee5e60408c26327929cbfa59fb36334c29fe5"
     },
     {
       "id": "multimovies",

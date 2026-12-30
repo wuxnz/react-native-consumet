@@ -50,7 +50,7 @@ test('a movie plays end to end', async () => {
   expect(sources.sources[0]!.url).toMatch(/^https?:\/\/.+\.m3u8/);
 });
 
-test('a series lists its seasons and episodes', async () => {
+test('a series lists its episodes and plays one', async () => {
   const info = await flixhq.fetchMediaInfo('series/breaking-bad-2008-watch-online');
   expectMediaInfo(info);
   expect(info.type).toBe(TvType.TVSERIES);
@@ -60,7 +60,11 @@ test('a series lists its seasons and episodes', async () => {
   expect(ep1.id).toBe('series/breaking-bad-2008-watch-online$s01-e01');
   expect(ep1.url).toMatch(/\/episode\/breaking-bad-2008-watch-online\/s01-e01\/$/);
   expect(info.episodes!.some((e) => (e.season ?? 0) > 1)).toBe(true);
-  // Episode sources use the same resolver the movie test verifies; the site currently serves no
-  // series streams (every episode's /ajax/ajax.php answers "No playable sources"), so a source
-  // fetch here reports not-found rather than a stream until the site populates its series.
+
+  // A series episode's servers come from /ajax/ajax.php keyed `players_show` (not `players`).
+  const servers = await flixhq.fetchEpisodeServers(ep1.id!);
+  expectServers(servers);
+  const sources = await flixhq.fetchEpisodeSources(ep1.id!);
+  expectSources(sources);
+  expect(sources.sources.some((s) => s.isM3U8)).toBe(true);
 });
