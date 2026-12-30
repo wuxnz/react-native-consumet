@@ -1,0 +1,97 @@
+{
+  "status": 200,
+  "json": {
+    "pagination": {
+      "last_visible_page": 1,
+      "has_next_page": false,
+      "current_page": 1,
+      "items": {
+        "count": 4,
+        "total": 4,
+        "per_page": 25
+      }
+    },
+    "data": [
+      {
+        "mal_id": 1,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/4/19644.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/4/19644l.jpg"
+          }
+        },
+        "title": "Cowboy Bebop",
+        "title_english": "Cowboy Bebop",
+        "title_japanese": "カウボーイビバップ",
+        "type": "TV",
+        "episodes": 26,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "1998-04-03T00:00:00+00:00"
+        },
+        "score": 8.75,
+        "year": 1998
+      },
+      {
+        "mal_id": 5,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/1439/93480.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/1439/93480l.jpg"
+          }
+        },
+        "title": "Cowboy Bebop: Tengoku no Tobira",
+        "title_english": "Cowboy Bebop: The Movie",
+        "title_japanese": "カウボーイビバップ 天国の扉",
+        "type": "Movie",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2001-09-01T00:00:00+00:00"
+        },
+        "score": 8.38,
+        "year": 2001
+      },
+      {
+        "mal_id": 4037,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/10/54341.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/10/54341l.jpg"
+          }
+        },
+        "title": "Cowboy Bebop: Yose Atsume Blues",
+        "title_english": "Cowboy Bebop: Session XX - Mish-Mash Blues",
+        "title_japanese": "カウボーイビバップ よせあつめブルース",
+        "type": "TV Special",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "1998-06-26T00:00:00+00:00"
+        },
+        "score": 7.41,
+        "year": 1998
+      },
+      {
+        "mal_id": 17205,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/1565/127387.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/1565/127387l.jpg"
+          }
+        },
+        "title": "Cowboy Bebop: Ein no Natsuyasumi",
+        "title_english": "Cowboy Bebop: Ein's Summer Vacation",
+        "title_japanese": "アインのなつやすみ",
+        "type": "Special",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2012-12-21T00:00:00+00:00"
+        },
+        "score": 6.34,
+        "year": 2012
+      }
+    ]
+  }
+}

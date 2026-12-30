@@ -16,6 +16,8 @@ import { Kaa } from './kaa/kaa';
 import { createKaa } from './kaa/create-kaa';
 import { ReAnime } from './reanime/reanime';
 import { createReanime } from './reanime/create-reanime';
+import { Yenime } from './yenime/yenime';
+import { createYenime } from './yenime/create-yenime';
 
 export const ANIME = {
   Animegg,
@@ -36,4 +38,6 @@ export const ANIME = {
   createKaa,
   ReAnime,
   createReanime,
+  Yenime,
+  createYenime,
 };

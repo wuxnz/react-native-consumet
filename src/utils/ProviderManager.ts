@@ -80,7 +80,8 @@ export type KnownAnimeProviderId =
   | 'anisuge'
   | 'anizone'
   | 'justanime'
-  | 'kaa';
+  | 'kaa'
+  | 'yenime';
 export type KnownMovieProviderId = 'vegamovies' | 'netflixmirror' | 'primemirror' | 'disneymirror' | 'multimovies';
 
 /** Any registry id; known ids autocomplete, and providers added to a registry later still type-check. */

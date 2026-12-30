@@ -683,6 +683,36 @@
       "sha256": "fcfe39cfc5760edc793249cd409d8f9771490719cf4ccfde0718ebb3e58d3a70"
     },
     {
+      "id": "yenime",
+      "name": "Yenime",
+      "description": "Anime from yenime.net, subbed and dubbed, with soft subtitles and intro and outro times",
+      "version": "1.0.0",
+      "minContextVersion": 1,
+      "author": {
+        "name": "RNConsumet Team",
+        "url": "https://github.com/uwumilabs"
+      },
+      "category": "anime",
+      "factoryName": "createYenime",
+      "baseUrl": "https://yenime.net",
+      "logo": "https://yenime.net/favicon.ico",
+      "languages": [
+        "en"
+      ],
+      "nsfw": false,
+      "status": "beta",
+      "extractors": [],
+      "subbed": true,
+      "dubbed": true,
+      "isSourceEmbed": false,
+      "isSourceDirect": true,
+      "haveMultiServers": false,
+      "distFile": "dist/bundles/providers/anime/yenime/create-yenime.js",
+      "lastUpdated": "2026-12-30T17:45:06Z",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/yenime/1.0.0.js",
+      "sha256": "0ced0ef3bdcf8fcdf9e6289ecafe6187828a2685b1e64383be054b34560b7fd9"
+    },
+    {
       "id": "mangataro",
       "name": "MangaTaro",
       "description": "Manga, manhwa and novels from mangataro.org",

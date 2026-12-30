@@ -1,0 +1,517 @@
+{
+  "status": 200,
+  "json": {
+    "pagination": {
+      "last_visible_page": 2,
+      "has_next_page": true,
+      "current_page": 1,
+      "items": {
+        "count": 25,
+        "total": 31,
+        "per_page": 25
+      }
+    },
+    "data": [
+      {
+        "mal_id": 20,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/1141/142503.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/1141/142503l.jpg"
+          }
+        },
+        "title": "Naruto",
+        "title_english": "Naruto",
+        "title_japanese": "ナルト",
+        "type": "TV",
+        "episodes": 220,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2002-10-03T00:00:00+00:00"
+        },
+        "score": 8.03,
+        "year": 2002
+      },
+      {
+        "mal_id": 1735,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/1565/111305.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/1565/111305l.jpg"
+          }
+        },
+        "title": "Naruto: Shippuuden",
+        "title_english": "Naruto Shippuden",
+        "title_japanese": "-ナルト- 疾風伝",
+        "type": "TV",
+        "episodes": 500,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2007-02-15T00:00:00+00:00"
+        },
+        "score": 8.29,
+        "year": 2007
+      },
+      {
+        "mal_id": 16870,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/1491/134498.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/1491/134498l.jpg"
+          }
+        },
+        "title": "The Last: Naruto the Movie",
+        "title_english": "Naruto Shippuden the Movie 7: The Last",
+        "title_japanese": "THE LAST NARUTO THE MOVIE",
+        "type": "Movie",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2014-12-06T00:00:00+00:00"
+        },
+        "score": 7.8,
+        "year": 2014
+      },
+      {
+        "mal_id": 34566,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/1091/99847.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/1091/99847l.jpg"
+          }
+        },
+        "title": "Boruto: Naruto Next Generations",
+        "title_english": "Boruto: Naruto Next Generations",
+        "title_japanese": "BORUTO -NARUTO NEXT GENERATIONS-",
+        "type": "TV",
+        "episodes": 293,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2017-04-05T00:00:00+00:00"
+        },
+        "score": 5.96,
+        "year": 2017
+      },
+      {
+        "mal_id": 13667,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/1620/94336.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/1620/94336l.jpg"
+          }
+        },
+        "title": "Naruto: Shippuuden Movie 6 - Road to Ninja",
+        "title_english": "Naruto Shippuden the Movie 6: Road to Ninja",
+        "title_japanese": "ROAD TO NINJA NARUTO THE MOVIE",
+        "type": "Movie",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2012-07-28T00:00:00+00:00"
+        },
+        "score": 7.69,
+        "year": 2012
+      },
+      {
+        "mal_id": 28755,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/4/78280.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/4/78280l.jpg"
+          }
+        },
+        "title": "Boruto: Naruto the Movie",
+        "title_english": "Boruto: Naruto the Movie",
+        "title_japanese": "BORUTO -NARUTO THE MOVIE-",
+        "type": "Movie",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2015-08-07T00:00:00+00:00"
+        },
+        "score": 7.37,
+        "year": 2015
+      },
+      {
+        "mal_id": 442,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/1231/134484.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/1231/134484l.jpg"
+          }
+        },
+        "title": "Naruto Movie 1: Dai Katsugeki!! Yuki Hime Ninpouchou Dattebayo!",
+        "title_english": "Naruto the Movie 1: Ninja Clash in the Land of Snow",
+        "title_japanese": "劇場版 NARUTO 大活劇！雪姫忍法帖だってばよ!!",
+        "type": "Movie",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2004-08-21T00:00:00+00:00"
+        },
+        "score": 7.13,
+        "year": 2004
+      },
+      {
+        "mal_id": 2472,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/1703/134493.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/1703/134493l.jpg"
+          }
+        },
+        "title": "Naruto: Shippuuden Movie 1",
+        "title_english": "Naruto Shippuden the Movie 1",
+        "title_japanese": "劇場版NARUTO -ナルト- 疾風伝",
+        "type": "Movie",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2007-08-04T00:00:00+00:00"
+        },
+        "score": 7.3,
+        "year": 2007
+      },
+      {
+        "mal_id": 4437,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/1484/134494.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/1484/134494l.jpg"
+          }
+        },
+        "title": "Naruto: Shippuuden Movie 2 - Kizuna",
+        "title_english": "Naruto Shippuden the Movie 2: Bonds",
+        "title_japanese": "劇場版NARUTO-ナルト- 疾風伝 絆",
+        "type": "Movie",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2008-08-02T00:00:00+00:00"
+        },
+        "score": 7.29,
+        "year": 2008
+      },
+      {
+        "mal_id": 8246,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/1479/116734.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/1479/116734l.jpg"
+          }
+        },
+        "title": "Naruto: Shippuuden Movie 4 - The Lost Tower",
+        "title_english": "Naruto Shippuden the Movie 4: The Lost Tower",
+        "title_japanese": "劇場版 NARUTO-ナルト-疾風伝 ザ・ロストタワー",
+        "type": "Movie",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2010-07-31T00:00:00+00:00"
+        },
+        "score": 7.43,
+        "year": 2010
+      },
+      {
+        "mal_id": 10589,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/1500/134496.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/1500/134496l.jpg"
+          }
+        },
+        "title": "Naruto: Shippuuden Movie 5 - Blood Prison",
+        "title_english": "Naruto Shippuden the Movie 5: Blood Prison",
+        "title_japanese": "劇場版NARUTO-ナルト- ブラッド・プリズン",
+        "type": "Movie",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2011-07-30T00:00:00+00:00"
+        },
+        "score": 7.47,
+        "year": 2011
+      },
+      {
+        "mal_id": 936,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/1114/134485.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/1114/134485l.jpg"
+          }
+        },
+        "title": "Naruto Movie 2: Dai Gekitotsu! Maboroshi no Chiteiiseki Dattebayo!",
+        "title_english": "Naruto the Movie 2: Legend of the Stone of Gelel",
+        "title_japanese": "劇場版 NARUTO 大激突！幻の地底遺跡だってばよ",
+        "type": "Movie",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2005-08-06T00:00:00+00:00"
+        },
+        "score": 6.88,
+        "year": 2005
+      },
+      {
+        "mal_id": 2144,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/1918/134487.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/1918/134487l.jpg"
+          }
+        },
+        "title": "Naruto Movie 3: Dai Koufun! Mikazuki-jima no Animal Panic Dattebayo!",
+        "title_english": "Naruto the Movie 3: Guardians of the Crescent Moon Kingdom",
+        "title_japanese": "劇場版 NARUTO -ナルト- 大興奮!みかづき島のアニマル騒動だってばよ",
+        "type": "Movie",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2006-08-05T00:00:00+00:00"
+        },
+        "score": 6.93,
+        "year": 2006
+      },
+      {
+        "mal_id": 6325,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/1493/116732.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/1493/116732l.jpg"
+          }
+        },
+        "title": "Naruto: Shippuuden Movie 3 - Hi no Ishi wo Tsugu Mono",
+        "title_english": "Naruto Shippuden the Movie 3: The Will of Fire",
+        "title_japanese": "ナルト- 疾風伝 火の意志を継ぐ者",
+        "type": "Movie",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2009-08-01T00:00:00+00:00"
+        },
+        "score": 7.34,
+        "year": 2009
+      },
+      {
+        "mal_id": 12979,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/13/36475.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/13/36475l.jpg"
+          }
+        },
+        "title": "Naruto SD: Rock Lee no Seishun Full-Power Ninden",
+        "title_english": "Naruto Spin-Off: Rock Lee & His Ninja Pals",
+        "title_japanese": "ナルトSD ロック・リーの青春フルパワー忍伝",
+        "type": "TV",
+        "episodes": 51,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2012-04-03T00:00:00+00:00"
+        },
+        "score": 7.18,
+        "year": 2012
+      },
+      {
+        "mal_id": 594,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/1932/152971.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/1932/152971l.jpg"
+          }
+        },
+        "title": "Naruto: Takigakure no Shitou - Ore ga Eiyuu Dattebayo!",
+        "title_english": "Naruto: The Lost Story - Mission: Protect the Waterfall Village",
+        "title_japanese": "滝隠れの死闘 オレが英雄だってばよ!",
+        "type": "Special",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2003-12-20T00:00:00+00:00"
+        },
+        "score": 6.76,
+        "year": 2003
+      },
+      {
+        "mal_id": 761,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/12/11240.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/12/11240l.jpg"
+          }
+        },
+        "title": "Naruto: Akaki Yotsuba no Clover wo Sagase",
+        "title_english": "Naruto: Find the Crimson Four-leaf Clover!",
+        "title_japanese": "ナルト 紅き四つ葉のクローバーを探せ",
+        "type": "Special",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2003-05-24T00:00:00+00:00"
+        },
+        "score": 6.58,
+        "year": 2003
+      },
+      {
+        "mal_id": 10686,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/9/30813.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/9/30813l.jpg"
+          }
+        },
+        "title": "Naruto: Honoo no Chuunin Shiken! Naruto vs. Konohamaru!!",
+        "title_english": "Naruto Shippuden: Chunin Exam on Fire! Naruto vs. Konohamaru!",
+        "title_japanese": "炎の中忍試験! ナルトvs木ノ葉丸!!",
+        "type": "Movie",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2011-07-30T00:00:00+00:00"
+        },
+        "score": 7.18,
+        "year": 2011
+      },
+      {
+        "mal_id": 1074,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/10/11244.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/10/11244l.jpg"
+          }
+        },
+        "title": "Naruto Narutimate Hero 3: Tsuini Gekitotsu! Jounin vs. Genin!! Musabetsu Dairansen Taikai Kaisai!!",
+        "title_english": "Naruto: Finally a Clash!! Jounin vs. Genin!",
+        "title_japanese": "NARUTO ナルティメットヒーロー3 ついに激突! 上忍VS下忍!! 無差別大乱戦大会開催!!",
+        "type": "OVA",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2005-12-22T00:00:00+00:00"
+        },
+        "score": 6.77,
+        "year": 2005
+      },
+      {
+        "mal_id": 32365,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/6/77678.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/6/77678l.jpg"
+          }
+        },
+        "title": "Boruto: Naruto the Movie - Naruto ga Hokage ni Natta Hi",
+        "title_english": "Boruto: Naruto the Movie - The Day Naruto Became Hokage",
+        "title_japanese": "BORUTO -NARUTO THE MOVIE- ナルトが火影になった日",
+        "type": "Special",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2016-07-06T00:00:00+00:00"
+        },
+        "score": 7.31,
+        "year": 2016
+      },
+      {
+        "mal_id": 2248,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/1/2473.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/1/2473l.jpg"
+          }
+        },
+        "title": "Naruto: Dai Katsugeki!! Yuki Hime Ninpouchou Dattebayo! - Konoha no Sato no Dai Undoukai",
+        "title_english": "Naruto: Hidden Leaf Village Grand Sports Festival",
+        "title_japanese": "木ノ葉の里の大うん動会",
+        "type": "Special",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2004-08-21T00:00:00+00:00"
+        },
+        "score": 6.86,
+        "year": 2004
+      },
+      {
+        "mal_id": 19511,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/1047/91638.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/1047/91638l.jpg"
+          }
+        },
+        "title": "Naruto: Shippuuden - Sunny Side Battle",
+        "title_english": "Naruto Shippuden: Sunny Side Battle",
+        "title_japanese": "ナルト-NARUTO-疾風伝 サニー・サイド・バトル",
+        "type": "Special",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2013-10-06T00:00:00+00:00"
+        },
+        "score": 7.59,
+        "year": 2013
+      },
+      {
+        "mal_id": 4134,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/5/51895.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/5/51895l.jpg"
+          }
+        },
+        "title": "Naruto: Shippuuden - Shippuu! \"Konoha Gakuen\" Den",
+        "title_english": "Naruto Shippuden: Konoha Gakuen - Special",
+        "title_japanese": "NARUTO 疾風伝「疾風! \"木ノ葉学園\"伝」",
+        "type": "Special",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2008-02-06T00:00:00+00:00"
+        },
+        "score": 7.13,
+        "year": 2008
+      },
+      {
+        "mal_id": 10659,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/10/31573.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/10/31573l.jpg"
+          }
+        },
+        "title": "Naruto Soyokazeden Movie: Naruto to Mashin to Mitsu no Onegai Dattebayo!!",
+        "title_english": "Naruto: The Magic Genie and the Three Wishes",
+        "title_japanese": "劇場版NARUTO －ナルト－ そよ風伝 ナルトと魔神と3つのお願いだってばよ！！",
+        "type": "Movie",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2010-07-31T00:00:00+00:00"
+        },
+        "score": 6.95,
+        "year": 2010
+      },
+      {
+        "mal_id": 7367,
+        "images": {
+          "jpg": {
+            "image_url": "https://cdn.myanimelist.net/images/anime/11/27050.jpg",
+            "large_image_url": "https://cdn.myanimelist.net/images/anime/11/27050l.jpg"
+          }
+        },
+        "title": "Naruto: The Cross Roads",
+        "title_english": null,
+        "title_japanese": "ナルト サ・クロスローズ",
+        "type": "Special",
+        "episodes": 1,
+        "status": "Finished Airing",
+        "aired": {
+          "from": "2009-10-12T00:00:00+00:00"
+        },
+        "score": 6.78,
+        "year": 2009
+      }
+    ]
+  }
+}

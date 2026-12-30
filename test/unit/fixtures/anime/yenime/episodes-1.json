@@ -1,0 +1,399 @@
+{
+  "status": 200,
+  "json": {
+    "episodes": [
+      {
+        "title": "Asteroid Blues",
+        "title_japanese": "アステロイド・ブルース",
+        "title_romanji": "Asteroid Blues",
+        "aired": "1998-10-24T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "In a flashback, Spike Spiegel is shown waiting near a church holding a bouquet of flowers, before leaving as the church bell rings. As he walks away, images of ",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire2-tmb/e3a45e86c597fe16f02d29efcadedcd81473268732_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Stray Dog Strut",
+        "title_japanese": "野良犬のストラット",
+        "title_romanji": "Nora Inu no Strut",
+        "aired": "1998-04-03T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "Spike and Jet's next bounty takes them to Mars, where their target, Abdul Hakim, is wanted for stealing a valuable lab animal. To avoid capture, Hakim has had p",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire3-tmb/0eea0ce5c2a92b72fd633e5cbabd17b81473277532_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Honky Tonk Women",
+        "title_japanese": "ホンキィ・トンク・ウィメン",
+        "title_romanji": "Honky Tonk Women",
+        "aired": "1998-04-10T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "With Ein as a new companion, the crew of the Bebop cross paths with Faye Valentine, a wanted fugitive drowning in debt, who ends up being forced to act as a mid",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire4-tmb/f007ab7cb899b5ca83b8e8d07a1067d51473125168_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Gateway Shuffle",
+        "title_japanese": "ゲイトウェイ・シャッフル",
+        "title_romanji": "Gateway Shuffle",
+        "aired": "1998-11-14T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "After gambling away all the money she obtained, Faye ends up getting her hands on a mysterious suitcase while exploring the wreckage of a derelict spaceship. Me",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire4-tmb/8395f1edb9b86ec69777bdd84a9bf7921473115214_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Ballad of Fallen Angels",
+        "title_japanese": "堕天使たちのバラッド",
+        "title_romanji": "Datenshi-tachi no Ballad",
+        "aired": "1998-11-21T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "While pursuing the bounty on an executive of the Red Dragon Syndicate, Spike ends up confronting Vicious, an old enemy of his.\n\n(Source: Wikipedia)",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire3-tmb/180d486bb9c563491f417eea1985c1de1473112114_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Sympathy for the Devil",
+        "title_japanese": "悪魔を憐れむ歌",
+        "title_romanji": "Akuma wo Awaremu Uta",
+        "aired": "1998-11-28T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "Spike and Jet chase a dangerous enemy who, despite having the appearance of a little boy, is actually more than eighty years old.\n\n(Source: Wikipedia)",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire1-tmb/24668be96b09d1356709e04a3daa161f1473114965_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Heavy Metal Queen",
+        "title_japanese": "ヘヴィ・メタル・クイーン",
+        "title_romanji": "Heavy Metal Queen",
+        "aired": "1998-04-17T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "The crew of the Bebop chase a bounty named Decker, who is running a load of high explosives. While nursing a hangover at a diner, Spike meets a cargo hauler pil",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire2-tmb/d2d71facab3a707cd6480df47c78c2fe1473112459_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Waltz for Venus",
+        "title_japanese": "ワルツ・フォー・ヴィーナス",
+        "title_romanji": "Waltz for Venus",
+        "aired": "1998-04-24T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "While the crew hunts down a Venusian mobster, Spike meets Rocco Bonnaro, who is on the run from the same mobster the crew is tracking for stealing a very rare a",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire4-tmb/c82f024aa8e91377f1fd1f31a732ed211473138815_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Jamming with Edward",
+        "title_japanese": "ジャミング・ウィズ・エドワード",
+        "title_romanji": "Jamming with Edward",
+        "aired": "1998-05-01T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "The crew enlists the help of an elite computer hacker nicknamed \"Radical Edward\" to help them track down a bounty-head who has been vandalizing Earth's surface ",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire2-tmb/48d53aa4330ef9268c31db12def817ae1473113990_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Ganymede Elegy",
+        "title_japanese": "ガニメデ慕情",
+        "title_romanji": "Ganymede Bojou",
+        "aired": "1998-05-08T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "Jet is even more taciturn than usual as the Bebop lands on Ganymede, his last post before leaving the ISSP and the home of his ex-girlfriend, Alisa, whom he has",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire2-tmb/0b1fe4247b00a2a96cd724c978f2e9301473126093_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Toys in the Attic",
+        "title_japanese": "闇夜のヘヴィ・ロック",
+        "title_romanji": "Yamiyo no Heavy Rock",
+        "aired": "1998-05-15T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "A strange blob-like creature with a venomous bite infiltrates the Bebop and incapacitates Jet, Faye and Ein. With half the crew out of action, it's up to Spike ",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire1-tmb/77098545eaa70378a9ef1cdd995015641473117569_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Jupiter Jazz (Part 1)",
+        "title_japanese": "ジュピター・ジャズ（前編）",
+        "title_romanji": "Jupiter Jazz (Zenpen)",
+        "aired": "1998-05-22T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "Faye cleans out the crew's safe and leaves the Bebop for Callisto. While Jet chases after her, Spike decides to follow up on some clues about the location of hi",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire3-tmb/cd71c0f3bcf0cb5559d0939e583daf361473118196_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Jupiter Jazz (Part 2)",
+        "title_japanese": "ジュピター・ジャズ（後編）",
+        "title_romanji": "Jupiter Jazz (Kouhen)",
+        "aired": "1998-05-29T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "Faye is helped by Gren, a man who holds a grudge against Vicious. After explaining his story to Faye, he chases after Vicious, and when he and Spike end up reac",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire2-tmb/e289707b5fc232b037a3e7d0e2a7959c1473119423_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Bohemian Rhapsody",
+        "title_japanese": "ボヘミアン・ラプソディ",
+        "title_romanji": "Bohemian Rhapsody",
+        "aired": "1998-06-05T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "The Bebop crew hunts for Chessmaster Hex, the rumored mastermind behind a series of robberies at hyperspace gate tollbooths. However, while trying to dig up dir",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire3-tmb/44580eb7cc5740f63f3170265de80b561473120654_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "My Funny Valentine",
+        "title_japanese": "マイ・ファニー・ヴァレンタイン",
+        "title_romanji": "My Funny Valentine",
+        "aired": "1998-06-12T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "Faye ends up meeting an important man from her past, and part of her origin is revealed, including the source of her massive debt.\n\n(Source: Wikipedia)",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire1-tmb/efb53c03f2ec8c0470275bb3cd32c6aa1473119912_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Black Dog Serenade",
+        "title_japanese": "ブラック・ドッグ・セレナーデ",
+        "title_romanji": "Black Dog Serenade",
+        "aired": "1999-02-13T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "An ISSP prison ship has undergone a mechanical malfunction, and has been taken over by the prisoners it was transporting, led by Udai Taxim, the Syndicate assas",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire2-tmb/c4138c03816a57f8e28e112875767dff1473121102_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Mushroom Samba",
+        "title_japanese": "マッシュルーム・サンバ",
+        "title_romanji": "Mushroom Samba",
+        "aired": "1999-02-20T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "The Bebop, out of food and fuel, is sideswiped in a hit-and-run off of Europa and crash-lands on Io. Ed, with Ein by her side, is sent out to procure food, and ",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire3-tmb/2140460e2f69b8a124f812b31b2f0e991473122552_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Speak Like a Child",
+        "title_japanese": "スピーク・ライク・ア・チャイルド",
+        "title_romanji": "Speak Like a Child",
+        "aired": "1998-06-19T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "While Faye wastes money betting on horse racing, a package addressed to her arrives on the Bebop containing an old Betamax tape, prompting Spike and Jet to look",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire2-tmb/22ab56e337990440b8b3dde252b64b321473122227_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Wild Horses",
+        "title_japanese": "ワイルド・ホーセス",
+        "title_romanji": "Wild Horses",
+        "aired": "1999-03-06T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "While Spike takes his mono-racer in for maintenance, Jet and Faye take on a group of pirates who use computer viruses to terrorize cargo ships.\n\n(Source: Wikipe",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire1-tmb/3288ad0b33dcfc5e1af91497d280b4fe1473124229_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Pierrot le Fou",
+        "title_japanese": "道化師の鎮魂歌",
+        "title_romanji": "Doukeshi no Requiem",
+        "aired": "1999-03-13T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "Spike is targeted by an insane, seemingly indestructible assassin named Mad Pierrot after accidentally witnessing the killer in action.\n\n(Source: Wikipedia)",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire3-tmb/785ef5c25a046832b3513089c6f3d9941473123758_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Boogie Woogie Feng Shui",
+        "title_japanese": "ブギ・ウギ・フンシェイ",
+        "title_romanji": "Boogie Woogie Feng Shui",
+        "aired": "1999-03-20T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "Jet, spurred on by a cryptic e-mail, tries to find an old acquaintance but discovers only his grave—he disappeared under mysterious circumstances. His daughter,",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire2-tmb/13dbb524b4b6bbc4cd1d36719d789b2f1473126565_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Cowboy Funk",
+        "title_japanese": "カウボーイ・ファンク",
+        "title_romanji": "Cowboy Funk",
+        "aired": "1999-03-27T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "A terrorist known as the \"Teddy Bomber\" has been using explosives hidden in teddy bears to bring down high-rise buildings in protest of humanity's excesses. Spi",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire1-tmb/c71fbb3f7b06b6747208d3d966aaa1b91473125734_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Brain Scratch",
+        "title_japanese": "ブレイン・スクラッチ",
+        "title_romanji": "Brain Scratch",
+        "aired": "1999-04-03T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "Unbeknownst to the rest of the crew, Faye goes undercover to infiltrate SCRATCH, a cult that believes in achieving eternal life by digitizing the soul and uploa",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire3-tmb/0d7ddcae6489ee5aae1c2cccf09f73991473126176_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "Hard Luck Woman",
+        "title_japanese": "ハード・ラック・ウーマン",
+        "title_romanji": "Hard Luck Woman",
+        "aired": "1999-04-10T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "While heading to Mars, the Bebop is diverted to Earth (unplanned, of course). After arriving, Faye decides to investigate her past by traveling to the landmarks",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire4-tmb/9d2308b354746a3fb84152526b195e1c1473128052_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "The Real Folk Blues (Part 1)",
+        "title_japanese": "ザ・リアル・フォークブルース（前編）",
+        "title_romanji": "The Real Folk Blues (Zenpen)",
+        "aired": "1999-04-17T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "Left alone by the rest of the crew, Spike and Jet are ambushed by members of the Red Dragon syndicate. They are saved by Lin's brother, Shin, who explains that ",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire2-tmb/7e9bb2a05eb81b701cdf115710d659291473127483_large.jpg"
+          }
+        }
+      },
+      {
+        "title": "The Real Folk Blues (Part 2)",
+        "title_japanese": "ザ・リアル・フォークブルース（後編）",
+        "title_romanji": "The Real Folk Blues (Kouhen)",
+        "aired": "1999-04-24T00:00:00+00:00",
+        "filler": false,
+        "recap": false,
+        "duration": 1440,
+        "synopsis": "Reunited, Spike and Julia pick up where they left off in their plans to escape the Red Dragon syndicate, but Julia ends up being shot and killed. Spike returns ",
+        "images": {
+          "jpg": {
+            "image_url": "https://img1.ak.crunchyroll.com/i/spire1-tmb/191b230426f0b0e6568b4ca6edab47321473136587_large.jpg"
+          }
+        }
+      }
+    ],
+    "fetchedAt": 1798647659051,
+    "stale": false
+  }
+}

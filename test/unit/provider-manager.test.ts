@@ -47,6 +47,7 @@ describe('registry ids and prototypes (EXT-2)', () => {
       anizone: true,
       justanime: true,
       kaa: true,
+      yenime: true,
     };
     const movies: Record<KnownMovieProviderId, true> = {
       vegamovies: true,

@@ -1,0 +1,97 @@
+{
+  "status": 200,
+  "json": {
+    "sources": [
+      {
+        "url": "https://proxy2.neonflix.st/h/xDm48-Qd0EYPEZDsFJE7o8/aHR0cHM6Ly9tZWdhcGxheS5idXp6LwpodHRwczovL2ZldGNoMS5uZXhhYmxvb20udG9wL2FuaW1lLzAyZTc0ZjEwZTAzMjdhZDg2OGQxMzhmMmI0ZmRkNmYwLzc1MzRkMWI1NjJhYzZiNWJhYzMyYzg1NDZmYTBjOWY5L21hc3Rlci5tM3U4/master.m3u8",
+        "type": "hls",
+        "quality": 0,
+        "dub": "Japanese",
+        "audio": "sub",
+        "tracks": [
+          {
+            "file": "https://proxy2.neonflix.st/proxy?url=https%3A%2F%2Fow13u.mysubsplay.com%2Fanime%2F02e74f10e0327ad868d138f2b4fdd6f0%2F7534d1b562ac6b5bac32c8546fa0c9f9%2Fsubtitles%2Ftrack_0_English_5.1__CBM_Hydes__eng.vtt&ref=https%3A%2F%2Fmegaplay.buzz%2F&sig=d5f0oP8iyjgeNY6TChW3ym",
+            "label": "English (English 5.1 [CBM Hydes])",
+            "default": true
+          },
+          {
+            "file": "https://proxy2.neonflix.st/proxy?url=https%3A%2F%2Fow13u.mysubsplay.com%2Fanime%2F02e74f10e0327ad868d138f2b4fdd6f0%2F7534d1b562ac6b5bac32c8546fa0c9f9%2Fsubtitles%2Ftrack_1_English_2.0__CBM_Hydes__eng.vtt&ref=https%3A%2F%2Fmegaplay.buzz%2F&sig=SbD0wU25rQychH-fQTZfv_",
+            "label": "English (English 2.0 [CBM Hydes])",
+            "default": false
+          },
+          {
+            "file": "https://proxy2.neonflix.st/proxy?url=https%3A%2F%2Fow13u.mysubsplay.com%2Fanime%2F02e74f10e0327ad868d138f2b4fdd6f0%2F7534d1b562ac6b5bac32c8546fa0c9f9%2Fsubtitles%2Ftrack_2_English_Signs___Songs_5.1__Hydes__eng.vtt&ref=https%3A%2F%2Fmegaplay.buzz%2F&sig=3Gav59HC1MFrYjLEiLcrtS",
+            "label": "English (English Signs & Songs 5.1 [Hydes])",
+            "default": false
+          },
+          {
+            "file": "https://proxy2.neonflix.st/proxy?url=https%3A%2F%2Fow13u.mysubsplay.com%2Fanime%2F02e74f10e0327ad868d138f2b4fdd6f0%2F7534d1b562ac6b5bac32c8546fa0c9f9%2Fsubtitles%2Ftrack_3_English_Dubtitles__Kaveman_Hydes__eng.vtt&ref=https%3A%2F%2Fmegaplay.buzz%2F&sig=Gkrp7DQNctj9pwcbdMHjAC",
+            "label": "English (English Dubtitles [Kaveman Hydes])",
+            "default": false
+          },
+          {
+            "file": "https://proxy2.neonflix.st/proxy?url=https%3A%2F%2Fow13u.mysubsplay.com%2Fanime%2F02e74f10e0327ad868d138f2b4fdd6f0%2F7534d1b562ac6b5bac32c8546fa0c9f9%2Fsubtitles%2Ftrack_4_German__gerdhanse__ger.vtt&ref=https%3A%2F%2Fmegaplay.buzz%2F&sig=yxThkViYgaY4fpJsjRndn-",
+            "label": "German (German [gerdhanse])",
+            "default": false
+          },
+          {
+            "file": "https://proxy2.neonflix.st/proxy?url=https%3A%2F%2Fow13u.mysubsplay.com%2Fanime%2F02e74f10e0327ad868d138f2b4fdd6f0%2F7534d1b562ac6b5bac32c8546fa0c9f9%2Fsubtitles%2Ftrack_5_German_Signs___Songs__gerdhanse__ger.vtt&ref=https%3A%2F%2Fmegaplay.buzz%2F&sig=NK6sQzmUTTE-vgUFZZVLLD",
+            "label": "German (German Signs & Songs [gerdhanse])",
+            "default": false
+          }
+        ],
+        "subsOn": true
+      },
+      {
+        "url": "https://proxy2.neonflix.st/h/xDm48-Qd0EYPEZDsFJE7o8/aHR0cHM6Ly9tZWdhcGxheS5idXp6LwpodHRwczovL2ZldGNoMS5uZXhhYmxvb20udG9wL2FuaW1lLzAyZTc0ZjEwZTAzMjdhZDg2OGQxMzhmMmI0ZmRkNmYwLzc1MzRkMWI1NjJhYzZiNWJhYzMyYzg1NDZmYTBjOWY5L21hc3Rlci5tM3U4/master.m3u8",
+        "type": "hls",
+        "quality": 0,
+        "dub": "English",
+        "audio": "dub",
+        "tracks": [
+          {
+            "file": "https://proxy2.neonflix.st/proxy?url=https%3A%2F%2Fow13u.mysubsplay.com%2Fanime%2F02e74f10e0327ad868d138f2b4fdd6f0%2F7534d1b562ac6b5bac32c8546fa0c9f9%2Fsubtitles%2Ftrack_0_English_5.1__CBM_Hydes__eng.vtt&ref=https%3A%2F%2Fmegaplay.buzz%2F&sig=d5f0oP8iyjgeNY6TChW3ym",
+            "label": "English (English 5.1 [CBM Hydes])",
+            "default": true
+          },
+          {
+            "file": "https://proxy2.neonflix.st/proxy?url=https%3A%2F%2Fow13u.mysubsplay.com%2Fanime%2F02e74f10e0327ad868d138f2b4fdd6f0%2F7534d1b562ac6b5bac32c8546fa0c9f9%2Fsubtitles%2Ftrack_1_English_2.0__CBM_Hydes__eng.vtt&ref=https%3A%2F%2Fmegaplay.buzz%2F&sig=SbD0wU25rQychH-fQTZfv_",
+            "label": "English (English 2.0 [CBM Hydes])",
+            "default": false
+          },
+          {
+            "file": "https://proxy2.neonflix.st/proxy?url=https%3A%2F%2Fow13u.mysubsplay.com%2Fanime%2F02e74f10e0327ad868d138f2b4fdd6f0%2F7534d1b562ac6b5bac32c8546fa0c9f9%2Fsubtitles%2Ftrack_2_English_Signs___Songs_5.1__Hydes__eng.vtt&ref=https%3A%2F%2Fmegaplay.buzz%2F&sig=3Gav59HC1MFrYjLEiLcrtS",
+            "label": "English (English Signs & Songs 5.1 [Hydes])",
+            "default": false
+          },
+          {
+            "file": "https://proxy2.neonflix.st/proxy?url=https%3A%2F%2Fow13u.mysubsplay.com%2Fanime%2F02e74f10e0327ad868d138f2b4fdd6f0%2F7534d1b562ac6b5bac32c8546fa0c9f9%2Fsubtitles%2Ftrack_3_English_Dubtitles__Kaveman_Hydes__eng.vtt&ref=https%3A%2F%2Fmegaplay.buzz%2F&sig=Gkrp7DQNctj9pwcbdMHjAC",
+            "label": "English (English Dubtitles [Kaveman Hydes])",
+            "default": false
+          },
+          {
+            "file": "https://proxy2.neonflix.st/proxy?url=https%3A%2F%2Fow13u.mysubsplay.com%2Fanime%2F02e74f10e0327ad868d138f2b4fdd6f0%2F7534d1b562ac6b5bac32c8546fa0c9f9%2Fsubtitles%2Ftrack_4_German__gerdhanse__ger.vtt&ref=https%3A%2F%2Fmegaplay.buzz%2F&sig=yxThkViYgaY4fpJsjRndn-",
+            "label": "German (German [gerdhanse])",
+            "default": false
+          },
+          {
+            "file": "https://proxy2.neonflix.st/proxy?url=https%3A%2F%2Fow13u.mysubsplay.com%2Fanime%2F02e74f10e0327ad868d138f2b4fdd6f0%2F7534d1b562ac6b5bac32c8546fa0c9f9%2Fsubtitles%2Ftrack_5_German_Signs___Songs__gerdhanse__ger.vtt&ref=https%3A%2F%2Fmegaplay.buzz%2F&sig=NK6sQzmUTTE-vgUFZZVLLD",
+            "label": "German (German Signs & Songs [gerdhanse])",
+            "default": false
+          }
+        ],
+        "subsOn": false
+      }
+    ],
+    "intro": {
+      "start": 49,
+      "end": 144
+    },
+    "outro": {
+      "start": 1357,
+      "end": 1451
+    },
+    "image": "https://proxy2.neonflix.st/proxy?url=https%3A%2F%2Fyaf6t.emeralddrift.world%2Fanime%2F02e74f10e0327ad868d138f2b4fdd6f0%2F7534d1b562ac6b5bac32c8546fa0c9f9%2Fpreview%2Fthumbnail.jpg&ref=https%3A%2F%2Fmegaplay.buzz%2F&sig=ELhQT4vzXHyRzM1It_1bEy",
+    "tookMs": 0
+  }
+}
