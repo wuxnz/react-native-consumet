@@ -6,6 +6,8 @@ import { AniPm } from './anipm/anipm';
 import { createAniPm } from './anipm/create-anipm';
 import { AniSuge } from './anisuge/anisuge';
 import { createAniSuge } from './anisuge/create-anisuge';
+import { AniZone } from './anizone/anizone';
+import { createAniZone } from './anizone/create-anizone';
 import { Kaa } from './kaa/kaa';
 import { createKaa } from './kaa/create-kaa';
 import { ReAnime } from './reanime/reanime';
@@ -20,6 +22,8 @@ export const ANIME = {
   createAniPm,
   AniSuge,
   createAniSuge,
+  AniZone,
+  createAniZone,
   Kaa,
   createKaa,
   ReAnime,
