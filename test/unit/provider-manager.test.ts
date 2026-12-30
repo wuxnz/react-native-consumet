@@ -57,6 +57,7 @@ describe('registry ids and prototypes (EXT-2)', () => {
       multimovies: true,
       flixhq: true,
       soap2day: true,
+      vidplay: true,
     };
     const idsOf = (category: string) =>
       registry.extensions.filter((e) => e.category === category).map((e) => e.id).sort();
