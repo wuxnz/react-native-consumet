@@ -21,6 +21,18 @@ test('search finds a movie and a series', async () => {
   expect(bb!.type).toBe(TvType.TVSERIES);
 });
 
+test('a punctuation-stripped title (as consumet searches) still matches', async () => {
+  // consumet searches with the title's punctuation turned to spaces; /livesearch matches literal
+  // substrings, so the provider falls back to shorter prefixes until the real title surfaces.
+  const reaping = await flixhq.search('the hunger games sunrise on the reaping');
+  expect(reaping.results.some((r) => r.id === 'movie/the-hunger-games-sunrise-on-the-reaping-2026-watch-online')).toBe(
+    true
+  );
+
+  const dune = await flixhq.search('dune part two');
+  expect(dune.results.some((r) => /dune-part-two/.test(r.id))).toBe(true);
+});
+
 test('a movie plays end to end', async () => {
   const info = await flixhq.fetchMediaInfo('movie/the-hunger-games-2012-watch-online');
   expectMediaInfo(info);

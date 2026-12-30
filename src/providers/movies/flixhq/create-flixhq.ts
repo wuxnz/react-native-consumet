@@ -41,8 +41,13 @@ const EPISODE_ID = /^series\/([a-z0-9-]+)\$(s\d{1,3}-e\d{1,4})$/i;
 /** The season and episode numbers an `/episode/.../sNN-eNN/` path names. */
 const SS_EP = /s(\d{1,3})-e(\d{1,4})/i;
 
-/** Embed hosts the StreamWish extractor reads; videasy and bare players are skipped. */
-const SKIP_HOST = /videasy|youtube|\.mp4(\?|$)/i;
+/**
+ * The embed hosts whose JWPlayer page names its HLS in a plain `sources:[{file:"…m3u8"}]`, which the
+ * provider reads directly (the Vidmoly family). The site's other servers — its own `/e/` player
+ * (`name: "FlixHQ"`), which only redirects through client-side JavaScript, and videasy — resolve in
+ * a browser, so they are left out: a listed server that can't play would only dead-end the viewer.
+ */
+const RESOLVABLE_HOST = /kaembed|vidmoly/i;
 
 /** A page's server list, by its `data-token`. */
 const serverLists = ttlCache<SiteServer[]>({
@@ -114,15 +119,9 @@ export function createFlixHQ(ctx: ProviderContext, customBaseURL?: string) {
     };
   };
 
-  /**
-   * @param query the title to look for
-   * @param page counts from 1; `/livesearch` answers one page of top matches, so later pages are empty
-   */
-  const search = async (query: string, page: number = 1): Promise<ISearch<IMovieResult>> => {
-    const wanted = query.trim();
-    if (!wanted || page > 1) return emptySearch(page);
-    // The path-based /search/<query> ignores its query and returns a generic grid; /livesearch answers it.
-    const { data } = await axios.get(`${baseUrl}/livesearch?q=${encodeURIComponent(wanted)}`, {
+  /** The cards `/livesearch` returns for a raw query, in order, each once. */
+  const livesearch = async (q: string): Promise<IMovieResult[]> => {
+    const { data } = await axios.get(`${baseUrl}/livesearch?q=${encodeURIComponent(q)}`, {
       headers: { ...pageHeaders, 'X-Requested-With': 'XMLHttpRequest' },
     });
     const $ = load(String(data));
@@ -134,6 +133,31 @@ export function createFlixHQ(ctx: ProviderContext, customBaseURL?: string) {
       seen.add(card.id);
       results.push(card);
     });
+    return results;
+  };
+
+  /**
+   * @param query the title to look for
+   * @param page counts from 1; `/livesearch` answers one page of top matches, so later pages are empty
+   */
+  const search = async (query: string, page: number = 1): Promise<ISearch<IMovieResult>> => {
+    const wanted = query.replace(/\s+/g, ' ').trim();
+    if (!wanted || page > 1) return emptySearch(page);
+
+    // `/livesearch` matches the query as a near-literal substring of the title (punctuation and all),
+    // while callers search with a punctuation-stripped title (consumet's `searchTerm`), so a title
+    // like "The Hunger Games: Sunrise on the Reaping" arrives as "the hunger games sunrise on the
+    // reaping" and matches nothing. Fall back to shorter prefixes until it answers, then let the
+    // caller pick by title and year. (The path `/search/<query>` ignores its query, so it is unusable.)
+    const words = wanted.split(' ');
+    const forms = [...new Set([wanted, words.slice(0, 3).join(' '), words.slice(0, 2).join(' '), words[0]!])].filter(
+      Boolean
+    );
+    let results: IMovieResult[] = [];
+    for (const form of forms) {
+      results = await livesearch(form);
+      if (results.length) break;
+    }
     if (!results.length) return emptySearch(page);
     return { currentPage: 1, hasNextPage: false, results };
   };
@@ -141,7 +165,9 @@ export function createFlixHQ(ctx: ProviderContext, customBaseURL?: string) {
   /** The page's metadata (title, poster, synopsis) for the fields a card doesn't carry. */
   const metadataOf = ($: CheerioAPI) => ({
     title:
-      text($('meta[property="og:title"]').attr('content')).replace(/\s*(?:Watch Online|FlixHQ|\(\d{4}\)).*$/i, '') ||
+      text($('meta[property="og:title"]').attr('content'))
+        .replace(/^\s*Watch\s+/i, '')
+        .replace(/\s*(?:Watch Online|FlixHQ|HD online|\(\d{4}\)).*$/i, '') ||
       text($('h1, .heading-name').first().text()),
     image: $('meta[property="og:image"]').attr('content') || undefined,
     description: text($('meta[property="og:description"]').attr('content')) || text($('.description').first().text()),
@@ -233,7 +259,7 @@ export function createFlixHQ(ctx: ProviderContext, customBaseURL?: string) {
         headers: ajaxHeaders,
       });
       const list: SiteServer[] = Array.isArray(data) ? data : data ? [data] : [];
-      return list.filter((server) => text(server.link) && !SKIP_HOST.test(text(server.link)));
+      return list.filter((server) => RESOLVABLE_HOST.test(text(server.link)));
     });
   };
 
