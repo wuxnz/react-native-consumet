@@ -1,15 +1,14 @@
 {
   "schemaVersion": 1,
   "repo": {
-    "name": "uwumilabs",
+    "name": "wuxnz",
     "author": {
-      "name": "uwumilabs",
-      "url": "https://github.com/uwumilabs"
+      "name": "wuxnz",
+      "url": "https://github.com/wuxnz"
     },
-    "website": "https://github.com/uwumilabs/react-native-consumet",
+    "website": "https://github.com/wuxnz/react-native-consumet",
     "publicKeys": [
-      "b9ad0544013146b7ddeeb31730de28e6012a23ad53dad0f8d82a56848b9ba7f6",
-      "5b896e964cdf10460cf55bb83039c2370d6f02ecc7940c8c50bc7806e42535c5"
+      "c3bf7e2aaebeab034833b691641391df63fbc5b8ffcf1c4b2d2999c926a77fbe"
     ]
   },
   "extractors": [
