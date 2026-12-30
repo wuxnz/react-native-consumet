@@ -10,6 +10,8 @@ import { AniSuge } from './anisuge/anisuge';
 import { createAniSuge } from './anisuge/create-anisuge';
 import { AniZone } from './anizone/anizone';
 import { createAniZone } from './anizone/create-anizone';
+import { JustAnime } from './justanime/justanime';
+import { createJustAnime } from './justanime/create-justanime';
 import { Kaa } from './kaa/kaa';
 import { createKaa } from './kaa/create-kaa';
 import { ReAnime } from './reanime/reanime';
@@ -28,6 +30,8 @@ export const ANIME = {
   createAniSuge,
   AniZone,
   createAniZone,
+  JustAnime,
+  createJustAnime,
   Kaa,
   createKaa,
   ReAnime,

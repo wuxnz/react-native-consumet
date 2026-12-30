@@ -1,0 +1,277 @@
+{
+ "status": 200,
+ "json": {
+  "sub": {
+   "sources": [
+    {
+     "url": "https://core.justanime.to/api/hls/-yAsOTfc1ajb2FdZAa3rYT2tpBGiU0mY.m3u8",
+     "quality": "auto",
+     "isM3U8": true
+    }
+   ],
+   "subtitles": [
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_10.srt&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=ac904696d6843c7397a51884f50833eb",
+     "label": "English [USBD] (OCR)",
+     "default": true,
+     "offset": 0.25
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_3.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=776bc510361a10ef94da73bcf84ed3cc",
+     "label": "English [MTBB]",
+     "default": false,
+     "offset": 0.25
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_4.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=27b91d12b2d6c661538c8aa7732f23b9",
+     "label": "English [Baal/SCY]",
+     "default": false,
+     "offset": 0.25
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_5.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=968595477661781905b4be7ad4e026a3",
+     "label": "English [Commie Modified]",
+     "default": false,
+     "offset": 0.25
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_6.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=b304fc5a54a03037ad207334eff2d494",
+     "label": "English [Coalgirls]",
+     "default": false,
+     "offset": 0.25
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_7.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=0dde72229c41de4f025c07ba5b3e8bd9",
+     "label": "English [FFF]",
+     "default": false,
+     "offset": 0.25
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_8.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=1d7723589c9387a7a9da37bc4a6be60c",
+     "label": "English [Crunchyroll TL + Baal/SCY TS]",
+     "default": false,
+     "offset": 0.25
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_9.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=43fe83d5ea0fab126b342c8f3b836921",
+     "label": "English [Crunchyroll]",
+     "default": false,
+     "offset": 0.25
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_17.srt&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=cb8fb2b76112d339da34e255c987c5f7&k=signs",
+     "label": "English Forced [USBD] (OCR)",
+     "default": false,
+     "offset": 0
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_11.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=67e8bc3d720fe673ca83ce2d452feed6&k=signs",
+     "label": "English Forced [MTBB]",
+     "default": false,
+     "offset": 0
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_12.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=847086ad360f826d0e61b6bc9a80768c&k=signs",
+     "label": "English Forced [Baal/SCY]",
+     "default": false,
+     "offset": 0
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_13.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=98f1cbc7a1059cdc2839acc689e51273&k=signs",
+     "label": "English Forced [Commie Modified]",
+     "default": false,
+     "offset": 0
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_14.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=f82a617d861113c6f0da37d8256419ca&k=signs",
+     "label": "English Forced [Coalgirls]",
+     "default": false,
+     "offset": 0
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_15.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=171826bf548913036ef7bb43eb76c54e&k=signs",
+     "label": "English Forced [FFF]",
+     "default": false,
+     "offset": 0
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_16.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=6a2bb1d9d8d6dec1a0c5c6aeca45548d&k=signs",
+     "label": "English Forced [Crunchyroll]",
+     "default": false,
+     "offset": 0
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_spa_19.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=f403a3d75d8330ffe41b4cd574eb1ea0",
+     "label": "Spanish (LA) [Crunchyroll]",
+     "default": false,
+     "offset": 0.25
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_por_20.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=dca2c5aaf1d32fc357b4077e1414cefb",
+     "label": "Portuguese (BR) [Crunchyroll]",
+     "default": false,
+     "offset": 0.25
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_enm_18.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=c7280899e6c14fdd81301e2466ac78d1",
+     "label": "Language (enm) (English [Honorific] [MTBB])",
+     "default": false,
+     "offset": 0.25
+    }
+   ],
+   "intro": {
+    "start": 122,
+    "end": 214
+   },
+   "outro": {
+    "start": 1434,
+    "end": 1524
+   },
+   "headers": {
+    "Referer": "https://flixcloud.cc/"
+   }
+  },
+  "dub": {
+   "sources": [
+    {
+     "url": "https://core.justanime.to/api/hls/wrBGCGqssaKzewdxzoCXoGrKAzixVXly.m3u8",
+     "quality": "auto",
+     "isM3U8": true
+    }
+   ],
+   "subtitles": [
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_10.srt&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=ac904696d6843c7397a51884f50833eb",
+     "label": "English [USBD] (OCR)",
+     "default": false,
+     "offset": 0.25,
+     "auto": false
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_3.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=776bc510361a10ef94da73bcf84ed3cc",
+     "label": "English [MTBB]",
+     "default": false,
+     "offset": 0.25,
+     "auto": false
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_4.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=27b91d12b2d6c661538c8aa7732f23b9",
+     "label": "English [Baal/SCY]",
+     "default": false,
+     "offset": 0.25,
+     "auto": false
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_5.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=968595477661781905b4be7ad4e026a3",
+     "label": "English [Commie Modified]",
+     "default": false,
+     "offset": 0.25,
+     "auto": false
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_6.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=b304fc5a54a03037ad207334eff2d494",
+     "label": "English [Coalgirls]",
+     "default": false,
+     "offset": 0.25,
+     "auto": false
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_7.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=0dde72229c41de4f025c07ba5b3e8bd9",
+     "label": "English [FFF]",
+     "default": false,
+     "offset": 0.25,
+     "auto": false
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_8.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=1d7723589c9387a7a9da37bc4a6be60c",
+     "label": "English [Crunchyroll TL + Baal/SCY TS]",
+     "default": false,
+     "offset": 0.25,
+     "auto": false
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_9.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=43fe83d5ea0fab126b342c8f3b836921",
+     "label": "English [Crunchyroll]",
+     "default": false,
+     "offset": 0.25,
+     "auto": false
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_17.srt&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=cb8fb2b76112d339da34e255c987c5f7&k=signs",
+     "label": "English Forced [USBD] (OCR)",
+     "default": true,
+     "offset": 0
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_11.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=67e8bc3d720fe673ca83ce2d452feed6&k=signs",
+     "label": "English Forced [MTBB]",
+     "default": false,
+     "offset": 0
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_12.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=847086ad360f826d0e61b6bc9a80768c&k=signs",
+     "label": "English Forced [Baal/SCY]",
+     "default": false,
+     "offset": 0
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_13.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=98f1cbc7a1059cdc2839acc689e51273&k=signs",
+     "label": "English Forced [Commie Modified]",
+     "default": false,
+     "offset": 0
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_14.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=f82a617d861113c6f0da37d8256419ca&k=signs",
+     "label": "English Forced [Coalgirls]",
+     "default": false,
+     "offset": 0
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_15.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=171826bf548913036ef7bb43eb76c54e&k=signs",
+     "label": "English Forced [FFF]",
+     "default": false,
+     "offset": 0
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_eng_16.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=6a2bb1d9d8d6dec1a0c5c6aeca45548d&k=signs",
+     "label": "English Forced [Crunchyroll]",
+     "default": false,
+     "offset": 0
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_spa_19.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=f403a3d75d8330ffe41b4cd574eb1ea0",
+     "label": "Spanish (LA) [Crunchyroll]",
+     "default": false,
+     "offset": 0.25,
+     "auto": false
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_por_20.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=dca2c5aaf1d32fc357b4077e1414cefb",
+     "label": "Portuguese (BR) [Crunchyroll]",
+     "default": false,
+     "offset": 0.25,
+     "auto": false
+    },
+    {
+     "file": "https://core.justanime.to/api/hls/sub.vtt?u=https%3A%2F%2Flostdreamland.cc%2Fsubtitles%2F46964815-8f2e-4ead-893f-aa0a77996921%2F46964815-8f2e-4ead-893f-aa0a77996921_enm_18.ass&h=%7B%22Referer%22%3A%22https%3A%2F%2Fflixcloud.cc%2F%22%7D&e=1799524800&s=c7280899e6c14fdd81301e2466ac78d1",
+     "label": "Language (enm) (English [Honorific] [MTBB])",
+     "default": false,
+     "offset": 0.25,
+     "auto": false
+    }
+   ],
+   "intro": {
+    "start": 122,
+    "end": 214
+   },
+   "outro": {
+    "start": 1434,
+    "end": 1524
+   },
+   "headers": {
+    "Referer": "https://flixcloud.cc/"
+   }
+  },
+  "exp": "1799769600"
+ }
+}

@@ -651,6 +651,36 @@
       "lastUpdated": "2026-12-30T15:34:40Z",
       "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/comizy/1.0.0.js",
       "sha256": "50bab57ce201eed0f7f59080539169b1f8e3c020f8b56cec3cf5ac146a1da011"
+    },
+    {
+      "id": "justanime",
+      "name": "JustAnime",
+      "description": "Anime from justanime.to, subbed, dubbed and Hindi, with multiple servers and direct streams",
+      "version": "1.0.0",
+      "minContextVersion": 1,
+      "author": {
+        "name": "RNConsumet Team",
+        "url": "https://github.com/uwumilabs"
+      },
+      "category": "anime",
+      "factoryName": "createJustAnime",
+      "baseUrl": "https://justanime.to",
+      "logo": "https://justanime.to/favicon.ico",
+      "languages": [
+        "en"
+      ],
+      "nsfw": false,
+      "status": "beta",
+      "extractors": [],
+      "subbed": true,
+      "dubbed": true,
+      "isSourceEmbed": false,
+      "isSourceDirect": true,
+      "haveMultiServers": true,
+      "distFile": "dist/bundles/providers/anime/justanime/create-justanime.js",
+      "lastUpdated": "2026-12-30T16:03:13Z",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/justanime/1.0.0.js",
+      "sha256": "fcfe39cfc5760edc793249cd409d8f9771490719cf4ccfde0718ebb3e58d3a70"
     }
   ]
 }

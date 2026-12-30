@@ -1,0 +1,50 @@
+{
+ "status": 200,
+ "json": {
+  "sub": {
+   "sources": [
+    {
+     "url": "https://core.justanime.to/api/hls/y9naOsGIXZlace1zU2oMIVCf9SZCHSzF.m3u8",
+     "quality": "auto",
+     "isM3U8": true
+    }
+   ],
+   "subtitles": [
+    {
+     "file": "https://subbl.krussdomi.com/679705bd169c31976bd92812/1617629131445_en.srt",
+     "label": "English",
+     "default": true,
+     "offset": 0.25,
+     "sig": "94ac27f444f7b095bb0110847647cc8b"
+    },
+    {
+     "file": "https://subbl.krussdomi.com/679705bd169c31976bd92812/1617629103629_th.srt",
+     "label": "ภาษาไทย",
+     "default": false,
+     "offset": 0.25,
+     "sig": "9acd1b90bc8566c4aa43cb1f5f4d7a0c"
+    },
+    {
+     "file": "https://subbl.krussdomi.com/679705bd169c31976bd92812/1617629161843_vi.srt",
+     "label": "Tiếng Việt",
+     "default": false,
+     "offset": 0.25,
+     "sig": "3ee54d5ed8ba50d9f679ae4aec2967ff"
+    },
+    {
+     "file": "https://subbl.krussdomi.com/679705bd169c31976bd92812/1617351264757_id.srt",
+     "label": "Bahasa Indonesia",
+     "default": false,
+     "offset": 0.25,
+     "sig": "84234a720f92c29fe21a5127f68be76e"
+    }
+   ],
+   "headers": {
+    "Referer": "https://krussdomi.com/",
+    "Origin": "https://krussdomi.com"
+   }
+  },
+  "dub": null,
+  "exp": "1799769600"
+ }
+}

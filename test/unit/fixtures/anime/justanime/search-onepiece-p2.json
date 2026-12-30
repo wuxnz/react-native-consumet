@@ -1,0 +1,201 @@
+{
+ "status": 200,
+ "json": {
+  "results": [
+   {
+    "id": 5252,
+    "title": {
+     "english": "One Piece: Romance Dawn Story",
+     "romaji": "ONE PIECE: ROMANCE DAWN STORY"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/5252.jpg",
+    "episodes": 1,
+    "type": "OVA",
+    "year": 2008
+   },
+   {
+    "id": 466,
+    "title": {
+     "english": "One Piece: Defeat the Pirate Ganzack!",
+     "romaji": "ONE PIECE: Taose! Kaizoku Ganzack"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx466-bVP54I7dCB2F.jpg",
+    "episodes": 1,
+    "type": "OVA",
+    "year": 1998
+   },
+   {
+    "id": 21485,
+    "title": {
+     "english": "One Piece: Adventure of Nebulandia",
+     "romaji": "ONE PIECE: Adventure of Nebulandia"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/21485-KR1sv4rYSe6V.jpg",
+    "episodes": 1,
+    "type": "SPECIAL",
+    "year": 2015
+   },
+   {
+    "id": 2386,
+    "title": {
+     "english": null,
+     "romaji": "ONE PIECE: Yume no Soccer Ou!"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/2386-NQQkq1taHJ08.jpg",
+    "episodes": 1,
+    "type": "SPECIAL",
+    "year": 2002
+   },
+   {
+    "id": 101918,
+    "title": {
+     "english": "One Piece: Episode of Skypiea",
+     "romaji": "ONE PIECE: Episode of Sorajima"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101918-3uyCYHw1syki.png",
+    "episodes": 1,
+    "type": "SPECIAL",
+    "year": 2018
+   },
+   {
+    "id": 16468,
+    "title": {
+     "english": null,
+     "romaji": "ONE PIECE FILM: Z - GLORIOUS ISLAND"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b16468-pMKFwfY8lYZX.png",
+    "episodes": 2,
+    "type": "SPECIAL",
+    "year": 2012
+   },
+   {
+    "id": 1238,
+    "title": {
+     "english": "One Piece Special: Protect! The Last Great Performance",
+     "romaji": "ONE PIECE: Mamore! Saigo no Oobutai"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx1238-Rf2wqBrCwgvO.jpg",
+    "episodes": 1,
+    "type": "SPECIAL",
+    "year": 2003
+   },
+   {
+    "id": 215855,
+    "title": {
+     "english": null,
+     "romaji": "ONE PIECE FILM: GOD VALLEY"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215855-7eNLZc0JZZZb.jpg",
+    "episodes": 1,
+    "type": "MOVIE",
+    "year": 2027
+   },
+   {
+    "id": 215856,
+    "title": {
+     "english": null,
+     "romaji": "ONE PIECE FILM: BAAD"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b215856-0V3mzYbhODqZ.png",
+    "episodes": 1,
+    "type": "MOVIE",
+    "year": null
+   },
+   {
+    "id": 188668,
+    "title": {
+     "english": null,
+     "romaji": "Koisuru ONE PIECE"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188668-rOB7rkgOz89w.jpg",
+    "episodes": 5,
+    "type": "ONA",
+    "year": 2025
+   },
+   {
+    "id": 113308,
+    "title": {
+     "english": null,
+     "romaji": "Kinen Satsuei"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx113308-u6wWW3d01DSt.jpg",
+    "episodes": 1,
+    "type": "MUSIC",
+    "year": null
+   },
+   {
+    "id": 101099,
+    "title": {
+     "english": null,
+     "romaji": "HUNGRY DAYS: Aoharu ka yo."
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b101099-3AoCbJWTj2cV.jpg",
+    "episodes": 11,
+    "type": "SPECIAL",
+    "year": null
+   },
+   {
+    "id": 107110,
+    "title": {
+     "english": null,
+     "romaji": "ONE PIECE: Cry heart"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/n107110-pF0sMxDe3aLi.png",
+    "episodes": 3,
+    "type": "SPECIAL",
+    "year": 2014
+   },
+   {
+    "id": 116054,
+    "title": {
+     "english": null,
+     "romaji": "Noroi no One Piece"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx116054-FD9QZRypg2Ot.jpg",
+    "episodes": 3,
+    "type": "SPECIAL",
+    "year": 1992
+   },
+   {
+    "id": 187380,
+    "title": {
+     "english": null,
+     "romaji": "ONE PIECE: Original Episode/Luffy, Law"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187380-RZmxpJyB3A6Y.jpg",
+    "episodes": 1,
+    "type": "SPECIAL",
+    "year": 2025
+   },
+   {
+    "id": 197179,
+    "title": {
+     "english": "ONE PIECE in LOVE: ONE PIECE DAY’25 Festival Eve Special",
+     "romaji": "Koisuru ONE PIECE: ONE PIECE DAY'25 Zenyasai Tokubetsu-hen"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197179-ZiG6K2SkSsPU.jpg",
+    "episodes": 1,
+    "type": "SPECIAL",
+    "year": 2025
+   },
+   {
+    "id": 139862,
+    "title": {
+     "english": null,
+     "romaji": "Mizuiro no One-Piece"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b139862-yvpnc0LbW2YN.png",
+    "episodes": 1,
+    "type": "MUSIC",
+    "year": null
+   }
+  ],
+  "pageInfo": {
+   "total": 41,
+   "currentPage": 2,
+   "lastPage": 2,
+   "hasNextPage": false,
+   "perPage": 24
+  }
+ }
+}

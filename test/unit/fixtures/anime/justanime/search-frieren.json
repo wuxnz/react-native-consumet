@@ -1,0 +1,80 @@
+{
+ "status": 200,
+ "json": {
+  "results": [
+   {
+    "id": 154587,
+    "title": {
+     "english": "Frieren: Beyond Journey’s End",
+     "romaji": "Sousou no Frieren"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx154587-qQTzQnEJJ3oB.jpg",
+    "episodes": 28,
+    "type": "TV",
+    "year": 2023
+   },
+   {
+    "id": 182255,
+    "title": {
+     "english": "Frieren: Beyond Journey’s End Season 2",
+     "romaji": "Sousou no Frieren 2nd Season"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx182255-butzrqd4I0aC.jpg",
+    "episodes": 10,
+    "type": "TV",
+    "year": 2026
+   },
+   {
+    "id": 209939,
+    "title": {
+     "english": null,
+     "romaji": "Sousou no Frieren 3rd Season"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209939-g2Njkml1rheG.jpg",
+    "episodes": 0,
+    "type": "TV",
+    "year": 2027
+   },
+   {
+    "id": 170068,
+    "title": {
+     "english": null,
+     "romaji": "Sousou no Frieren: ●● no Mahou"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx170068-ijY3tCP8KoWP.jpg",
+    "episodes": 12,
+    "type": "ONA",
+    "year": 2023
+   },
+   {
+    "id": 189513,
+    "title": {
+     "english": null,
+     "romaji": "Sousou no Frieren: ●● no Mahou Part 2"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189513-1R9Sryve0K53.png",
+    "episodes": 6,
+    "type": "ONA",
+    "year": 2025
+   },
+   {
+    "id": 206425,
+    "title": {
+     "english": null,
+     "romaji": "Sousou no Frieren: ●● no Mahou Part 3"
+    },
+    "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b206425-WOwXsfDbHZwb.jpg",
+    "episodes": 6,
+    "type": "ONA",
+    "year": 2026
+   }
+  ],
+  "pageInfo": {
+   "total": 6,
+   "currentPage": 1,
+   "lastPage": 1,
+   "hasNextPage": false,
+   "perPage": 24
+  }
+ }
+}

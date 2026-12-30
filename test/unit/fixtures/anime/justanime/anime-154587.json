@@ -1,0 +1,660 @@
+{
+ "status": 200,
+ "json": {
+  "data": {
+   "id": 154587,
+   "title": {
+    "native": "葬送のフリーレン",
+    "romaji": "Sousou no Frieren",
+    "english": "Frieren: Beyond Journey’s End"
+   },
+   "synonyms": [
+    "Frieren at the Funeral",
+    "장송의 프리렌",
+    "Frieren - Oltre la Fine del Viaggio",
+    "คำอธิษฐานในวันที่จากลา Frieren",
+    "Frieren e a Jornada para o Além",
+    "Frieren – Nach dem Ende der Reise",
+    "葬送的芙莉蓮",
+    "Frieren: Más allá del final del viaje",
+    "Frieren en el funeral",
+    "Sōsō no Furīren",
+    "Frieren. U kresu drogi",
+    "Frieren - Pháp sư tiễn táng",
+    "Фрирен, провожающая в последний путь",
+    "فريرن: ما وراء نهاية الرحلة",
+    "Frieren: Tras finalizar el viaje"
+   ],
+   "description": "The adventure is over but life goes on for an elf mage just beginning to learn what living is all about. Elf mage Frieren and her courageous fellow adventurers have defeated the Demon King and brought peace to the land. But Frieren will long outlive the rest of her former party. How will she come to understand what life means to the people around her? Decades after their victory, the funeral of one her friends confronts Frieren with her own near immortality. Frieren sets out to fulfill the last wishes of her comrades and finds herself beginning a new adventure…\n<br><br>\n(Source: Crunchyroll)",
+   "coverImage": {
+    "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx154587-qQTzQnEJJ3oB.jpg"
+   },
+   "bannerImage": "https://image.tmdb.org/t/p/w1280/rBOnrVlck7BIlGeWVlzYiZeg4l2.jpg",
+   "format": "TV",
+   "status": "FINISHED",
+   "episodes": 28,
+   "idMal": 52991,
+   "duration": 24,
+   "season": "FALL",
+   "seasonYear": 2023,
+   "genres": [
+    "Adventure",
+    "Drama",
+    "Fantasy"
+   ],
+   "trailer": {
+    "id": "tR8YH0G67Rk",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/tR8YH0G67Rk/hqdefault.jpg"
+   },
+   "startDate": {
+    "day": 29,
+    "year": 2023,
+    "month": 9
+   },
+   "endDate": {
+    "day": 22,
+    "year": 2024,
+    "month": 3
+   },
+   "isAdult": false,
+   "nextAiringEpisode": null,
+   "characters": [
+    {
+     "node": {
+      "id": 176754,
+      "name": "Frieren",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b176754-PCnpqIOkjhFk.png"
+     },
+     "role": "MAIN",
+     "voiceActors": [
+      {
+       "id": 112215,
+       "name": "Atsumi Tanezaki",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n112215-kfABGD8W2YSJ.jpg"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 183965,
+      "name": "Fern",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b183965-uGFohBjlFoTp.png"
+     },
+     "role": "MAIN",
+     "voiceActors": [
+      {
+       "id": 124390,
+       "name": "Kana Ichinose",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n124390-03LHel2XSFel.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 184313,
+      "name": "Stark",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b184313-CQl6GSt4RSny.jpg"
+     },
+     "role": "MAIN",
+     "voiceActors": [
+      {
+       "id": 133507,
+       "name": "Chiaki Kobayashi",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n133507-oT1bd4Gax1Qg.jpg"
+      },
+      {
+       "id": 115100,
+       "name": "Arisa Kiyoto",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/20100.jpg"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 184310,
+      "name": "Heiter",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b184310-tiXvrq4FINXP.jpg"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95236,
+       "name": "Hiroki Touchi",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95236-nlMo4dnjdT8p.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 184311,
+      "name": "Himmel",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b184311-wQFySqYXEqf1.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95270,
+       "name": "Nobuhiko Okamoto",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95270-LqNIF238L59u.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 184312,
+      "name": "Eisen",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b184312-kxd5H6iOHIq4.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95926,
+       "name": "Youji Ueda",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95926-00Pd2b8WZwQS.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 205177,
+      "name": "Sein",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b205177-hLV4nVQjoBIC.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95513,
+       "name": "Yuuichi Nakamura",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95513-up9ZDuocHgRs.png"
+      },
+      {
+       "id": 151445,
+       "name": "Natsumi Kawaida",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n151445-3qF3EB619d74.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 219110,
+      "name": "Aura",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b219110-LEB5T4oG0gel.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 101996,
+       "name": "Ayana Taketatsu",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n101996-7GM2C37RembP.jpg"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 219732,
+      "name": "Kraft",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b219732-GKmSY9oTm6cR.jpg"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95160,
+       "name": "Takehito Koyasu",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95160-jWevcH7BmfE1.jpg"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 219733,
+      "name": "Flamme",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b219733-FgXseEhMdDE9.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95100,
+       "name": "Atsuko Tanaka",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95100-v07xvA8V2Yeh.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 219734,
+      "name": "Serie",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b219734-aS4UMAb16DGd.jpg"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95655,
+       "name": "Mariya Ise",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95655-cR519BXmteKA.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 246054,
+      "name": "Methode",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b246054-TKwFFWVGISUd.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 118602,
+       "name": "Reina Ueda",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n118602-C4bNcnyEhDTu.jpg"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 246055,
+      "name": "Genau",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b246055-3eoVNiZu3bTy.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 102242,
+       "name": "Tarusuke Shingaki",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n102242-bx8hrisiHiSK.jpg"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 246056,
+      "name": "Laufen",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b246056-erQexxLtGHVU.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 118738,
+       "name": "Shizuka Ishigami",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n118738-60gKflxjl80c.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 246057,
+      "name": "Übel",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b246057-ixvDfpng6I1S.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 132768,
+       "name": "Ikumi Hasegawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n132768-r4FwpBpHnRtZ.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 246058,
+      "name": "Denken",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b246058-FOtuSIUBQ4WJ.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 102914,
+       "name": "Jirou Saitou",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n102914-7ygW5ZSwODbF.jpg"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 293727,
+      "name": "Lawine",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b293727-Jaf2eiNfINWx.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 126963,
+       "name": "Sayumi Suzushiro",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n126963-GnhNcLWFeKmy.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 293728,
+      "name": "Kanne",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b293728-0ylNRoIOORcD.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 119517,
+       "name": "Azumi Waki",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n119517-ggxWaTnTOrxW.jpg"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 315278,
+      "name": "Qual",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b315278-PKRDf4IJJ1GK.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95025,
+       "name": "Hiroki Yasumoto",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95025-LGHr4VufmfCc.jpg"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 315929,
+      "name": "Edel",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b315929-mJfCA4CLVxJZ.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 106661,
+       "name": "Tomoyo Kurosawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n106661-xn3K6nAx2ijO.jpg"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 316985,
+      "name": "Lügner",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b316985-YkCeSIfDF7U1.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95095,
+       "name": "Junichi Suwabe",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95095-DvSjTQnqcgXP.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 316986,
+      "name": "Linie",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b316986-spmwGktNwX3W.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 121821,
+       "name": "Manaka Iwami",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n121821-tQSkHZEuB3XH.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 316987,
+      "name": "Draht",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b316987-QDp2A6SoHsee.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 253951,
+       "name": "Kouki Oosuzu",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n253951-umoJLgzeroK2.jpg"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 318147,
+      "name": "Granat Hakushaku",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b318147-BcJTRcTqSIYy.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 102492,
+       "name": "Shunsuke Sakuya",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n102492-pQ40ldxp1aXB.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 318148,
+      "name": "Akuma no Ko",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b318148-u49X2U8E5jS6.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 161267,
+       "name": "Ami Naitou",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n161267-BowvmvYRyhLy.jpg"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "relationType": "Season 1 · Current",
+     "node": {
+      "id": 154587,
+      "format": "TV",
+      "title": {
+       "english": "Frieren: Beyond Journey’s End",
+       "romaji": "Sousou no Frieren"
+      },
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx154587-qQTzQnEJJ3oB.jpg",
+      "startDate": {
+       "year": 2023,
+       "month": 9,
+       "day": 29
+      }
+     }
+    },
+    {
+     "relationType": "ONA 1",
+     "node": {
+      "id": 170068,
+      "format": "ONA",
+      "title": {
+       "english": null,
+       "romaji": "Sousou no Frieren: ●● no Mahou"
+      },
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx170068-ijY3tCP8KoWP.jpg",
+      "startDate": {
+       "year": 2023,
+       "month": 10,
+       "day": 11
+      }
+     }
+    },
+    {
+     "relationType": "ONA 2",
+     "node": {
+      "id": 189513,
+      "format": "ONA",
+      "title": {
+       "english": null,
+       "romaji": "Sousou no Frieren: ●● no Mahou Part 2"
+      },
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189513-1R9Sryve0K53.png",
+      "startDate": {
+       "year": 2025,
+       "month": 4,
+       "day": 2
+      }
+     }
+    },
+    {
+     "relationType": "Season 2",
+     "node": {
+      "id": 182255,
+      "format": "TV",
+      "title": {
+       "english": "Frieren: Beyond Journey’s End Season 2",
+       "romaji": "Sousou no Frieren 2nd Season"
+      },
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx182255-butzrqd4I0aC.jpg",
+      "startDate": {
+       "year": 2026,
+       "month": 1,
+       "day": 16
+      }
+     }
+    },
+    {
+     "relationType": "ONA 3",
+     "node": {
+      "id": 206425,
+      "format": "ONA",
+      "title": {
+       "english": null,
+       "romaji": "Sousou no Frieren: ●● no Mahou Part 3"
+      },
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b206425-WOwXsfDbHZwb.jpg",
+      "startDate": {
+       "year": 2026,
+       "month": 1,
+       "day": 19
+      }
+     }
+    },
+    {
+     "relationType": "Season 3 · Upcoming",
+     "node": {
+      "id": 209939,
+      "format": "TV",
+      "title": {
+       "english": null,
+       "romaji": "Sousou no Frieren 3rd Season"
+      },
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209939-g2Njkml1rheG.jpg",
+      "startDate": {
+       "year": 2027,
+       "month": 10,
+       "day": null
+      }
+     }
+    }
+   ],
+   "recommendations": [
+    {
+     "id": 21827,
+     "type": "TV",
+     "year": 2018,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21827-ubzq619ZA2E9.png",
+     "title": {
+      "romaji": "Violet Evergarden",
+      "english": "Violet Evergarden"
+     },
+     "episodes": 13
+    },
+    {
+     "id": 153518,
+     "type": "TV",
+     "year": 2024,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx153518-IVXPDY5ph3kO.jpg",
+     "title": {
+      "romaji": "Dungeon Meshi",
+      "english": "Delicious in Dungeon"
+     },
+     "episodes": 24
+    },
+    {
+     "id": 112609,
+     "type": "TV",
+     "year": 2020,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx112609-hBCbnYlEHluz.jpg",
+     "title": {
+      "romaji": "Majo no Tabitabi",
+      "english": "Wandering Witch: The Journey of Elaina"
+     },
+     "episodes": 12
+    },
+    {
+     "id": 114535,
+     "type": "TV",
+     "year": 2021,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx114535-y3NnjexcqKG1.jpg",
+     "title": {
+      "romaji": "Fumetsu no Anata e",
+      "english": "To Your Eternity"
+     },
+     "episodes": 20
+    },
+    {
+     "id": 457,
+     "type": "TV",
+     "year": 2005,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx457-l6cTtNgI9Bi6.png",
+     "title": {
+      "romaji": "Mushishi",
+      "english": "MUSHI-SHI"
+     },
+     "episodes": 26
+    },
+    {
+     "id": 161645,
+     "type": "TV",
+     "year": 2023,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx161645-QLbzHXiYRgV2.jpg",
+     "title": {
+      "romaji": "Kusuriya no Hitorigoto",
+      "english": "The Apothecary Diaries"
+     },
+     "episodes": 24
+    },
+    {
+     "id": 99420,
+     "type": "TV",
+     "year": 2017,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx99420-k5Tel6yRMwA8.png",
+     "title": {
+      "romaji": "Shoujo Shuumatsu Ryokou",
+      "english": "Girls' Last Tour"
+     },
+     "episodes": 12
+    },
+    {
+     "id": 486,
+     "type": "TV",
+     "year": 2003,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx486-xXUgNOEBuxGs.jpg",
+     "title": {
+      "romaji": "Kino no Tabi: the Beautiful World",
+      "english": "Kino's Journey"
+     },
+     "episodes": 13
+    },
+    {
+     "id": 99457,
+     "type": "MOVIE",
+     "year": 2018,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx99457-OD0xtM8NlHNQ.png",
+     "title": {
+      "romaji": "Sayonara no Asa ni Yakusoku no Hana wo Kazarou",
+      "english": "Maquia: When the Promised Flower Blooms"
+     },
+     "episodes": 1
+    }
+   ],
+   "logo": "https://image.tmdb.org/t/p/w500/yQuc8JcBxRWXfRHrNUSM47gCXOo.png",
+   "averageScore": 90,
+   "popularity": 512221,
+   "favourites": 58163
+  }
+ }
+}

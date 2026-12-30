@@ -71,7 +71,7 @@ serverDisplayName('hubcloud-cf-storage'); // 'HubCloud · CF Storage'
 | AniPm     | `ANIME.AniPm`     | `anipm` (beta)          |                                              |
 | AniSuge   | `ANIME.AniSuge`   | `anisuge` (beta)        | [AniSuge](../providers/anime/anisuge.md)     |
 | AniZone   | `ANIME.AniZone`   | `anizone` (beta)        | [AniZone](../providers/anime/anizone.md)     |
-| Animegg   | `ANIME.Animegg`   | `animegg` (beta)        | [Animegg](../providers/anime/animegg.md)     |
+| JustAnime | `ANIME.JustAnime` | `justanime` (beta)      | [JustAnime](../providers/anime/justanime.md) |
 | Kaa       | `ANIME.Kaa`       | `kaa` (beta)            | [Kaa](../providers/anime/kaa.md)             |
 | ReAnime   | `ANIME.ReAnime`   | not in the registry     | parked: its streams don't play yet ([notes](../../src/providers/anime/reanime/reanime.md)) |
 

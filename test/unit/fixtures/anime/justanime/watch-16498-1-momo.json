@@ -1,0 +1,110 @@
+{
+ "status": 200,
+ "json": {
+  "sub": {
+   "sources": [
+    {
+     "url": "https://fetch1.nexabloom.top/anime/7f6ffaa6bb0b408017b62254211691b5/4c98bd2b033b2a58a229617d66fc5ede/master.m3u8?token=MTgwMTIwNzE2NHw3ZjZmZmFhNmJiMGI0MDgwMTdiNjIyNTQyMTE2OTFiNS80Yzk4YmQyYjAzM2IyYTU4YTIyOTYxN2Q2NmZjNWVkZQ.aJaTXd9ekPaE6UPvnAlGa1NPkOt8iVP8rtGL55WYBvk",
+     "quality": "auto",
+     "isM3U8": true,
+     "sig": "7f4b745fcad280bee57114ec9b498974"
+    }
+   ],
+   "subtitles": [
+    {
+     "file": "https://qra5z.mysubsplay.com/anime/7f6ffaa6bb0b408017b62254211691b5/4c98bd2b033b2a58a229617d66fc5ede/subtitles/eng-2.vtt",
+     "label": "English",
+     "kind": "captions",
+     "default": true,
+     "offset": 0.25,
+     "sig": "a76e94be0dae11bb77ad48865b64c781"
+    },
+    {
+     "file": "https://qra5z.mysubsplay.com/anime/7f6ffaa6bb0b408017b62254211691b5/4c98bd2b033b2a58a229617d66fc5ede/subtitles/eng-3.vtt",
+     "label": "English 2",
+     "kind": "captions",
+     "default": false,
+     "offset": 0.25,
+     "sig": "ca480f7ae163314fb92cfed6161ec83e"
+    },
+    {
+     "file": "https://qra5z.mysubsplay.com/anime/7f6ffaa6bb0b408017b62254211691b5/4c98bd2b033b2a58a229617d66fc5ede/subtitles/806a582526a4c5a226514316bd5b6f64.vtt",
+     "label": "English (- (Crunchyroll))",
+     "kind": "captions",
+     "default": false,
+     "offset": 0.25,
+     "sig": "c312386c75e782831131c5dc62f89f13"
+    },
+    {
+     "file": "https://qra5z.mysubsplay.com/anime/7f6ffaa6bb0b408017b62254211691b5/4c98bd2b033b2a58a229617d66fc5ede/subtitles/por-4.vtt",
+     "label": "Portuguese",
+     "kind": "captions",
+     "default": false,
+     "offset": 0.25,
+     "sig": "55b18956cc97176da10db33934c41e01"
+    },
+    {
+     "file": "https://qra5z.mysubsplay.com/anime/7f6ffaa6bb0b408017b62254211691b5/4c98bd2b033b2a58a229617d66fc5ede/subtitles/spa-5.vtt",
+     "label": "Spanish",
+     "kind": "captions",
+     "default": false,
+     "offset": 0.25,
+     "sig": "0e2a8189fb068b1c379309bfffc38bb4"
+    },
+    {
+     "file": "https://yaf6t.emeralddrift.world/anime/7f6ffaa6bb0b408017b62254211691b5/4c98bd2b033b2a58a229617d66fc5ede/preview/thumbnails.vtt",
+     "kind": "thumbnails",
+     "sig": "bb4238f6f20453603e5fa81725f38bce"
+    }
+   ],
+   "intro": {
+    "start": 138,
+    "end": 215
+   },
+   "outro": {
+    "start": 1452,
+    "end": 1542
+   },
+   "headers": {
+    "Referer": "https://megaplay.buzz/"
+   }
+  },
+  "dub": {
+   "sources": [
+    {
+     "url": "https://fetch1.nexabloom.top/anime/7f6ffaa6bb0b408017b62254211691b5/c452211c834fce8e114370b1ed05e4b1/master.m3u8?token=MTgwMTIwNzE2NHw3ZjZmZmFhNmJiMGI0MDgwMTdiNjIyNTQyMTE2OTFiNS9jNDUyMjExYzgzNGZjZThlMTE0MzcwYjFlZDA1ZTRiMQ.1c1x00NAcP4rSyu9K1Q3bjm_qDbKIQKvmAjC3WRwrJg",
+     "quality": "auto",
+     "isM3U8": true,
+     "sig": "896bb612c59154a71fa7573fa71ad0be"
+    }
+   ],
+   "subtitles": [
+    {
+     "file": "https://ow13u.mysubsplay.com/anime/7f6ffaa6bb0b408017b62254211691b5/c452211c834fce8e114370b1ed05e4b1/subtitles/eng-0.vtt",
+     "label": "English",
+     "kind": "captions",
+     "default": true,
+     "offset": 0,
+     "sig": "45d103c62787a569454a74de24be6098"
+    },
+    {
+     "file": "https://yaf6t.emeralddrift.world/anime/7f6ffaa6bb0b408017b62254211691b5/c452211c834fce8e114370b1ed05e4b1/preview/thumbnails.vtt",
+     "kind": "thumbnails",
+     "sig": "1f021b85e92b3b80e071c705f1f26999"
+    }
+   ],
+   "intro": {
+    "start": 154,
+    "end": 230
+   },
+   "outro": {
+    "start": 1452,
+    "end": 1542
+   },
+   "headers": {
+    "Referer": "https://megaplay.buzz/"
+   }
+  },
+  "exp": "1799769600"
+ }
+}

@@ -1,0 +1,744 @@
+{
+ "status": 200,
+ "json": {
+  "data": {
+   "id": 16498,
+   "title": {
+    "native": "進撃の巨人",
+    "romaji": "Shingeki no Kyojin",
+    "english": "Attack on Titan"
+   },
+   "synonyms": [
+    "SnK",
+    "AoT",
+    "Ataque a los Titanes",
+    "Ataque dos Titãs",
+    "L'Attacco dei Giganti",
+    "מתקפת הטיטאנים",
+    "进击的巨人",
+    "L’Attaque des Titans",
+    "الهجوم على العمالقة",
+    "ผ่าพิภพไททัน",
+    "حمله به تایتان",
+    "Ataque de Titãs",
+    "Atak Tytanów",
+    "Атака титанов",
+    "Đại Chiến Titan"
+   ],
+   "description": "Several hundred years ago, humans were nearly exterminated by titans. Titans are typically several stories tall, seem to have no intelligence, devour human beings and, worst of all, seem to do it for the pleasure rather than as a food source. A small percentage of humanity survived by walling themselves in a city protected by extremely high walls, even taller than the biggest of titans.<br><br>\r\nFlash forward to the present and the city has not seen a titan in over 100 years. Teenage boy Eren and his foster sister Mikasa witness something horrific as the city walls are destroyed by a colossal titan that appears out of thin air. As the smaller titans flood the city, the two kids watch in horror as their mother is eaten alive. Eren vows that he will murder every single titan and take revenge for all of mankind.<br><br>\r\n(Source: MangaHelpers)",
+   "coverImage": {
+    "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16498-buvcRTBx4NSm.jpg"
+   },
+   "bannerImage": "https://image.tmdb.org/t/p/w1280/rqbCbjB19amtOtFQbb3K2lgm2zv.jpg",
+   "format": "TV",
+   "status": "FINISHED",
+   "episodes": 25,
+   "idMal": 16498,
+   "duration": 24,
+   "season": "SPRING",
+   "seasonYear": 2013,
+   "genres": [
+    "Action",
+    "Drama",
+    "Fantasy",
+    "Mystery"
+   ],
+   "trailer": {
+    "id": "LHtdKWJdif4\t",
+    "site": "youtube",
+    "thumbnail": "https://i.ytimg.com/vi/LHtdKWJdif4\t/hqdefault.jpg"
+   },
+   "startDate": {
+    "day": 7,
+    "year": 2013,
+    "month": 4
+   },
+   "endDate": {
+    "day": 28,
+    "year": 2013,
+    "month": 9
+   },
+   "isAdult": false,
+   "nextAiringEpisode": null,
+   "characters": [
+    {
+     "node": {
+      "id": 40881,
+      "name": "Mikasa Ackerman",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b40881-F3gr1PkreDvj.png"
+     },
+     "role": "MAIN",
+     "voiceActors": [
+      {
+       "id": 100142,
+       "name": "Yui Ishikawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n100142-k6RP0HzXffUG.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 40882,
+      "name": "Eren Yeager",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b40882-dsj7IP943WFF.jpg"
+     },
+     "role": "MAIN",
+     "voiceActors": [
+      {
+       "id": 95672,
+       "name": "Yuuki Kaji",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95672-T33YV7yCDKnL.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 46494,
+      "name": "Armin Arlert",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46494-g7xYYuBtYPnO.png"
+     },
+     "role": "MAIN",
+     "voiceActors": [
+      {
+       "id": 95158,
+       "name": "Marina Inoue",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95158-OLhgs8zv5xsp.jpg"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 45627,
+      "name": "Levi",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b45627-CR68RyZmddGG.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95118,
+       "name": "Hiroshi Kamiya",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95118-oOElrn1aSaiC.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 45887,
+      "name": "Sasha Blouse",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b45887-QPtJH0KwqthW.jpg"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95034,
+       "name": "Yuu Kobayashi",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95034-AwobjrcmkMi9.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 46484,
+      "name": "Reiner Braun",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46484-P6A2GjNQn49F.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 100626,
+       "name": "Yoshimasa Hosoya",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n100626-bH8eZ0wv3HYX.jpg"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 46486,
+      "name": "Connie Springer",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/n46486-izhPjzut6WCZ.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95356,
+       "name": "Hiro Shimono",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95356-PFaZRlI9oJ56.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 46488,
+      "name": "Bertolt Hoover",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46488-wm6HvkdkHoZu.jpg"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 110005,
+       "name": "Tomohisa Hashizume",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n110005-65qAMtTf7qOb.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 46490,
+      "name": "Annie Leonhart",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46490-tan274Ifc1Jf.jpg"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 100295,
+       "name": "Yuu Shimamura",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n100295-SLfRq3RqJEoF.jpg"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 46492,
+      "name": "Hannes",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46492-5kRaMLDCVD0B.jpg"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95063,
+       "name": "Keiji Fujiwara",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95063-xAsEUzspuLMG.jpg"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 46496,
+      "name": "Erwin Smith",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46496-Mu86MENd5wNB.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95212,
+       "name": "Daisuke Ono",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95212-wX1M4LJN96q2.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 46498,
+      "name": "Jean Kirstein",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b46498-ritqAj9FW6jX.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95196,
+       "name": "Kishou Taniyama",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95196-t2vbxQMee0ci.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 62475,
+      "name": "Carla Yeager",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/n62475-CExspVnLfweu.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 96057,
+       "name": "Yoshino Takamori",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n96057-sTfYZjMdWTRu.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 62477,
+      "name": "Grisha Yeager",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62477-3AHBGul9bXK8.jpg"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 101214,
+       "name": "Hiroshi Tsuchida",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n101214-kvHCKwu88FcF.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 62479,
+      "name": "Marco Bott",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62479-mYcTkU1RXymL.jpg"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 110743,
+       "name": "Ryouta Oosaka",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n110743-k2SgQwU0JD33.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 62481,
+      "name": "Krista Lenz",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62481-ZZDa7vn17lMU.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 106236,
+       "name": "Shiori Mikami",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n106236-aGhlIhHPPtjc.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 62483,
+      "name": "Thomas Wagner",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62483-zpSlfucUEgwQ.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 113465,
+       "name": "Shigeyuki Susaki",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/18465.jpg"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 62485,
+      "name": "Dot Pixis",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b62485-I0U5Cat3z65K.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 96414,
+       "name": "Masahiko Tanaka",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n96414-0dvcgzJwFZO4.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 62501,
+      "name": "Petra Ral",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/n62501-CfTtAAgs64nE.jpg"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 97123,
+       "name": "Natsuki Aikawa",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/2123.jpg"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 71119,
+      "name": "Mike Zacharias",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/71119.jpg"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95720,
+       "name": "Kenta Miyake",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95720-enxx6kZKuwGi.jpg"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 71121,
+      "name": "Hange Zoe",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b71121-7R7CnQd3lHgt.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95082,
+       "name": "Romi Park",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95082-pNGbnYv4cHAK.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 71123,
+      "name": "Nile Dok",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b71123-FswK9rrdbR9h.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95756,
+       "name": "Anri Katsu",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95756-MmmuyQK4Thzl.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 71125,
+      "name": "Darius Zackly",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/b71125-XXymqijVoYzV.png"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 105185,
+       "name": "Hideaki Tezuka",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n105185-JPuDW9dX28ed.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 71453,
+      "name": "Nick",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/n71453-IxgKWV5eR1pw.jpg"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 95854,
+       "name": "Tomohisa Asou",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n95854-DovWtfrg4gRV.png"
+      }
+     ]
+    },
+    {
+     "node": {
+      "id": 71455,
+      "name": "Keiji",
+      "image": "https://s4.anilist.co/file/anilistcdn/character/large/n71455-Mvk4Pz3tWUuN.jpg"
+     },
+     "role": "SUPPORTING",
+     "voiceActors": [
+      {
+       "id": 127680,
+       "name": "Shuuhei Matsuda",
+       "image": "https://s4.anilist.co/file/anilistcdn/staff/large/n127680-Lnkhk82o8DTF.jpg"
+      }
+     ]
+    }
+   ],
+   "relations": [
+    {
+     "relationType": "Season 1 · Current",
+     "node": {
+      "id": 16498,
+      "format": "TV",
+      "title": {
+       "english": "Attack on Titan",
+       "romaji": "Shingeki no Kyojin"
+      },
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16498-buvcRTBx4NSm.jpg",
+      "startDate": {
+       "year": 2013,
+       "month": 4,
+       "day": 7
+      }
+     }
+    },
+    {
+     "relationType": "OVA 1",
+     "node": {
+      "id": 18397,
+      "format": "OVA",
+      "title": {
+       "english": "Attack on Titan OVA",
+       "romaji": "Shingeki no Kyojin OVA"
+      },
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx18397-AnpwhLkSjYL1.jpg",
+      "startDate": {
+       "year": 2013,
+       "month": 12,
+       "day": 9
+      }
+     }
+    },
+    {
+     "relationType": "OVA 2",
+     "node": {
+      "id": 20811,
+      "format": "OVA",
+      "title": {
+       "english": "Attack on Titan: No Regrets",
+       "romaji": "Shingeki no Kyojin Gaiden: Kuinaki Sentaku"
+      },
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20811-IvXLdxZkYNcP.jpg",
+      "startDate": {
+       "year": 2014,
+       "month": 12,
+       "day": 9
+      }
+     }
+    },
+    {
+     "relationType": "Season 2",
+     "node": {
+      "id": 20958,
+      "format": "TV",
+      "title": {
+       "english": "Attack on Titan Season 2",
+       "romaji": "Shingeki no Kyojin Season 2"
+      },
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20958-HuFJyr54Mmir.jpg",
+      "startDate": {
+       "year": 2017,
+       "month": 4,
+       "day": 1
+      }
+     }
+    },
+    {
+     "relationType": "OVA 3",
+     "node": {
+      "id": 99634,
+      "format": "OVA",
+      "title": {
+       "english": "Attack on Titan: Lost Girls",
+       "romaji": "Shingeki no Kyojin: LOST GIRLS"
+      },
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx99634-9u4hdvWwmC2s.png",
+      "startDate": {
+       "year": 2017,
+       "month": 12,
+       "day": 8
+      }
+     }
+    },
+    {
+     "relationType": "Season 3",
+     "node": {
+      "id": 99147,
+      "format": "TV",
+      "title": {
+       "english": "Attack on Titan Season 3",
+       "romaji": "Shingeki no Kyojin Season 3"
+      },
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx99147-AiPDD8cwlCfi.jpg",
+      "startDate": {
+       "year": 2018,
+       "month": 7,
+       "day": 23
+      }
+     }
+    },
+    {
+     "relationType": "Season 3 Part 2",
+     "node": {
+      "id": 104578,
+      "format": "TV",
+      "title": {
+       "english": "Attack on Titan Season 3 Part 2",
+       "romaji": "Shingeki no Kyojin Season 3 Part 2"
+      },
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx104578-k61nx3LPjvgd.jpg",
+      "startDate": {
+       "year": 2019,
+       "month": 4,
+       "day": 29
+      }
+     }
+    },
+    {
+     "relationType": "Season 4",
+     "node": {
+      "id": 110277,
+      "format": "TV",
+      "title": {
+       "english": "Attack on Titan Final Season",
+       "romaji": "Shingeki no Kyojin: The Final Season"
+      },
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx110277-sKUNXAsWMNFw.jpg",
+      "startDate": {
+       "year": 2020,
+       "month": 12,
+       "day": 7
+      }
+     }
+    },
+    {
+     "relationType": "Season 4 Part 2",
+     "node": {
+      "id": 131681,
+      "format": "TV",
+      "title": {
+       "english": "Attack on Titan Final Season Part 2",
+       "romaji": "Shingeki no Kyojin: The Final Season Part 2"
+      },
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131681-5ooUqvqNtee1.jpg",
+      "startDate": {
+       "year": 2022,
+       "month": 1,
+       "day": 10
+      }
+     }
+    },
+    {
+     "relationType": "Special 1",
+     "node": {
+      "id": 146984,
+      "format": "SPECIAL",
+      "title": {
+       "english": "Attack on Titan Final Season THE FINAL CHAPTERS Special 1",
+       "romaji": "Shingeki no Kyojin: The Final Season - Kanketsu-hen Zenpen"
+      },
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx146984-GXrLeT6vQqyP.jpg",
+      "startDate": {
+       "year": 2023,
+       "month": 3,
+       "day": 4
+      }
+     }
+    },
+    {
+     "relationType": "Special 2",
+     "node": {
+      "id": 162314,
+      "format": "SPECIAL",
+      "title": {
+       "english": "Attack on Titan Final Season THE FINAL CHAPTERS Special 2",
+       "romaji": "Shingeki no Kyojin: The Final Season - Kanketsu-hen Kouhen"
+      },
+      "coverImage": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx162314-qIWdAAFtvY8J.jpg",
+      "startDate": {
+       "year": 2023,
+       "month": 11,
+       "day": 5
+      }
+     }
+    }
+   ],
+   "recommendations": [
+    {
+     "id": 101348,
+     "type": "TV",
+     "year": 2019,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101348-2fhDFPCuMNiz.jpg",
+     "title": {
+      "romaji": "VINLAND SAGA",
+      "english": "Vinland Saga"
+     },
+     "episodes": 24
+    },
+    {
+     "id": 101759,
+     "type": "TV",
+     "year": 2019,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx101759-8UR7r9MNVpz2.jpg",
+     "title": {
+      "romaji": "Yakusoku no Neverland",
+      "english": "The Promised Neverland"
+     },
+     "episodes": 12
+    },
+    {
+     "id": 116589,
+     "type": "TV",
+     "year": 2021,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx116589-KawXHB6sApFt.jpg",
+     "title": {
+      "romaji": "86: Eighty Six",
+      "english": "86 EIGHTY-SIX"
+     },
+     "episodes": 11
+    },
+    {
+     "id": 21196,
+     "type": "TV",
+     "year": 2016,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx21196-2PfPfIDrxKki.jpg",
+     "title": {
+      "romaji": "Koutetsujou no Kabaneri",
+      "english": "Kabaneri of the Iron Fortress"
+     },
+     "episodes": 12
+    },
+    {
+     "id": 20829,
+     "type": "TV",
+     "year": 2015,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20829-pgsXVjrfyI5V.png",
+     "title": {
+      "romaji": "Owari no Seraph",
+      "english": "Seraph of the End: Vampire Reign"
+     },
+     "episodes": 12
+    },
+    {
+     "id": 131586,
+     "type": "TV",
+     "year": 2021,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx131586-JhC0wcBi09EZ.jpg",
+     "title": {
+      "romaji": "86: Eighty Six Part 2",
+      "english": "86 EIGHTY-SIX Part 2"
+     },
+     "episodes": 12
+    },
+    {
+     "id": 153288,
+     "type": "TV",
+     "year": 2024,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx153288-25FBfFJzEQ5O.jpg",
+     "title": {
+      "romaji": "Kaijuu 8-gou",
+      "english": "Kaiju No. 8"
+     },
+     "episodes": 12
+    },
+    {
+     "id": 5114,
+     "type": "TV",
+     "year": 2009,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx5114-nSWCgQlmOMtj.jpg",
+     "title": {
+      "romaji": "Hagane no Renkinjutsushi: FULLMETAL ALCHEMIST",
+      "english": "Fullmetal Alchemist: Brotherhood"
+     },
+     "episodes": 64
+    },
+    {
+     "id": 110353,
+     "type": "TV",
+     "year": 2020,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx110353-XGYSsii7qJeK.png",
+     "title": {
+      "romaji": "Deca-Dence",
+      "english": "DECA-DENCE"
+     },
+     "episodes": 12
+    },
+    {
+     "id": 20623,
+     "type": "TV",
+     "year": 2014,
+     "cover": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20623-dUARfggnNDOe.jpg",
+     "title": {
+      "romaji": "Kiseijuu: Sei no Kakuritsu",
+      "english": "Parasyte -the maxim-"
+     },
+     "episodes": 24
+    }
+   ],
+   "logo": "https://image.tmdb.org/t/p/w500/eHMfVTIwen9anB4HuvQlFRGZFms.png"
+  }
+ }
+}

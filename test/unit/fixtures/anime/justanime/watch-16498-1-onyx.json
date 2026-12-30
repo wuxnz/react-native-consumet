@@ -1,0 +1,48 @@
+{
+ "status": 200,
+ "json": {
+  "sub": {
+   "sources": [
+    {
+     "url": "https://core.justanime.to/api/hls/K4TPlDjRvuYnnNl3vCJJQoZC_0u3o1zd.m3u8",
+     "quality": "auto",
+     "isM3U8": true
+    }
+   ],
+   "subtitles": [],
+   "intro": {
+    "start": 154,
+    "end": 230
+   },
+   "outro": {
+    "start": 1452,
+    "end": 1542
+   },
+   "headers": {
+    "Referer": "https://animex.one/"
+   }
+  },
+  "dub": {
+   "sources": [
+    {
+     "url": "https://core.justanime.to/api/hls/tPldCZZ8QifSQta1VP6YNEfCwBWTykpd.m3u8",
+     "quality": "auto",
+     "isM3U8": true
+    }
+   ],
+   "subtitles": [],
+   "intro": {
+    "start": 154,
+    "end": 230
+   },
+   "outro": {
+    "start": 1452,
+    "end": 1542
+   },
+   "headers": {
+    "Referer": "https://animex.one/"
+   }
+  },
+  "exp": "1799769600"
+ }
+}

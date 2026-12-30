@@ -1,0 +1,51 @@
+{
+ "status": 200,
+ "json": {
+  "sub": {
+   "sources": [
+    {
+     "url": "https://core.justanime.to/api/hls/7xMfwwCvv91vmUAMdFm2JgTPB8BtNgty.m3u8",
+     "quality": "auto",
+     "isM3U8": true
+    }
+   ],
+   "subtitles": [
+    {
+     "file": "https://subst.krussdomi.com/664dfa1bb97399e0e13aa5cf/664dfa1c489aae39f4e9e28a.vtt",
+     "label": "English",
+     "default": true,
+     "offset": 0.25,
+     "sig": "b605f538b524776f301d415de6ef1049"
+    }
+   ],
+   "headers": {
+    "Referer": "https://krussdomi.com/",
+    "Origin": "https://krussdomi.com"
+   }
+  },
+  "dub": {
+   "sources": [
+    {
+     "url": "https://core.justanime.to/api/hls/HNRLKZXiaK7S6_4gFVDA6moUZPX-mkdb.m3u8",
+     "quality": "auto",
+     "isM3U8": true
+    }
+   ],
+   "subtitles": [
+    {
+     "file": "https://subst.krussdomi.com/664dfa1bb97399e0e13aa5cf/664dfa1c489aae39f4e9e28a.vtt",
+     "label": "English",
+     "default": false,
+     "offset": 0.25,
+     "auto": false,
+     "sig": "b605f538b524776f301d415de6ef1049"
+    }
+   ],
+   "headers": {
+    "Referer": "https://krussdomi.com/",
+    "Origin": "https://krussdomi.com"
+   }
+  },
+  "exp": "1799769600"
+ }
+}

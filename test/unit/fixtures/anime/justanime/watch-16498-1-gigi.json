@@ -1,0 +1,32 @@
+{
+ "status": 200,
+ "json": {
+  "sub": {
+   "sources": [
+    {
+     "url": "https://www.animegg.org/play/67942/video.mp4",
+     "quality": "360p",
+     "isM3U8": false,
+     "sig": "a31e95f0cb227e18d37efba2cebe0d3e"
+    }
+   ],
+   "headers": {
+    "Referer": "https://www.animegg.org/"
+   }
+  },
+  "dub": {
+   "sources": [
+    {
+     "url": "https://www.animegg.org/play/67944/video.mp4",
+     "quality": "360p",
+     "isM3U8": false,
+     "sig": "8e3e572f6d002e0a7c20767cbc95900d"
+    }
+   ],
+   "headers": {
+    "Referer": "https://www.animegg.org/"
+   }
+  },
+  "exp": "1799769600"
+ }
+}

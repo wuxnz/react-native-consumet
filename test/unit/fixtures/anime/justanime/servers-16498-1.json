@@ -1,0 +1,35 @@
+{
+ "status": 200,
+ "json": {
+  "anilistId": 16498,
+  "episode": 1,
+  "servers": {
+   "momo": {
+    "sub": true,
+    "dub": true
+   },
+   "onyx": {
+    "sub": true,
+    "dub": true
+   },
+   "gigi": {
+    "sub": true,
+    "dub": true
+   },
+   "calm": {
+    "sub": true,
+    "dub": true
+   },
+   "revo": {
+    "sub": true,
+    "dub": true
+   },
+   "tara": {
+    "hindi": true
+   },
+   "veda": {
+    "hindi": true
+   }
+  }
+ }
+}
