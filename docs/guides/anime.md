@@ -66,10 +66,12 @@ serverDisplayName('hubcloud-cf-storage'); // 'HubCloud · CF Storage'
 | Provider  | Bundled class     | Registry id (status)    | Docs                                         |
 | --------- | ----------------- | ----------------------- | -------------------------------------------- |
 | AniKoto   | `ANIME.AniKoto`   | `anikoto` (stable)      |                                              |
+| Animegg   | `ANIME.Animegg`   | `animegg` (beta)        | [Animegg](../providers/anime/animegg.md)     |
 | AnimePahe | `ANIME.AnimePahe` | `animepahe` (stable)    | [AnimePahe](../providers/anime/animepahe.md) |
 | AniPm     | `ANIME.AniPm`     | `anipm` (beta)          |                                              |
 | AniSuge   | `ANIME.AniSuge`   | `anisuge` (beta)        | [AniSuge](../providers/anime/anisuge.md)     |
 | AniZone   | `ANIME.AniZone`   | `anizone` (beta)        | [AniZone](../providers/anime/anizone.md)     |
+| Animegg   | `ANIME.Animegg`   | `animegg` (beta)        | [Animegg](../providers/anime/animegg.md)     |
 | Kaa       | `ANIME.Kaa`       | `kaa` (beta)            | [Kaa](../providers/anime/kaa.md)             |
 | ReAnime   | `ANIME.ReAnime`   | not in the registry     | parked: its streams don't play yet ([notes](../../src/providers/anime/reanime/reanime.md)) |
 

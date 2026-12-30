@@ -276,6 +276,36 @@
       "sha256": "bc1a00e81c2d7ced53cd6072f43adcb92b95597564767c6907bf742765e05560"
     },
     {
+      "id": "animegg",
+      "name": "Animegg",
+      "description": "Anime from animegg.org, subbed and dubbed, with a mirror per quality as direct MP4 files",
+      "version": "1.0.0",
+      "minContextVersion": 1,
+      "author": {
+        "name": "RNConsumet Team",
+        "url": "https://github.com/uwumilabs"
+      },
+      "category": "anime",
+      "factoryName": "createAnimegg",
+      "baseUrl": "https://www.animegg.org",
+      "logo": "https://www.animegg.org/images/animegg-favicon.png",
+      "languages": [
+        "en"
+      ],
+      "nsfw": false,
+      "status": "beta",
+      "extractors": [],
+      "subbed": true,
+      "dubbed": true,
+      "isSourceEmbed": false,
+      "isSourceDirect": true,
+      "haveMultiServers": true,
+      "distFile": "dist/bundles/providers/anime/animegg/create-animegg.js",
+      "lastUpdated": "2026-12-30T09:53:17Z",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/animegg/1.0.0.js",
+      "sha256": "06d2d20992d3a84040aa78a17b7a151473c20e709448e8678214ada29a3b420b"
+    },
+    {
       "id": "vegamovies",
       "name": "VegaMovies",
       "description": "Bollywood, Hollywood and Dual Audio Movies and TV shows streaming from VegaMovies",

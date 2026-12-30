@@ -1,3 +1,5 @@
+import { Animegg } from './animegg/animegg';
+import { createAnimegg } from './animegg/create-animegg';
 import { AnimePahe } from './animepahe/animepahe';
 import { createAnimePahe } from './animepahe/create-animepahe';
 import { AniKoto } from './anikoto/anikoto';
@@ -14,6 +16,8 @@ import { ReAnime } from './reanime/reanime';
 import { createReanime } from './reanime/create-reanime';
 
 export const ANIME = {
+  Animegg,
+  createAnimegg,
   AnimePahe,
   createAnimePahe,
   AniKoto,
