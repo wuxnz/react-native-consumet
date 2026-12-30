@@ -1,0 +1,41 @@
+{
+  "request": "GET https://mangataro.org/auth/manga-chapters?manga_id=47&offset=2&limit=500&order=ASC&_t=fc84092a52822573&_ts=1798647414",
+  "recordedAt": "2026-12-30T16:16:54.357Z",
+  "note": "manga_id 47 (One Piece), offset 2 as the trimmed page 1 makes the provider ask; trimmed to the first 2 chapters of that page (chapters 3 and 4), has_more false makes paging stop",
+  "status": 200,
+  "body": {
+    "success": true,
+    "chapters": [
+      {
+        "id": "53",
+        "chapter": "3",
+        "title": "Pirate Hunter Zoro Enters",
+        "date": "3 years ago",
+        "chapter_type": "media",
+        "group_id": null,
+        "language": "en",
+        "group_name": null,
+        "group_avatar": null,
+        "likes": "1",
+        "url": "https://mangataro.org/read/one-piece/ch3-53"
+      },
+      {
+        "id": "54",
+        "chapter": "004",
+        "title": "The Great Captain Morgan",
+        "date": "3 years ago",
+        "chapter_type": "media",
+        "group_id": null,
+        "language": "en",
+        "group_name": null,
+        "group_avatar": null,
+        "likes": "1",
+        "url": "https://mangataro.org/read/one-piece/ch004-54"
+      }
+    ],
+    "total": 1211,
+    "offset": 2,
+    "limit": 2,
+    "has_more": false
+  }
+}

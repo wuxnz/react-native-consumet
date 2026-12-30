@@ -1,0 +1,34 @@
+{
+  "request": "GET https://mangataro.org/auth/chapter-content?chapter_id=9069",
+  "recordedAt": "2026-12-30T16:16:54.357Z",
+  "note": "the image list of Solo Leveling chapter 0 (all images as sent)",
+  "status": 200,
+  "body": {
+    "success": true,
+    "chapter_id": 9069,
+    "chapter_type": "media",
+    "images": [
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/001.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/002.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/003.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/004.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/005.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/006.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/007.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/008.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/009.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/010.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/011.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/012.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/013.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/014.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/015.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/016.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/017.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/018.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/019.webp",
+      "https://mangataro.yachts/storage/chapters/6c5a18dbfeabda4aa88cd682790343cd/020.webp"
+    ],
+    "total": 20
+  }
+}

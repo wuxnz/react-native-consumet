@@ -1,0 +1,12 @@
+{
+  "request": "GET https://mangataro.org/auth/chapter-content?chapter_id=326087",
+  "recordedAt": "2026-12-30T16:16:54.357Z",
+  "note": "a text chapter (Solo Leveling Novel chapter 1); its HTML content is trimmed to the first 600 characters",
+  "status": 200,
+  "body": {
+    "success": true,
+    "chapter_id": 326087,
+    "chapter_type": "text",
+    "content": "<p> </p>\r\n\r\n<p>Part 0: Prologue</p>\r\n\r\n<p>[Daily Quest is now available.]</p>\r\n\r\n<p>An articulate voice of a young female.</p>\r\n\r\n<p>This was definitely not a game. Of course, it wasn’t a dream, either.</p>\r\n\r\n<p>But, her voice definitely resounded within my head. Hell, I could even see the quest window floating in mid-air, too.</p>\r\n\r\n<p>‘Could it be… Even today?”</p>\r\n\r\n<p>While fervently praying in my head, I cautiously opened the information window.</p>\r\n\r\n<p>Ttiring….</p>\r\n\r\n<p>[Daily Quest: Preparations to become strong]</p>\r\n\r\n<p>Press-up, 100 times: Incomplete (0/100)</p>\r\n\r\n<p>Sit-up,…"
+  }
+}

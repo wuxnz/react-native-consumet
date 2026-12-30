@@ -1,0 +1,10 @@
+{
+  "request": "GET https://mangataro.org/auth/chapter-content?chapter_id=999999999",
+  "recordedAt": "2026-12-30T16:16:54.357Z",
+  "note": "an unknown chapter id",
+  "status": 404,
+  "body": {
+    "success": false,
+    "message": "Chapter not found"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "request": "GET https://mangataro.org/auth/manga-chapters?manga_id=9066&offset=0&limit=500&order=ASC&_t=0f56368925694f9f&_ts=1798640214",
+  "recordedAt": "2026-12-30T16:16:54.357Z",
+  "note": "the chapter list asked with a two-hour-old token",
+  "status": 403,
+  "body": {
+    "success": false,
+    "message": "Invalid request"
+  }
+}

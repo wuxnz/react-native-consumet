@@ -1,0 +1,54 @@
+{
+  "request": "GET https://mangataro.org/auth/manga-chapters?manga_id=326085&offset=0&limit=500&order=ASC&_t=fc84092a52822573&_ts=1798647414",
+  "recordedAt": "2026-12-30T16:16:54.357Z",
+  "note": "manga_id 326085 (Solo Leveling Novel), order ASC; trimmed from 270 text chapters to the first 3 entries, has_more set false so paging stops",
+  "status": 200,
+  "body": {
+    "success": true,
+    "chapters": [
+      {
+        "id": "326087",
+        "chapter": "1",
+        "title": "Prologue",
+        "date": "2 years ago",
+        "chapter_type": "text",
+        "group_id": null,
+        "language": "en",
+        "group_name": null,
+        "group_avatar": null,
+        "likes": "1",
+        "url": "https://mangataro.org/read/solo-leveling-novel/ch1-326087"
+      },
+      {
+        "id": "326088",
+        "chapter": "2",
+        "title": "N/A",
+        "date": "2 years ago",
+        "chapter_type": "text",
+        "group_id": null,
+        "language": "en",
+        "group_name": null,
+        "group_avatar": null,
+        "likes": "0",
+        "url": "https://mangataro.org/read/solo-leveling-novel/ch2-326088"
+      },
+      {
+        "id": "326089",
+        "chapter": "3",
+        "title": "N/A",
+        "date": "2 years ago",
+        "chapter_type": "text",
+        "group_id": null,
+        "language": "en",
+        "group_name": null,
+        "group_avatar": null,
+        "likes": "0",
+        "url": "https://mangataro.org/read/solo-leveling-novel/ch3-326089"
+      }
+    ],
+    "total": 270,
+    "offset": 0,
+    "limit": 3,
+    "has_more": false
+  }
+}

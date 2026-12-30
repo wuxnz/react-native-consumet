@@ -80,6 +80,7 @@ This list is in alphabetical order.
 - [MangaHere](../providers/manga/mangahere.md) (`MANGA.MangaHere`)
 - [MangaKakalot](../providers/manga/mangakakalot.md) (`MANGA.MangaKakalot`)
 - [MangaPill](../providers/manga/mangapill.md) (`MANGA.MangaPill`)
+- [MangaTaro](../providers/manga/mangataro.md) (`MANGA.MangaTaro`)
 - [WeebCentral](../providers/manga/weebcentral.md) (`MANGA.WeebCentral`)
 
 ComicK, MangaPark, MangaReader, MangaHost, BRMangas, Mangasee123, VyvyManga and ReadManga were removed because their sites are gone.

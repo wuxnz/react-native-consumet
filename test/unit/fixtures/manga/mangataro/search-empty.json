@@ -1,0 +1,7 @@
+{
+  "request": "POST https://mangataro.org/wp-json/manga/v1/search {\"query\":\"zzzzqqqxxnf\"}",
+  "recordedAt": "2026-12-30T16:16:54.357Z",
+  "note": "a query with no matches; the endpoint answers with an empty array",
+  "status": 200,
+  "body": []
+}

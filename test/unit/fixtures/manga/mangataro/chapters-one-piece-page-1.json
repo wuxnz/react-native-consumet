@@ -1,0 +1,41 @@
+{
+  "request": "GET https://mangataro.org/auth/manga-chapters?manga_id=47&offset=0&limit=500&order=ASC&_t=fc84092a52822573&_ts=1798647414",
+  "recordedAt": "2026-12-30T16:16:54.357Z",
+  "note": "manga_id 47 (One Piece), offset 0; trimmed from 500 chapters to the first 2, total 1211 and has_more true kept so the provider pages on",
+  "status": 200,
+  "body": {
+    "success": true,
+    "chapters": [
+      {
+        "id": "50",
+        "chapter": "001",
+        "title": "Romance Dawn",
+        "date": "3 years ago",
+        "chapter_type": "media",
+        "group_id": null,
+        "language": "en",
+        "group_name": null,
+        "group_avatar": null,
+        "likes": "2",
+        "url": "https://mangataro.org/read/one-piece/ch001-50"
+      },
+      {
+        "id": "52",
+        "chapter": "002",
+        "title": "They call him \"Straw Hat Luffy\"",
+        "date": "3 years ago",
+        "chapter_type": "media",
+        "group_id": null,
+        "language": "en",
+        "group_name": null,
+        "group_avatar": null,
+        "likes": "0",
+        "url": "https://mangataro.org/read/one-piece/ch002-52"
+      }
+    ],
+    "total": 1211,
+    "offset": 0,
+    "limit": 2,
+    "has_more": true
+  }
+}

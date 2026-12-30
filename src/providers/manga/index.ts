@@ -5,6 +5,7 @@ import { MangaPill } from './mangapill';
 import { AsuraScans } from './asurascans';
 import { Comizy } from './comizy';
 import { FlameScans } from './flamescans';
+import { MangaTaro } from './mangataro';
 import { WeebCentral } from './weebcentral';
 
 export const MANGA = {
@@ -15,5 +16,6 @@ export const MANGA = {
   AsuraScans,
   Comizy,
   FlameScans,
+  MangaTaro,
   WeebCentral,
 };

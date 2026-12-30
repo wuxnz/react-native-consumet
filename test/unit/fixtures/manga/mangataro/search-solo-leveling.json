@@ -1,0 +1,88 @@
+{
+  "request": "POST https://mangataro.org/wp-json/manga/v1/search {\"query\":\"solo leveling\"}",
+  "recordedAt": "2026-12-30T16:16:54.357Z",
+  "note": "the public WordPress search endpoint, query \"solo leveling\" (all 4 results, as the API returns them)",
+  "status": 200,
+  "body": [
+    {
+      "id": "9066",
+      "title": "Solo Leveling",
+      "slug": "solo-leveling",
+      "alt_titles": [
+        "나 혼자만 레벨업",
+        "Na Honjaman Level Up",
+        "I Level Up Alone"
+      ],
+      "authors": [
+        "Chugong",
+        "Jang",
+        "Sung-rak",
+        "Disciples"
+      ],
+      "permalink": "https://mangataro.org/manga/solo-leveling",
+      "thumbnail": "https://mangataro.org/content/media/222295l.webp",
+      "description": "Ten years ago, \"the Gate\" appeared and connected the real world with the realm of magic and monsters. To combat these vile beasts, ordinary people received superhuman powers and became known as \"Hunters.\" Twenty-year-old Sung Jin-Woo is one such Hunter, but he is known as the \"World's Weakest,\" owin...",
+      "type": "Manhwa",
+      "status": "Completed"
+    },
+    {
+      "id": "647771",
+      "title": "Solo Leveling: Arise",
+      "slug": "solo-leveling-arise",
+      "alt_titles": [
+        "나 혼자만 레벨업: 어라이즈",
+        "Only I Level Up: Arise"
+      ],
+      "authors": [
+        "Chugong (추공)",
+        "REDICE Studio (레드아이스 스튜디오)"
+      ],
+      "permalink": "https://mangataro.org/manga/solo-leveling-arise",
+      "thumbnail": "https://mangataro.org/content/media/manga-647771-cover-1772717716.jpg",
+      "description": "Webtoon series based on the game &quot;Solo Leveling: Arise&quot;, this spin-off is set around the original series and is focused on various characters.",
+      "type": "Manhwa",
+      "status": "Ongoing"
+    },
+    {
+      "id": "326085",
+      "title": "Solo Leveling (Novel)",
+      "slug": "solo-leveling-novel",
+      "alt_titles": [
+        "I Alone Level-Up",
+        "I Level Up Alone",
+        "Only I Level Up",
+        "Ore Dake Level Up na Ken",
+        "俺だけレベルアップな件",
+        "我独自升级",
+        "我獨自升級",
+        "나 혼자만 레벨업"
+      ],
+      "authors": [
+        "Chugong",
+        "Jang Sung-Lak",
+        "추공"
+      ],
+      "permalink": "https://mangataro.org/manga/solo-leveling-novel",
+      "thumbnail": "https://mangataro.org/content/media/Solo-Leveling-2.jpg",
+      "description": "10 years ago, after “the Gate” that connected the real world with the monster world opened, some of the ordinary, everyday people received the power to hunt monsters within the Gate. They are known as “Hunters”.\r\n\r\nHowever, not all Hunters are powerful. My name is Sung Jin-Woo, an E-rank Hunter. I’m...",
+      "type": "Novel",
+      "status": "Completed"
+    },
+    {
+      "id": "5076",
+      "title": "Solo Leveling: Ragnarok",
+      "slug": "solo-leveling-ragnarok",
+      "alt_titles": [
+        "Solo Leveling: Ragnarok"
+      ],
+      "authors": [
+        "Daul"
+      ],
+      "permalink": "https://mangataro.org/manga/solo-leveling-ragnarok",
+      "thumbnail": "https://mangataro.org/content/media/solo-leveling-ragnarok.jpg",
+      "description": "The Earth’s existence is under threat once more as Itarim, the gods of other universes, seek to fill the void left by the Absolute Being. Sung Jinwoo has no choice but to send Beru, the shadow ant king, to awaken his son’s powers and start him on the journey he once took. Suho must conquer the shado...",
+      "type": "Manhwa",
+      "status": "Ongoing"
+    }
+  ]
+}

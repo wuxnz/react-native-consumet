@@ -1,0 +1,80 @@
+{
+  "request": "GET https://mangataro.org/auth/manga-chapters?manga_id=9066&offset=0&limit=500&order=ASC&_t=fc84092a52822573&_ts=1798647414",
+  "recordedAt": "2026-12-30T16:16:54.357Z",
+  "note": "manga_id 9066 (Solo Leveling), order ASC; trimmed from 202 chapters to the first 3 and last 2 entries, total/has_more kept as sent",
+  "status": 200,
+  "body": {
+    "success": true,
+    "chapters": [
+      {
+        "id": "9069",
+        "chapter": "0",
+        "title": "N/A",
+        "date": "2 years ago",
+        "chapter_type": "media",
+        "group_id": null,
+        "language": "en",
+        "group_name": null,
+        "group_avatar": null,
+        "likes": "2",
+        "url": "https://mangataro.org/read/solo-leveling/ch0-9069"
+      },
+      {
+        "id": "9070",
+        "chapter": "1",
+        "title": "N/A",
+        "date": "2 years ago",
+        "chapter_type": "media",
+        "group_id": null,
+        "language": "en",
+        "group_name": null,
+        "group_avatar": null,
+        "likes": "1",
+        "url": "https://mangataro.org/read/solo-leveling/ch1-9070"
+      },
+      {
+        "id": "9071",
+        "chapter": "2",
+        "title": "N/A",
+        "date": "2 years ago",
+        "chapter_type": "media",
+        "group_id": null,
+        "language": "en",
+        "group_name": null,
+        "group_avatar": null,
+        "likes": "1",
+        "url": "https://mangataro.org/read/solo-leveling/ch2-9071"
+      },
+      {
+        "id": "9353",
+        "chapter": "199",
+        "title": "Side Story 20",
+        "date": "2 years ago",
+        "chapter_type": "media",
+        "group_id": null,
+        "language": "en",
+        "group_name": null,
+        "group_avatar": null,
+        "likes": "1",
+        "url": "https://mangataro.org/read/solo-leveling/ch199-9353"
+      },
+      {
+        "id": "9355",
+        "chapter": "200",
+        "title": "Side Story 21 [END]",
+        "date": "2 years ago",
+        "chapter_type": "media",
+        "group_id": null,
+        "language": "en",
+        "group_name": null,
+        "group_avatar": null,
+        "likes": "0",
+        "url": "https://mangataro.org/read/solo-leveling/ch200-9355"
+      }
+    ],
+    "total": 202,
+    "offset": 0,
+    "limit": 5,
+    "has_more": false
+  }
+}

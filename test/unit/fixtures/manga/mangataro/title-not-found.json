@@ -1,0 +1,7 @@
+{
+  "request": "GET https://mangataro.org/manga/does-not-exist-xyz",
+  "recordedAt": "2026-12-30T16:16:54.357Z",
+  "note": "an unknown title; the HTML error page is trimmed to its opening 600 characters",
+  "status": 404,
+  "body": "<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><link rel=\"icon\" href=\"https://mangataro.org/content/themes/mangapeak/assets/img/favicon.ico\" type=\"image/x-icon\" /><link rel=\"icon\" href=\"https://mangataro.org/content/themes/mangapeak/assets/img/favicon.png\" type=\"image/png\" /><link rel=\"icon\" type=\"image/png\" sizes=\"32x32\" href=\"https://mangataro.org/content/themes/mangapeak/assets/img/favicon-32x32.png\"/><link rel=\"icon\" type=\"image/png\" sizes=\"16x16\" href=\"https://mangataro.org/content/themes/mangapeak/assets/im"
+}

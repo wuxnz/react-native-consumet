@@ -681,6 +681,31 @@
       "lastUpdated": "2026-12-30T16:03:13Z",
       "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/justanime/1.0.0.js",
       "sha256": "fcfe39cfc5760edc793249cd409d8f9771490719cf4ccfde0718ebb3e58d3a70"
+    },
+    {
+      "id": "mangataro",
+      "name": "MangaTaro",
+      "description": "Manga, manhwa and novels from mangataro.org",
+      "version": "1.0.0",
+      "minContextVersion": 1,
+      "author": {
+        "name": "RNConsumet Team",
+        "url": "https://github.com/uwumilabs"
+      },
+      "category": "manga",
+      "factoryName": "createMangaTaro",
+      "baseUrl": "https://mangataro.org",
+      "logo": "https://mangataro.org/content/themes/mangapeak/assets/img/favicon.png",
+      "languages": [
+        "en"
+      ],
+      "nsfw": false,
+      "status": "beta",
+      "extractors": [],
+      "distFile": "dist/bundles/providers/manga/mangataro.js",
+      "lastUpdated": "2026-12-30T16:23:55Z",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/mangataro/1.0.0.js",
+      "sha256": "89fd6502c7d2220ba9a7a91f51eab1352f4e7a80218a9a36e6614ec500c72ebd"
     }
   ]
 }
