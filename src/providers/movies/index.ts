@@ -10,12 +10,16 @@ import { VegaMovies } from './vegamovies/vegamovies';
 import { createVegaMovies } from './vegamovies/create-vegamovies';
 import { OpenDir } from './opendir/opendir';
 import { createOpenDir } from './opendir/create-opendir';
+import { LookMovie } from './lookmovie/lookmovie';
+import { createLookMovie } from './lookmovie/create-lookmovie';
 
 export const MOVIES = {
   FlixHQ,
   createFlixHQ,
   OpenDir,
   createOpenDir,
+  LookMovie,
+  createLookMovie,
   MultiMovies,
   NetflixMirror,
   PrimeMirror,

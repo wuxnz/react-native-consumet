@@ -477,6 +477,34 @@
       "sha256": "5933f1a7fcbf75000b2aa702315d4b46721401a529c422e224cc553c3d64ffc8"
     },
     {
+      "id": "lookmovie",
+      "name": "LookMovie",
+      "description": "Movies and TV series from LookMovie, streamed as direct HLS with its subtitles",
+      "version": "1.0.0",
+      "minContextVersion": 1,
+      "author": {
+        "name": "RNConsumet Team",
+        "url": "https://github.com/uwumilabs"
+      },
+      "category": "movies",
+      "factoryName": "createLookMovie",
+      "baseUrl": "https://lmscript.xyz",
+      "logo": "https://www.lookmovie2.to/favicon.ico",
+      "languages": [
+        "en"
+      ],
+      "nsfw": false,
+      "status": "beta",
+      "extractors": [],
+      "isSourceEmbed": false,
+      "isSourceDirect": true,
+      "haveMultiServers": false,
+      "distFile": "dist/bundles/providers/movies/lookmovie/create-lookmovie.js",
+      "lastUpdated": "2026-12-31T21:55:02Z",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/lookmovie/1.0.0.js",
+      "sha256": "fd20035185f8d798eaf8f27af523ca5b03ae08c7074c95915f1aa58981b70670"
+    },
+    {
       "id": "multimovies",
       "name": "MultiMovies",
       "description": "Movies, TV series and anime from MultiMovies, multi-audio, through its GD mirror and Cineverse players",

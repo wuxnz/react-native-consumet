@@ -89,7 +89,8 @@ export type KnownMovieProviderId =
   | 'disneymirror'
   | 'multimovies'
   | 'flixhq'
-  | 'opendir';
+  | 'opendir'
+  | 'lookmovie';
 
 /** Any registry id; known ids autocomplete, and providers added to a registry later still type-check. */
 export type AnimeProviderId = KnownAnimeProviderId | (string & {});
