@@ -451,7 +451,7 @@
     {
       "id": "opendir",
       "name": "OpenDir",
-      "description": "Movies and TV series as direct files from the a.111477.xyz open directory; playback needs the app's WebView for the Cloudflare-fronted file proxy",
+      "description": "Movies and TV series from the a.111477.xyz open directory. Currently non-working: the files are served through a Cloudflare managed-challenge proxy the native player can't pass.",
       "version": "1.0.2",
       "minContextVersion": 1,
       "author": {
@@ -466,7 +466,7 @@
         "en"
       ],
       "nsfw": false,
-      "status": "alpha",
+      "status": "deprecated",
       "extractors": [],
       "isSourceEmbed": false,
       "isSourceDirect": true,
