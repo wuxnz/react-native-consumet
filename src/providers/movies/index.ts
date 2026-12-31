@@ -8,10 +8,14 @@ import { MultiStream } from './multistream/multistream';
 import { createMultiStream } from './multistream/create-multistream';
 import { VegaMovies } from './vegamovies/vegamovies';
 import { createVegaMovies } from './vegamovies/create-vegamovies';
+import { OpenDir } from './opendir/opendir';
+import { createOpenDir } from './opendir/create-opendir';
 
 export const MOVIES = {
   FlixHQ,
   createFlixHQ,
+  OpenDir,
+  createOpenDir,
   MultiMovies,
   NetflixMirror,
   PrimeMirror,

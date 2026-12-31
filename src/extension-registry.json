@@ -449,6 +449,34 @@
       "sha256": "792b2610c25f183d9da3aeb604dee5e60408c26327929cbfa59fb36334c29fe5"
     },
     {
+      "id": "opendir",
+      "name": "OpenDir",
+      "description": "Movies and TV series as direct files from the a.111477.xyz open directory; playback needs the app's WebView for the Cloudflare-fronted file proxy",
+      "version": "1.0.0",
+      "minContextVersion": 1,
+      "author": {
+        "name": "RNConsumet Team",
+        "url": "https://github.com/uwumilabs"
+      },
+      "category": "movies",
+      "factoryName": "createOpenDir",
+      "baseUrl": "https://a.111477.xyz",
+      "logo": "https://a.111477.xyz/favicon.ico",
+      "languages": [
+        "en"
+      ],
+      "nsfw": false,
+      "status": "alpha",
+      "extractors": [],
+      "isSourceEmbed": false,
+      "isSourceDirect": true,
+      "haveMultiServers": false,
+      "distFile": "dist/bundles/providers/movies/opendir/create-opendir.js",
+      "lastUpdated": "2026-12-31T02:24:39Z",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/opendir/1.0.0.js",
+      "sha256": "0446096f66409f26b2b279ee1df2037fb77b9a8e7b5c8c17d0cebabd10241cab"
+    },
+    {
       "id": "multimovies",
       "name": "MultiMovies",
       "description": "Movies, TV series and anime from MultiMovies, multi-audio, through its GD mirror and Cineverse players",
