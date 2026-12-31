@@ -88,9 +88,7 @@ export type KnownMovieProviderId =
   | 'primemirror'
   | 'disneymirror'
   | 'multimovies'
-  | 'flixhq'
-  | 'soap2day'
-  | 'vidplay';
+  | 'flixhq';
 
 /** Any registry id; known ids autocomplete, and providers added to a registry later still type-check. */
 export type AnimeProviderId = KnownAnimeProviderId | (string & {});

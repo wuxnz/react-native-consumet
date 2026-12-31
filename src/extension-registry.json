@@ -479,62 +479,6 @@
       "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/multimovies/2.0.1.js"
     },
     {
-      "id": "soap2day",
-      "name": "Soap2day",
-      "description": "Movies from Soap2day, resolved in the app’s WebView (needs a build with native getStreamWithWebView)",
-      "version": "1.0.0",
-      "minContextVersion": 1,
-      "author": {
-        "name": "RNConsumet Team",
-        "url": "https://github.com/uwumilabs"
-      },
-      "category": "movies",
-      "factoryName": "createSoap2day",
-      "baseUrl": "https://soap2dayhd.net",
-      "logo": "https://soap2dayhd.net/icon/favicon-32x32.png",
-      "languages": [
-        "en"
-      ],
-      "nsfw": false,
-      "status": "alpha",
-      "extractors": [],
-      "isSourceEmbed": false,
-      "isSourceDirect": true,
-      "haveMultiServers": false,
-      "distFile": "dist/bundles/providers/movies/soap2day/create-soap2day.js",
-      "lastUpdated": "2026-12-30T22:21:00Z",
-      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/soap2day/1.0.0.js",
-      "sha256": "ce7ae170ad22cddf6fb73199f1525173b9b9c3aba6ee670ff424dbcbed44af17"
-    },
-    {
-      "id": "vidplay",
-      "name": "VidPlay",
-      "description": "Movies and TV series from VidPlay, resolved in the app’s WebView (needs a build with native getStreamWithWebView)",
-      "version": "1.0.0",
-      "minContextVersion": 1,
-      "author": {
-        "name": "RNConsumet Team",
-        "url": "https://github.com/uwumilabs"
-      },
-      "category": "movies",
-      "factoryName": "createVidplay",
-      "baseUrl": "https://vidplay.top",
-      "logo": "https://vidplay.top/fav-192.png",
-      "languages": [
-        "en"
-      ],
-      "nsfw": false,
-      "status": "alpha",
-      "extractors": [],
-      "isSourceEmbed": false,
-      "isSourceDirect": true,
-      "haveMultiServers": false,
-      "distFile": "dist/bundles/providers/movies/vidplay/create-vidplay.js",
-      "lastUpdated": "2026-12-30T23:43:39Z",
-      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/vidplay/1.0.0.js",
-      "sha256": "12e5d6b84b5a503639964f19fde632651f0414706c8559b1583594a1473f5462"
-    },
-    {
       "id": "mangadex",
       "name": "MangaDex",
       "description": "Scanlated manga from MangaDex, in many languages",
