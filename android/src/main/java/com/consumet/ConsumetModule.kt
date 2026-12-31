@@ -41,4 +41,9 @@ class ConsumetModule(private val reactContext: ReactApplicationContext) :
     override fun deobfuscateScript(source: String, promise: Promise) {
         deobfuscator.deobfuscateScript(source, promise)
     }
+
+    @ReactMethod
+    override fun getDefaultUserAgent(promise: Promise) {
+        httpRequestModule.getDefaultUserAgent(promise)
+    }
 }

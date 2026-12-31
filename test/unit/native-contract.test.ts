@@ -25,6 +25,7 @@ const SPEC: Record<string, string> = {
   makePostRequest:
     '(url: string, headers: { [key: string]: string }, body: string) => Promise<{ statusCode: number; body: string; headers: { [key: string]: string }; }>',
   deobfuscateScript: '(source: string) => Promise<string>',
+  getDefaultUserAgent: '() => Promise<string>',
 };
 const methods = Object.keys(SPEC).sort();
 const asyncMethods = methods.filter((name) => SPEC[name]!.includes('=> Promise<'));
@@ -202,9 +203,11 @@ describe('native implementations follow the contract (NAT-1)', () => {
     expect(allKotlin).not.toMatch(/"status", "timeout"/);
     expect(kotlin['WebViewTask.kt']).toMatch(/reject\(TIMEOUT, "WebView request timed out"\)/);
     expect(objc).toMatch(/rejectWithCode:kTimeoutCode message:@"WebView request timed out"/);
-    // Every WebView the module creates belongs to the task that settles its promise once.
+    // Every page-loading WebView the module creates belongs to the task that settles its promise once.
+    // Android reads the default user agent from WebSettings (no WebView); iOS has no such API, so
+    // getDefaultUserAgent uses one throwaway WKWebView that loads no page — hence two allocs, not one.
     expect(Object.keys(kotlin).filter((file) => /(?<![.\w])WebView\(\w+\)/.test(kotlin[file]!))).toEqual(['WebViewTask.kt']);
-    expect(allObjc.match(/\[WKWebView alloc\]/g)).toHaveLength(1);
+    expect(allObjc.match(/\[WKWebView alloc\]/g)).toHaveLength(2);
   });
 
   it('WebView requests time out 30 s after the call on both platforms, whatever the page is doing', () => {

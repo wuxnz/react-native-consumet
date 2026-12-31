@@ -126,6 +126,15 @@ export interface Spec extends TurboModule {
    * `NetworkError`, and a bad cached copy is deleted and downloaded again.
    */
   deobfuscateScript(source: string): Promise<string>;
+  /**
+   * The device WebView's own default User-Agent (Android `WebSettings.getDefaultUserAgent`; iOS
+   * WKWebView's `navigator.userAgent`). No page is loaded. A provider behind a Cloudflare check uses
+   * it so the User-Agent it sends the WebView, the player and OpenSubtitles all match the engine's
+   * real client hints — Cloudflare fails a challenge whose User-Agent claims a different browser than
+   * the client hints report, and a cf_clearance cookie is bound to the User-Agent that earned it.
+   * Rejects with `WEBVIEW_ERROR` if the platform can't report it.
+   */
+  getDefaultUserAgent(): Promise<string>;
 }
 
 const NativeConsumet = TurboModuleRegistry.getEnforcing<Spec>('Consumet');
@@ -140,6 +149,7 @@ export const nativeMethods: NativeMethods = {
   getStreamWithWebView: NativeConsumet.getStreamWithWebView,
   makePostRequest: NativeConsumet.makePostRequest,
   deobfuscateScript: NativeConsumet.deobfuscateScript,
+  getDefaultUserAgent: NativeConsumet.getDefaultUserAgent,
 };
 
 export default NativeConsumet;

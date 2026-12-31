@@ -13,6 +13,7 @@ jest.mock('react-native', () => ({
         getStreamWithWebView: unavailable('getStreamWithWebView'),
         makePostRequest: unavailable('makePostRequest'),
         deobfuscateScript: unavailable('deobfuscateScript'),
+        getDefaultUserAgent: unavailable('getDefaultUserAgent'),
       };
     }),
   },

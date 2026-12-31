@@ -29,8 +29,13 @@ interface IndexEntry {
   year?: string;
 }
 
-const UA =
-  'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36';
+// The listing host (a.111477.xyz) isn't Cloudflare-gated, so a realistic mobile UA is enough for it
+// (and for Node, where the device UA can't be read). The proxy path uses the device WebView's real UA
+// instead (getDefaultUserAgent), so the cf_clearance cookie, the WebView that earns it and the player
+// that replays it all agree with the engine's client hints — a desktop UA on a mobile WebView is the
+// mismatch Cloudflare fails a challenge on.
+const LISTING_UA =
+  'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36';
 const PROXY_ROOT = 'https://p.111477.xyz/';
 const proxyUrl = (fileUrl: string): string => `${PROXY_ROOT}bulk?u=${encodeURIComponent(fileUrl)}`;
 const VIDEO = /\.(mp4|mkv|avi|webm|mov)$/i;
@@ -65,7 +70,23 @@ export function createOpenDir(ctx: ProviderContext, customBaseURL?: string) {
   };
 
   const supportedTypes = new Set<TvType>([TvTypeEnum.MOVIE, TvTypeEnum.TVSERIES]);
-  const pageHeaders = { 'User-Agent': UA, 'Accept-Encoding': 'gzip' };
+  const pageHeaders = { 'User-Agent': LISTING_UA, 'Accept-Encoding': 'gzip' };
+
+  // The device WebView's own User-Agent, read once and reused. The proxy's cf_clearance cookie is
+  // bound to the UA that earned it, so the WebView, the player and the viewer's visible check must all
+  // send this exact string. Falls back to a realistic mobile UA off-device (Node/Jest, or iOS before
+  // the probe answers).
+  let deviceUserAgent: string | undefined;
+  const fileUserAgent = async (): Promise<string> => {
+    if (deviceUserAgent) return deviceUserAgent;
+    try {
+      const ua = await ctx.NativeConsumet.getDefaultUserAgent();
+      deviceUserAgent = ua.length > 0 ? ua : LISTING_UA;
+    } catch {
+      deviceUserAgent = LISTING_UA;
+    }
+    return deviceUserAgent;
+  };
 
   /** The `data-url` path segments in a directory listing, decoded, split into dirs and files. */
   const listing = async (path: string): Promise<{ dirs: string[]; files: string[] }> => {
@@ -258,14 +279,16 @@ export function createOpenDir(ctx: ProviderContext, customBaseURL?: string) {
       throw providerError(`[OpenDir] No video file for ${episodeId}`, { kind: 'not-found', provider: config.name });
     }
 
-    // Solve the proxy's Cloudflare challenge once; the cookie is bound to this UA and the device IP.
+    // Solve the proxy's Cloudflare challenge once, at the device's own User-Agent so the cookie it
+    // earns matches the engine's client hints; the cookie is bound to that UA and the device IP.
+    const ua = await fileUserAgent();
     let cookies = '';
     try {
-      const res = await ctx.NativeConsumet.makeGetRequestWithWebView(PROXY_ROOT, { 'User-Agent': UA });
+      const res = await ctx.NativeConsumet.makeGetRequestWithWebView(PROXY_ROOT, { 'User-Agent': ua });
       cookies = res?.cookies ?? '';
     } catch {
       // No WebView (Node/Jest) or the challenge didn't settle: still return the URLs, which play only
-      // where the player already holds clearance.
+      // where the player already holds clearance (e.g. after the viewer passes the check in-app).
     }
 
     const sources: IVideo[] = videos.slice(0, 6).map((file, i) => ({
@@ -273,7 +296,7 @@ export function createOpenDir(ctx: ProviderContext, customBaseURL?: string) {
       quality: qualityOf(file.split('/').pop()!) + (i === 0 ? '' : ''),
       isM3U8: false,
     }));
-    const headers: Record<string, string> = { 'User-Agent': UA, 'Referer': `${baseUrl}/` };
+    const headers: Record<string, string> = { 'User-Agent': ua, 'Referer': `${baseUrl}/` };
     if (cookies) headers.Cookie = cookies;
     return { sources, headers };
   };

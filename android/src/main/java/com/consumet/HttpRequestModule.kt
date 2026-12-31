@@ -7,6 +7,7 @@ import android.util.Log
 import android.webkit.ConsoleMessage
 import android.webkit.CookieManager
 import android.webkit.WebChromeClient
+import android.webkit.WebSettings
 import android.webkit.WebView
 import com.facebook.react.bridge.Promise
 import com.facebook.react.bridge.ReadableMap
@@ -96,6 +97,21 @@ internal class HttpRequestModule(private val context: Context) {
          */
         internal fun joinedHeaders(headers: Headers): Map<String, String> =
             headers.names().associateWith { headers.values(it).joinToString(", ") }
+    }
+
+    /**
+     * The WebView engine's own default User-Agent, read without loading a page. A provider uses it so
+     * the User-Agent it sends the WebView, the player and OpenSubtitles all match the engine's real
+     * client hints (Cloudflare fails a challenge whose User-Agent contradicts them).
+     */
+    fun getDefaultUserAgent(promise: Promise) {
+        handler.post {
+            try {
+                promise.resolve(WebSettings.getDefaultUserAgent(context))
+            } catch (e: Exception) {
+                promise.reject("WEBVIEW_ERROR", e.message ?: "Default user agent unavailable")
+            }
+        }
     }
 
     /**

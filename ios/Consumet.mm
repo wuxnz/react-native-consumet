@@ -733,4 +733,35 @@ RCT_EXPORT_MODULE()
   }];
 }
 
+#pragma mark - getDefaultUserAgent
+
+// The WKWebView engine's own navigator.userAgent, read once off a throwaway web view and cached. No
+// page is loaded. A provider behind a Cloudflare check sends this exact string to the WebView, the
+// player and OpenSubtitles so they all match the engine's client hints.
+- (void)getDefaultUserAgent:(RCTPromiseResolveBlock)resolve
+                     reject:(RCTPromiseRejectBlock)reject {
+  static NSString *cached = nil;
+  static dispatch_once_t onceToken;
+  dispatch_async(dispatch_get_main_queue(), ^{
+    if (cached.length) {
+      resolve(cached);
+      return;
+    }
+    WKWebView *probe = [[WKWebView alloc] initWithFrame:CGRectZero];
+    [probe evaluateJavaScript:@"navigator.userAgent"
+            completionHandler:^(id result, NSError *error) {
+              NSString *ua =
+                  [result isKindOfClass:[NSString class]] ? (NSString *)result : @"";
+              if (ua.length) {
+                dispatch_once(&onceToken, ^{
+                  cached = ua;
+                });
+              }
+              resolve(ua);
+              // Keep the probe alive until the handler has run.
+              (void)probe;
+            }];
+  });
+}
+
 @end
