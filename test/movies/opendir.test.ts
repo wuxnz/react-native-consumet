@@ -37,6 +37,10 @@ test('a movie resolves to direct files via the proxy', async () => {
   expect(src.sources.length).toBeGreaterThan(0);
   // Files are served through the Cloudflare-fronted proxy; cf_clearance is added on-device by the WebView.
   expect(src.sources[0]!.url).toMatch(/^https:\/\/p\.111477\.xyz\/bulk\?u=/);
+  // The proxy reads u= verbatim, so the file URL stays literal (scheme and slashes unencoded). A fully
+  // percent-encoded u= (https%3A%2F%2F…) is refused with "Lease error".
+  expect(src.sources[0]!.url).toContain('bulk?u=https://a.111477.xyz/');
+  expect(src.sources[0]!.url).not.toContain('%3A%2F%2F');
   expect(src.headers?.['User-Agent']).toBeTruthy();
 });
 

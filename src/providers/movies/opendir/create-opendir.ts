@@ -29,6 +29,12 @@ interface IndexEntry {
   year?: string;
 }
 
+// One directory entry: the data-url verbatim (percent-encoded, used to build the proxy URL) and its decoded form.
+interface Entry {
+  raw: string; // the data-url attribute as served, e.g. "/movies/%23Alive%20%282020%29/file.mkv"
+  path: string; // decodeURIComponent(raw), for VIDEO/SxxExx matching and display
+}
+
 // The listing host (a.111477.xyz) isn't Cloudflare-gated, so a realistic mobile UA is enough for it
 // (and for Node, where the device UA can't be read). The proxy path uses the device WebView's real UA
 // instead (getDefaultUserAgent), so the cf_clearance cookie, the WebView that earns it and the player
@@ -37,7 +43,12 @@ interface IndexEntry {
 const LISTING_UA =
   'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36';
 const PROXY_ROOT = 'https://p.111477.xyz/';
-const proxyUrl = (fileUrl: string): string => `${PROXY_ROOT}bulk?u=${encodeURIComponent(fileUrl)}`;
+// The directory site builds `bulk?u=<rawUrl>` by plain concatenation (its downloadViaProxy): the scheme and slashes
+// stay literal and the path keeps the percent-encoding its data-url already carries (spaces as %20, "#" as %23). The
+// proxy reads `u` verbatim — it does not URL-decode it — so a fully percent-encoded value (encodeURIComponent of the
+// whole URL, "://" becoming %3A%2F%2F) is a broken URL to it and is refused with "Lease error". So pass the raw URL
+// through unchanged, exactly as the site does.
+const proxyUrl = (rawUrl: string): string => `${PROXY_ROOT}bulk?u=${rawUrl}`;
 const VIDEO = /\.(mp4|mkv|avi|webm|mov)$/i;
 const SE = /[Ss](\d{1,2})[._ ]?[Ee](\d{1,3})/;
 const norm = (s: string): string =>
@@ -88,20 +99,26 @@ export function createOpenDir(ctx: ProviderContext, customBaseURL?: string) {
     return deviceUserAgent;
   };
 
-  /** The `data-url` path segments in a directory listing, decoded, split into dirs and files. */
-  const listing = async (path: string): Promise<{ dirs: string[]; files: string[] }> => {
+  /**
+   * A directory listing's `data-url` entries, split into dirs and files. Each keeps the raw data-url (used verbatim
+   * to build the proxy URL) and its decoded form (for matching and display).
+   */
+  const listing = async (path: string): Promise<{ dirs: Entry[]; files: Entry[] }> => {
     const { data } = await axios.get(`${baseUrl}${path}`, { headers: pageHeaders });
     const html = String(data);
-    const urls = [...html.matchAll(/data-url="([^"]+)"/g)].map((m) => {
+    const entries: Entry[] = [...html.matchAll(/data-url="([^"]+)"/g)].map((m) => {
+      const raw = m[1]!;
+      let decoded: string;
       try {
-        return decodeURIComponent(m[1]!);
+        decoded = decodeURIComponent(raw);
       } catch {
-        return m[1]!;
+        decoded = raw;
       }
+      return { raw, path: decoded };
     });
-    const dirs: string[] = [];
-    const files: string[] = [];
-    for (const u of urls) (u.endsWith('/') ? dirs : files).push(u);
+    const dirs: Entry[] = [];
+    const files: Entry[] = [];
+    for (const entry of entries) (entry.path.endsWith('/') ? dirs : files).push(entry);
     return { dirs, files };
   };
 
@@ -112,7 +129,7 @@ export function createOpenDir(ctx: ProviderContext, customBaseURL?: string) {
     const { dirs } = await listing(`/${kind}/`);
     const prefix = `/${kind}/`;
     const entries: IndexEntry[] = dirs.map((dir) => {
-      const folder = dir.slice(prefix.length).replace(/\/$/, '');
+      const folder = dir.path.slice(prefix.length).replace(/\/$/, '');
       const yearMatch = /\((\d{4})\)\s*$/.exec(folder);
       const display = folder.replace(/\s*\(\d{4}\)\s*$/, '').trim();
       return { folder, title: norm(display), display, year: yearMatch?.[1] };
@@ -175,7 +192,7 @@ export function createOpenDir(ctx: ProviderContext, customBaseURL?: string) {
     const showPath = `/tvs/${encodeURIComponent(show)}/`;
     const { dirs } = await listing(showPath);
     const seasonDirs = dirs
-      .map((d) => d.replace(/\/$/, '').split('/').pop() || '')
+      .map((d) => d.path.replace(/\/$/, '').split('/').pop() || '')
       .filter((name) => /season/i.test(name));
     const episodes: IMovieEpisode[] = [];
     const seen = new Set<string>();
@@ -183,7 +200,7 @@ export function createOpenDir(ctx: ProviderContext, customBaseURL?: string) {
     for (const seasonName of seasonDirs) {
       const { files } = await listing(`${showPath}${encodeURIComponent(seasonName)}/`);
       for (const file of files) {
-        const name = file.split('/').pop() || '';
+        const name = file.path.split('/').pop() || '';
         if (!VIDEO.test(name)) continue;
         const se = SE.exec(name);
         if (!se) continue;
@@ -246,7 +263,7 @@ export function createOpenDir(ctx: ProviderContext, customBaseURL?: string) {
    * cookie (with the User-Agent it was issued for) is returned for the player to send.
    */
   const fetchEpisodeSources = async (episodeId: string): Promise<ISource> => {
-    let files: string[] = [];
+    let files: Entry[] = [];
     const movie = MOVIE_ID.exec(episodeId);
     if (movie && !episodeId.startsWith('tv/')) {
       files = (await listing(`/movies/${encodeURIComponent(movie[1]!)}/`)).files;
@@ -260,21 +277,21 @@ export function createOpenDir(ctx: ProviderContext, customBaseURL?: string) {
       const episode = Number(tv[3]);
       const { dirs } = await listing(`/tvs/${encodeURIComponent(show)}/`);
       const seasonName = dirs
-        .map((d) => d.replace(/\/$/, '').split('/').pop() || '')
+        .map((d) => d.path.replace(/\/$/, '').split('/').pop() || '')
         .find((name) => /season/i.test(name) && Number(/(\d{1,2})/.exec(name)?.[1] ?? -1) === season);
       if (!seasonName) {
         throw providerError(`[OpenDir] No season ${season} for ${show}`, { kind: 'not-found', provider: config.name });
       }
       const all = (await listing(`/tvs/${encodeURIComponent(show)}/${encodeURIComponent(seasonName)}/`)).files;
       files = all.filter((f) => {
-        const se = SE.exec(f.split('/').pop() || '');
+        const se = SE.exec(f.path.split('/').pop() || '');
         return se && Number(se[1]) === season && Number(se[2]) === episode;
       });
     }
 
     const videos = files
-      .filter((f) => VIDEO.test(f))
-      .sort((a, b) => rank(b.split('/').pop()!) - rank(a.split('/').pop()!));
+      .filter((f) => VIDEO.test(f.path))
+      .sort((a, b) => rank(b.path.split('/').pop()!) - rank(a.path.split('/').pop()!));
     if (!videos.length) {
       throw providerError(`[OpenDir] No video file for ${episodeId}`, { kind: 'not-found', provider: config.name });
     }
@@ -291,9 +308,10 @@ export function createOpenDir(ctx: ProviderContext, customBaseURL?: string) {
       // where the player already holds clearance (e.g. after the viewer passes the check in-app).
     }
 
-    const sources: IVideo[] = videos.slice(0, 6).map((file, i) => ({
-      url: proxyUrl(`${baseUrl}${file}`),
-      quality: qualityOf(file.split('/').pop()!) + (i === 0 ? '' : ''),
+    const sources: IVideo[] = videos.slice(0, 6).map((file) => ({
+      // The raw data-url (percent-encoded path) appended to the host, exactly as the site's downloadViaProxy builds it
+      url: proxyUrl(`${baseUrl}${file.raw}`),
+      quality: qualityOf(file.path.split('/').pop()!),
       isM3U8: false,
     }));
     const headers: Record<string, string> = { 'User-Agent': ua, 'Referer': `${baseUrl}/` };

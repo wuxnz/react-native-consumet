@@ -452,7 +452,7 @@
       "id": "opendir",
       "name": "OpenDir",
       "description": "Movies and TV series as direct files from the a.111477.xyz open directory; playback needs the app's WebView for the Cloudflare-fronted file proxy",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "minContextVersion": 1,
       "author": {
         "name": "RNConsumet Team",
@@ -472,9 +472,9 @@
       "isSourceDirect": true,
       "haveMultiServers": false,
       "distFile": "dist/bundles/providers/movies/opendir/create-opendir.js",
-      "lastUpdated": "2026-12-31T05:26:10Z",
-      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/opendir/1.0.1.js",
-      "sha256": "20e7691a308901e5df0ecdb5688a971071b10214fc28ac9ce7f4cdcfe1589504"
+      "lastUpdated": "2026-12-31T19:02:33Z",
+      "main": "https://raw.githubusercontent.com/wuxnz/react-native-consumet/refs/heads/main/registry/extensions/opendir/1.0.2.js",
+      "sha256": "5933f1a7fcbf75000b2aa702315d4b46721401a529c422e224cc553c3d64ffc8"
     },
     {
       "id": "multimovies",
